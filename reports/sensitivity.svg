@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<title>EN-01 synthetic sensitivity: held-out mean site deltas</title>
+<rect width="900" height="520" fill="white"/>
+<g font-family="sans-serif" font-size="13" fill="#172033">
+<text x="20" y="28" font-size="18">Simulation-only sensitivity — no empirical yield claim</text>
+<text x="20" y="50">Mean paired annual kWh/m² of aperture; 3 invented site clusters</text>
+<text x="20" y="96">baseline</text>
+<rect x="440.0000" y="83" width="0.0000" height="17" fill="#65778f"/>
+<line x1="440.0000" x2="440.0000" y1="91" y2="91" stroke="#101b29"/>
+<text x="780" y="96">0.00</text>
+<text x="20" y="126">tilt15-opt0-cool0</text>
+<rect x="228.4005" y="113" width="211.5995" height="17" fill="#65778f"/>
+<line x1="182.2927" x2="319.3975" y1="121" y2="121" stroke="#101b29"/>
+<text x="780" y="126">-15.11</text>
+<text x="20" y="156">tilt15-opt0-cool1</text>
+<rect x="173.8809" y="143" width="266.1191" height="17" fill="#65778f"/>
+<line x1="107.4801" x2="292.9566" y1="151" y2="151" stroke="#101b29"/>
+<text x="780" y="156">-19.01</text>
+<text x="20" y="186">tilt15-opt1-cool0</text>
+<rect x="418.5244" y="173" width="21.4756" height="17" fill="#65778f"/>
+<line x1="323.3812" x2="565.2742" y1="181" y2="181" stroke="#101b29"/>
+<text x="780" y="186">-1.53</text>
+<text x="20" y="216">tilt15-opt1-cool1</text>
+<rect x="366.9507" y="203" width="73.0493" height="17" fill="#65778f"/>
+<line x1="249.1161" x2="542.5755" y1="211" y2="211" stroke="#101b29"/>
+<text x="780" y="216">-5.22</text>
+<text x="20" y="246">tilt30-opt0-cool1</text>
+<rect x="388.6538" y="233" width="51.3462" height="17" fill="#65778f"/>
+<line x1="366.6524" x2="416.6693" y1="241" y2="241" stroke="#101b29"/>
+<text x="780" y="246">-3.67</text>
+<text x="20" y="276">tilt30-opt1-cool0</text>
+<rect x="440.0000" y="263" width="188.8216" height="17" fill="#167159"/>
+<line x1="579.7194" x2="681.1477" y1="271" y2="271" stroke="#101b29"/>
+<text x="780" y="276">13.49</text>
+<text x="20" y="306">tilt30-opt1-cool1</text>
+<rect x="440.0000" y="293" width="140.7310" height="17" fill="#65778f"/>
+<line x1="508.3177" x2="662.0530" y1="301" y2="301" stroke="#101b29"/>
+<text x="780" y="306">10.05</text>
+<text x="20" y="336">tilt45-opt0-cool0</text>
+<rect x="435.9208" y="323" width="4.0792" height="17" fill="#65778f"/>
+<line x1="285.3997" x2="539.7905" y1="331" y2="331" stroke="#101b29"/>
+<text x="780" y="336">-0.29</text>
+<text x="20" y="366">tilt45-opt0-cool1</text>
+<rect x="383.5476" y="353" width="56.4524" height="17" fill="#65778f"/>
+<line x1="258.0105" x2="467.3223" y1="361" y2="361" stroke="#101b29"/>
+<text x="780" y="366">-4.03</text>
+<text x="20" y="396">tilt45-opt1-cool0</text>
+<rect x="440.0000" y="383" width="181.3385" height="17" fill="#65778f"/>
+<line x1="520.7072" x2="677.9976" y1="391" y2="391" stroke="#101b29"/>
+<text x="780" y="396">12.95</text>
+<text x="20" y="426">tilt45-opt1-cool1</text>
+<rect x="440.0000" y="413" width="132.4766" height="17" fill="#65778f"/>
+<line x1="498.2852" x2="611.6233" y1="421" y2="421" stroke="#101b29"/>
+<text x="780" y="426">9.46</text>
+<line x1="440" x2="440" y1="70" y2="450" stroke="#101b29"/>
+<text x="20" y="475">Whiskers: conditional site bootstrap; all unselected contrasts are descriptive.</text>
+<text x="20" y="498">Source: results/main/study.json. Hypothetical optical feasibility remains unknown.</text>
+</g></svg>

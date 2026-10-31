@@ -1,0 +1,30 @@
+{
+  "purpose": "Original local pre-outcome history; remote connector publication may use different commit metadata. Raw Git commit bytes bind each original tree and timestamp.",
+  "commits": [
+    {
+      "sha": "5e80e2e1704cf4d08fc518a287f2e1e6fdff17ab",
+      "raw_commit": "tree ae22796d3f8a723f41f52af0e6699bc7abd60a92\nauthor Alvaro Villalba <alvaro.villalbaperez@icloud.com> 1793477286 +0100\ncommitter Alvaro Villalba <alvaro.villalbaperez@icloud.com> 1793477286 +0100\n\nRecord EN-01 scope, source specification and execution boundary\n",
+      "tree": "ae22796d3f8a723f41f52af0e6699bc7abd60a92"
+    },
+    {
+      "sha": "633cb1b27f0ed5ad2ef20fe51d1a480549e4a41b",
+      "raw_commit": "tree 6f6d6f859d541ae856ac500c6f7bc78e442d41fc\nparent 5e80e2e1704cf4d08fc518a287f2e1e6fdff17ab\nauthor Alvaro Villalba <alvaro.villalbaperez@icloud.com> 1793477580 +0100\ncommitter Alvaro Villalba <alvaro.villalbaperez@icloud.com> 1793477580 +0100\n\nImplement causal PV sensitivity model, matched comparisons and analytic checks\n",
+      "tree": "6f6d6f859d541ae856ac500c6f7bc78e442d41fc"
+    },
+    {
+      "sha": "d60195c70a4e2a16aca62177180d211b6c35ddaf",
+      "raw_commit": "tree b5b9354fa92ae6b3d97de1280a130090567c1f1d\nparent 633cb1b27f0ed5ad2ef20fe51d1a480549e4a41b\nauthor Alvaro Villalba <alvaro.villalbaperez@icloud.com> 1793477580 +0100\ncommitter Alvaro Villalba <alvaro.villalbaperez@icloud.com> 1793477580 +0100\n\nFreeze EN-01 protocol, model, designs and input recipe before main outcomes\n",
+      "tree": "b5b9354fa92ae6b3d97de1280a130090567c1f1d"
+    },
+    {
+      "sha": "faeb5ee3766fc816e574993c036ce69165dd347e",
+      "raw_commit": "tree de6f7e50fc0167661e39318796b28ef227e04512\nparent d60195c70a4e2a16aca62177180d211b6c35ddaf\nauthor Alvaro Villalba <alvaro.villalbaperez@icloud.com> 1793477840 +0100\ncommitter Alvaro Villalba <alvaro.villalbaperez@icloud.com> 1793477840 +0100\n\nRetain frozen EN-01 outcomes, portable evidence and sensitivity thesis\n",
+      "tree": "de6f7e50fc0167661e39318796b28ef227e04512"
+    },
+    {
+      "sha": "dff809782d08ca1355d4a41f693dce492ec5229b",
+      "raw_commit": "tree 0f3be1cf83035a9a02b71e02a381cc4bfbd2888b\nparent faeb5ee3766fc816e574993c036ce69165dd347e\nauthor Alvaro Villalba <alvaro.villalbaperez@icloud.com> 1793477921 +0100\ncommitter Alvaro Villalba <alvaro.villalbaperez@icloud.com> 1793477921 +0100\n\nRecord isolated EN-01 verification and explicit empirical evidence limits\n",
+      "tree": "0f3be1cf83035a9a02b71e02a381cc4bfbd2888b"
+    }
+  ]
+}

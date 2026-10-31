@@ -1,0 +1,19 @@
+{
+  "protocol_id": "en01-sensitivity-v1",
+  "frozen_at_utc": "2026-10-31T20:13:00.115926+00:00",
+  "code_revision": "633cb1b27f0ed5ad2ef20fe51d1a480549e4a41b",
+  "files": {
+    "configs/designs.json": "a88d103352f2b881f08156957dc58e4a9c2a16ab12ab33142accee7749ce1629",
+    "data/manifests/weather.json": "3041b7b65674561fa515670b34b0c5a5c3cffad582a6d5fac614a490f3bc02ac",
+    "environment.json": "6bee51a1ed4e0eb9264b2ac9721bb661382ebc9cd2a3c09aa763da23bf6337cf",
+    "protocols/study.json": "e0e981235934b08b656d986d99548c7855bc666fe0a665064e7c0e1e03c8f134",
+    "scripts/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "scripts/study.py": "bd4aeca572e2cee1d330b181b579975e47d463833e90b3741e5a987743028f69",
+    "src/solar_capture/__init__.py": "61dbe26383a1ffdf8ed0d310e4c39aa489038414762b6ed11647c75b2756563e",
+    "src/solar_capture/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "src/solar_capture/cli.py": "e1108d308a10583c9af1e429e7a351d7554318a5a5e0ef97ac9becf88e00eaa7",
+    "src/solar_capture/comparison.py": "3bd0dc957e926522dcca88deb00bfad2cccf24148db5c78f38e0d751c75c23c1",
+    "src/solar_capture/fixtures.py": "ca1c167866cdbaf9a1d08ec09587f663f355746d14b182a9dad05009d7e649e4",
+    "src/solar_capture/model.py": "0424715e191fb96f4ee735e61175d084614fbad916dccd524c4b5d97e70de92d"
+  }
+}
