@@ -1,0 +1,7 @@
+{
+  "python": ">=3.11",
+  "runtime_dependencies": [],
+  "contract_validator": "research-contracts==0.1.0",
+  "validator_dependencies": ["jsonschema==4.24.0", "referencing==0.30.2"],
+  "installation": "No dependencies installed for this task; reuse existing read-only validator dependencies."
+}
