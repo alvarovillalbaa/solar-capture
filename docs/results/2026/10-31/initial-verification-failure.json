@@ -1,0 +1,8 @@
+{
+  "status": "FAIL_CORRECTED",
+  "check": "FND-01 dataset rights metadata",
+  "failure": "redistribution value unknown is not an allowed contract enum",
+  "correction": "Use requires_review because no redistribution license is assigned",
+  "study_changed": false,
+  "subsequent_full_proof": "source-export.json"
+}

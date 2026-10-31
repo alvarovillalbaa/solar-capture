@@ -1,0 +1,103 @@
+{
+  "CLI": "PASS",
+  "annual_traces_independently_integrated": 18,
+  "counts": {
+    "cold-windy": {
+      "failed": 0,
+      "incomplete": 0,
+      "infeasible": 0,
+      "valid": 10
+    },
+    "cool-clean": {
+      "failed": 0,
+      "incomplete": 0,
+      "infeasible": 0,
+      "valid": 10
+    },
+    "high-albedo": {
+      "failed": 0,
+      "incomplete": 0,
+      "infeasible": 0,
+      "valid": 10
+    },
+    "holdout": {
+      "failed": 0,
+      "incomplete": 0,
+      "infeasible": 0,
+      "valid": 60
+    },
+    "hot-lossy": {
+      "failed": 0,
+      "incomplete": 0,
+      "infeasible": 0,
+      "valid": 10
+    },
+    "hot-still": {
+      "failed": 0,
+      "incomplete": 0,
+      "infeasible": 0,
+      "valid": 10
+    },
+    "irradiance-extreme": {
+      "failed": 0,
+      "incomplete": 0,
+      "infeasible": 0,
+      "valid": 10
+    },
+    "low-albedo": {
+      "failed": 0,
+      "incomplete": 0,
+      "infeasible": 0,
+      "valid": 10
+    },
+    "missing-week": {
+      "failed": 0,
+      "incomplete": 10,
+      "infeasible": 0,
+      "valid": 0
+    },
+    "optical-only": {
+      "failed": 0,
+      "incomplete": 0,
+      "infeasible": 0,
+      "valid": 10
+    },
+    "outage": {
+      "failed": 0,
+      "incomplete": 0,
+      "infeasible": 0,
+      "valid": 10
+    },
+    "pilot": {
+      "failed": 0,
+      "incomplete": 36,
+      "infeasible": 0,
+      "valid": 0
+    },
+    "search": {
+      "failed": 0,
+      "incomplete": 0,
+      "infeasible": 0,
+      "valid": 48
+    },
+    "soiled-shaded": {
+      "failed": 0,
+      "incomplete": 0,
+      "infeasible": 0,
+      "valid": 10
+    }
+  },
+  "empirical_validation": false,
+  "fnd01_envelopes": 17,
+  "fresh_installation": false,
+  "human_review": false,
+  "max_normalized_integration_discrepancy": 0.0,
+  "provider_calls": 0,
+  "python": "3.12.14",
+  "scheduled_rows_replayed": 254,
+  "spend_EUR": 0,
+  "status": "PASS",
+  "table_and_figure": "PASS",
+  "tamper_rejection": "PASS",
+  "unit_tests": 20
+}
