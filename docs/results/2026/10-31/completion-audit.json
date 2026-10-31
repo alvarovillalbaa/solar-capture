@@ -1,0 +1,22 @@
+{
+  "objective": "Develop one dependency-ready specification from the source ZIP end to end",
+  "selected_spec": "EN-01",
+  "scope_authority": "EN-01 section 7 explicitly allows a sensitivity-study artifact when measured optical parameters/reference output cannot be obtained; user defers review",
+  "requirements": [
+    {"item": "Read source and choose next ready spec", "evidence": "docs/sources/package-provenance.json and execution.md; inspected dependency graph and existing delivery state", "status": "PASS"},
+    {"item": "T01 measurement boundary", "evidence": "docs/references/model.md", "status": "PASS"},
+    {"item": "T02 rights, provenance, units, gaps and split manifests", "evidence": "data/manifests/weather.json, configs/designs.json, results/contracts/dataset.json", "status": "PASS_SYNTHETIC_ONLY"},
+    {"item": "T03 baseline and independent reference/integration checks", "evidence": "20 unit tests and 18 independent annual integrations in source-export.json", "status": "PASS"},
+    {"item": "T04 matched optical/thermal factorial and stresses", "evidence": "12 designs, fixed-temperature ablation, 8 stresses and 2 parameter corners in results/main/study.json", "status": "PASS"},
+    {"item": "T05 pre-outcome protocol, code, budget and holdout freeze", "evidence": "protocols/freeze.json; original raw commit chronology in source-history.json", "status": "PASS"},
+    {"item": "T06 complete table, hypotheses, thesis and replay", "evidence": "254 rows, reports/comparison.csv, sensitivity.svg, thesis.md; gitless source export", "status": "PASS_SENSITIVITY_RELEASE"},
+    {"item": "Pure API, validation, named experiment CLI and offline example", "evidence": "src/solar_capture, examples and CLI checks in verifier receipt", "status": "PASS"},
+    {"item": "FND-01 artifact/dataset/experiment/result compatibility", "evidence": "17 schema/semantic/payload/bundle validations and tamper rejection", "status": "PASS"},
+    {"item": "Publication and integration", "evidence": "Private GitHub PR1 merged at 6cc23f1d757e4bcbdc330986a8870af3e8db6e83; published tree equals local source tree", "status": "PASS"},
+    {"item": "Review", "evidence": "User says no review required; no independent human scientific review asserted", "status": "DEFERRED_BY_USER"},
+    {"item": "Measured annual yield, material feasibility, empirical climate transfer", "evidence": "No measured data acquired; hypotheses explicitly unresolved", "status": "OUTSIDE_PERMITTED_SENSITIVITY_CLAIM"},
+    {"item": "Physical/product extension", "evidence": "No actuator, fabrication, grid connection or aircraft extrapolation", "status": "NOT_INITIATED"}
+  ],
+  "remaining_required_development_actions": [],
+  "completion": "Development delivery complete; empirical research and physical/product qualification are not established"
+}
