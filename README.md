@@ -1,5 +1,9 @@
 # solar-capture
 
+<!-- project-family:start -->
+> **Project family:** [Engineering Research](https://github.com/alvarovillalbaa#engineering-research) · **Area:** Energy
+<!-- project-family:end -->
+
 Last updated: 2026-10-31
 
 EN-01: an offline photovoltaic sensitivity toolkit. It separates incident and
