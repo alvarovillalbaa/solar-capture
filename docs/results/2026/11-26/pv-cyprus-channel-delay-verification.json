@@ -1,0 +1,84 @@
+{
+  "study": "en01/pv-cyprus-channel-delay/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "f498b0a8a76a223a3c51143ae6283d6a7e5a2c2dfb5d59a5e4d0fb35d6bc635f",
+  "source": {
+    "doi": "10.5281/zenodo.15779578",
+    "license": "CC BY 4.0",
+    "publisher_csv_sha256": "19db4546dfd20e2ce6e43ddefac42efff1be8ac8d0b85e8519e337223eb7493a",
+    "predecessor_receipt_sha256": "cdebd64748e7d5713fb714a776fee3580236458dd9b4686280a1afc9366f31b8",
+    "source_rows": 35136,
+    "label_cadence_s": 900,
+    "scored_months": 12,
+    "whole_archive_scheduled_links": 12708,
+    "whole_archive_matched_links": 12689,
+    "whole_archive_refused_links": 19,
+    "june_selection_links": 1228,
+    "later_scored_september_may_links": 8909
+  },
+  "primary": {
+    "june_selected_offset_s": 0,
+    "grid_offsets_s": [-900, -600, -300, 0, 300, 600, 900],
+    "months_with_strict_grid_minimum_at_zero": 12,
+    "strict_improvement_in_every_evaluation_month": false,
+    "september_may_mean_symmetric_change_percent_display": {"-300": 6.539, "0": 1.522, "300": 6.221},
+    "retrospective_discovery_neighborhoods": 18,
+    "nearby_link_count": 90,
+    "common_offset_s_with_linkwise_adjustments": [
+      ["-4303742383092600/7082630929981", "-96849813131350/206439459719"]
+    ],
+    "common_offset_s_with_shared_sample_adjustments_and_fixed_coefficient": [],
+    "common_offset_s_with_shared_sample_adjustments_and_samplewise_coefficient": [],
+    "incompatible_neighborhoods_with_fixed_coefficient": 7,
+    "incompatible_neighborhoods_with_samplewise_coefficient": 3,
+    "samplewise_coefficient_bounds_per_K": ["-0.006", "-0.002"]
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "independent_main_grid_point_scores": 177646,
+    "independent_main_neighborhood_rows": 108,
+    "independent_consistent_sample_neighborhoods": 18,
+    "calibration_recorded_before_later_month_scores": true,
+    "consistent_samples_and_wide_range_methods_pinned_after_main_result": true,
+    "focused_unit_tests_per_python": 5,
+    "native_unit_tests": 20,
+    "native_synthetic_replayed_outcomes": 254,
+    "native_independent_annual_integrals": 18,
+    "native_fnd01_envelopes": 17,
+    "native_maximum_normalized_integration_discrepancy": 0.0,
+    "native_verifier_python": "3.11.8",
+    "main_gitless": {
+      "replay_python": "3.11.16",
+      "audit_python": "3.12.14",
+      "files": 42,
+      "logical_bytes": 7335309,
+      "sha256_manifest_sha256": "3f92939bf1e54eb5dda754c677a5ad4e457f52b293c9194cd85abd6ae9cc9cc2",
+      "byte_identical_study": true,
+      "denial_probes": ["socket creation", "DNS", "original checkout read", "file write", "directory creation"],
+      "tamper_refusals": ["wrong freeze pin", "changed publisher CSV", "changed calibration", "false maximum simultaneous count"]
+    },
+    "consistent_samples_gitless": {
+      "replay_python": "3.11.16",
+      "audit_python": "3.12.14",
+      "files": 44,
+      "logical_bytes": 7351317,
+      "sha256_manifest_sha256": "ec6f873a0bb837044d908e2816a7d690e8866c56a587a7dfa8d9183628649d3c",
+      "byte_identical_results": true,
+      "five_network_and_file_denial_probes": true
+    },
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/pv-cyprus-channel-delay-v1/freeze.json": "f498b0a8a76a223a3c51143ae6283d6a7e5a2c2dfb5d59a5e4d0fb35d6bc635f",
+    "successors/pv-cyprus-channel-delay-v1/results/first-attempt.json": "21a440b70a45ffc0dfff989ccb1b55fb07294bc068f1a85a925f4240cec927c1",
+    "successors/pv-cyprus-channel-delay-v1/results/calibration.json": "fd5e3a62d27dab07a4da926d419cfc191b6bbfdd50a5ea6466e850be590d7e04",
+    "successors/pv-cyprus-channel-delay-v1/results/study.json": "34bfea05faf152808bea35b26a175977908856913ab0105b2dfd4f9ec7c0f299",
+    "successors/pv-cyprus-channel-delay-v1/coupled.py": "673c3f13ef2af867cc3317ea726c1dd1d5e089189177a99512a9728b8f263c3a",
+    "successors/pv-cyprus-channel-delay-v1/audit_coupled.py": "563561a44b8f33a01b2f67bdd0c6b345f8e9085a8d5f04ee0a20d8993484fad2",
+    "successors/pv-cyprus-channel-delay-v1/continuity.md": "bfe8f395af6a711bc472c4eebbab2a2163744a68122f120dff43639de2bbf9f3",
+    "successors/pv-cyprus-channel-delay-v1/results/consistent-samples.json": "0b201d1e2b68445e671830ab2cbd379d5b2d24dc7440152aac42870ec1384633",
+    "successors/pv-cyprus-channel-delay-v1/results/continuity-audit.json": "2ae55c3b1a959ef2442d8ba7741b95436ea5991623b2925717e1692a99bbdb3c",
+    "docs/results/2026/11-26/pv-cyprus-channel-delay-findings.md": "b45ab87b3eb8a6f5eaa653bfff762a041142a8cbc4e77aa8d79bd9d5b2223715"
+  },
+  "scope": "Retrospective constant channel-reassociation study on a single installation, affine light response and registered offset sensitivity. Actual sensor timing, nonuniform delays, shading and physical cause remain open."
+}

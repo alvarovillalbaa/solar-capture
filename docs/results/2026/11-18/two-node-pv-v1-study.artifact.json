@@ -1,0 +1,37 @@
+{
+  "artifact_id": "EN-01:two-node-pv:1.0.0:study",
+  "artifact_type": "TwoNodePVThermalStudy",
+  "evidence_class": "derived",
+  "limitations": [
+    "Authored two-node proxy,not a calibrated physical layer stack or measured cell/back sensor mapping. Same32exposed inputs;no new observation,holdout or annual inference.",
+    "Total heat capacity and combined convection preserved;internal transfer cancels globally. Rear-temperature electrical readout is diagnostic only,not a different thermal plant.",
+    "Reported extrema are sampled. Numerical refinement and independent Heun agreement are not continuous bounds,formal proofs or empirical uncertainty.",
+    "Earlier1.0.0 and1.0.1numerical failures remain false and immutable. Payload numerical status is RETAINED_NUMERICAL_FAILURE.",
+    "No physical/material qualification,operating authority,new dependency,source export,fresh-install proof,publication or recovered-data merge.",
+    "FND validates structural/raw integrity,not physical truth or numerical acceptance."
+  ],
+  "payload_path": "successors/two-node-pv-v1/results/study.json",
+  "payload_schema": "en01/two-node-pv-study/1.0.0",
+  "payload_sha256": "c46d46474d4464d6db949e2f1292bac090f1a5ec8742346f7e56e17fadaf19dd",
+  "producer_version": "en01/two-node-pv/1.0.0",
+  "project_id": "EN-01",
+  "provenance": {
+    "created_at": "2026-11-18T14:30:02.699415+00:00",
+    "parent_artifact_ids": [
+      "EN-01:c0fa4965d69f9bc9001c7817dd36f618891c36955eb3f079a35c0c738ff2a1ea"
+    ],
+    "producer_revision": "sha256:162738313bc4c1961b3155d1aaec5f362d64602f1bd4bec2cd16aabd7cbcfad5",
+    "source_refs": [
+      "urn:sha256:a887c7b0c4a75dd007564cf8ffc011c2fc00509bf8a48761560863d9b455d62f",
+      "urn:sha256:2af8abebdb5ae2eddc17bcdbf6ea7ae45439088bd88996b29081c1035b4d0314"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "capacity_per_aperture": "J/m2/K",
+    "conductance_per_aperture": "W/m2/K",
+    "energy": "J",
+    "temperature": "K",
+    "time": "s"
+  }
+}

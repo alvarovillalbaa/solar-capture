@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "study": "en01/pv-export-cap-bias/1.0.0",
+  "scope": "Fixed export ceiling applied to matched averages of already sampled aggregate AC generation. Household load, actual grid export and intra-bin behavior are outside the estimand.",
+  "source": {
+    "dataset_doi": "10.48726/6hayh-x0h25",
+    "ramp_receipt_sha256": "da1e2e10c971ec4420f467e78cf49dcbf5683f54554b174af3a9bc279bdce296",
+    "projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+    "source_days": 92,
+    "matched_quarter_hours": 8729,
+    "missing_quarter_hours": 11,
+    "native_ten_second_bins": 785610
+  },
+  "primary": {
+    "cap_W": 2100,
+    "native_reference_kWh_rounded": 1667.058,
+    "aggregation_bias_kWh_rounded": {"60": 9.650, "300": 31.414, "900": 57.382},
+    "global_maximum_bias_kWh_rounded": {"60": 10.866, "300": 34.032, "900": 59.963},
+    "global_first_maximizing_cap_W_rounded": {"60": 2606.667, "300": 2501.233, "900": 2383.700}
+  },
+  "checks": {
+    "frozen_files": 6,
+    "capture_python": "3.12.14",
+    "independent_exact_knot_energies": 330894,
+    "independent_registered_cap_blocks": 20,
+    "independently_reconstructed_curve_digests": 12,
+    "gitless_replay": {
+      "python": "3.11.16",
+      "files": 18,
+      "bytes": 10120554,
+      "socket_and_dns_probes_denied": 2,
+      "byte_identical": true,
+      "independent_audit_replayed": true
+    },
+    "wrong_pin_duplicate_freeze_duplicate_capture_and_changed_protocol_refused": true,
+    "successor_unit_tests_per_interpreter": 3,
+    "owner_unit_tests": 20,
+    "owner_git_diff_check": "PASS",
+    "owner_native_replay": {
+      "pilot_sha256": "743bb3dbd9276385390637f720cf12581aa60206c226360dbd09195e6906c470",
+      "main_sha256": "3d013fa71b4d575acc896084db1916fc29ec74a5b8dedffc383aa397f829b384"
+    }
+  },
+  "files_sha256": {
+    "successors/pv-export-cap-bias-v1/freeze.json": "3155413528e97302c0ab7b3f584176c8b38b4dc6b16433caa1be9697041739c6",
+    "successors/pv-export-cap-bias-v1/results/first-attempt.json": "71794b55ddd42b1c5a8285975dd86facef6112cf197a9443f496aac3fdd5f93c",
+    "successors/pv-export-cap-bias-v1/results/study.json": "8445c35e285b89b465fe7bfa793b89b296b490e4b4ec06fab8e76232930c7b53",
+    "docs/results/2026/11-25/pv-export-cap-bias-findings.md": "288b7b73109856268e9f86cac6cc2895c33ba4f8bc1ba043f46c8c6e7131dfa9"
+  }
+}

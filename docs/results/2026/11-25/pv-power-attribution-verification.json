@@ -1,0 +1,45 @@
+{
+  "counts": {
+    "excluded_links": 371,
+    "matched_power_links": 3152,
+    "refusal_reasons": {
+      "irradiance_outside_workbook": 269,
+      "measured_temperature_outside_screen": 1,
+      "missing_power": 128
+    },
+    "score_roles": 28368,
+    "thermal_links": 3523
+  },
+  "files_sha256": {
+    "solar-capture/docs/results/2026/11-25/pv-power-attribution-development.json": "acaa9d743ea68d9ba7ab7580839d4467714901087755dc3983b8efd8bd02a74a",
+    "solar-capture/docs/results/2026/11-25/pv-power-attribution-findings.md": "d63f7bee617d712ae2c07fd0096d04a965728b9e66a742a11a46e3bd6907694c",
+    "solar-capture/docs/results/2026/11-25/pv-power-attribution-first.json": "537ce66ba85c5523b11dbda90d16bf4176d6acf244427fcbb464e9c5b44c101f",
+    "solar-capture/docs/results/2026/11-25/pv-power-attribution-native.json": "b48576b2783e31422273243cda105f88971377c6eccf7db2815cd24c7964e656",
+    "solar-capture/docs/results/2026/11-25/pv-power-attribution-python311.json": "74f786fae0b45ee2073256fef455778e414ec0d2af20aea504d7cd6c1937e922",
+    "solar-capture/docs/results/2026/11-25/pv-power-attribution-python312.json": "231f9d34137d280210991a00edb3720d28bad21256597aedf694f303b2d945cb",
+    "solar-capture/docs/results/2026/11-25/pv-power-attribution-workspace.json": "bf54c488a390d310752a5566e0462eef86f4addc99915b8939e40c9ad929179a",
+    "solar-capture/successors/pv-power-attribution-v1/README.md": "d9cf03d01a490dc646ec8be5276fce5e08b3052c4354be78c88ab2b5c2f9f37a",
+    "solar-capture/successors/pv-power-attribution-v1/freeze.json": "c60929fb5290f38823a6ea20cdec4d932229d5acf9c4fb2c0386df64ec34d12d",
+    "solar-capture/successors/pv-power-attribution-v1/power_audit.py": "ac81ed97c9bd1da4e53ca86892d1ea71acf4f12be0fe2263dabe93b260f9ad87",
+    "solar-capture/successors/pv-power-attribution-v1/protocol.json": "8fcc96e4e8784df990c76323b6190e66616b759e1c1453386b575c150ded43ff",
+    "solar-capture/successors/pv-power-attribution-v1/results/audit.json": "83b3491972e87950812d65e2e8d685a9426edd157f05799adb7a4885d812b67a",
+    "solar-capture/successors/pv-power-attribution-v1/results/first-attempt.json": "7490418e7ec903bb4e451787f8c55eef54d362e471d567c0f5be73860d570fe2",
+    "solar-capture/successors/pv-power-attribution-v1/results/study.json": "df70401f3c6a92a7105e662930638fdba6cb0366d442f2ec070b6544771d35ce",
+    "solar-capture/successors/pv-power-attribution-v1/run.py": "bf029fdbfaeec3f94b3632b6b951d0f7374752bfd635e3b8968e1f42c6278273",
+    "solar-capture/successors/pv-power-attribution-v1/source.py": "b16a6365dde2e13c000e2cbf475a8dd17e4dc6522c07a6ccc34903b639b3f848",
+    "solar-capture/successors/pv-power-attribution-v1/tests/test_power.py": "7f56d383b096c2b9937deb086ec51ef7fd081f1849daf3b13269ed2a55ae14d6"
+  },
+  "freeze_sha256": "c60929fb5290f38823a6ea20cdec4d932229d5acf9c4fb2c0386df64ec34d12d",
+  "fresh_installation": false,
+  "measured_point_pmax": true,
+  "net_ac_or_annual_yield_validated": false,
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "physical_validation": false,
+  "preexisting_owner_files_preserved_except_readme": 958,
+  "scientific_sha256": {
+    "audit": "83b3491972e87950812d65e2e8d685a9426edd157f05799adb7a4885d812b67a",
+    "study": "df70401f3c6a92a7105e662930638fdba6cb0366d442f2ec070b6544771d35ce"
+  },
+  "status": "PASS"
+}

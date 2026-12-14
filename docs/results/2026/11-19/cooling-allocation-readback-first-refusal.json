@@ -1,0 +1,16 @@
+{
+  "status": "FAIL",
+  "command": "python3 -B docs/results/2026/11-19/cooling_allocation_workspace.py native",
+  "returncode": 1,
+  "failed_child_mode": "check_cooling_allocation.py negative --check on Python3.11",
+  "failed_assertion": "path.read_bytes() == common.encoded(value)",
+  "receipt": "cooling-allocation-negative-reports.json",
+  "reason": "The postcapture checker source hash changed when its native-integrity mode was added after the first negative-control capture. Exact receipt readback therefore refused its old source_sha256. No scientific-stage file or first result changed.",
+  "native_unit_checks_before_refusal": 2,
+  "native_integrity_check_before_refusal": "PASS",
+  "scientific_freeze_sha256": "d969ce81f2b33a4194c971125f7d5ef8e9298b27ed7c8e29aeaea765d4b8415a",
+  "scientific_model_or_results_changed": false,
+  "discrepancy_is_numerical_gate_failure": false,
+  "first_negative_receipt_preserved": true,
+  "correction": "Capture a separate1.0.1postcapture-control receipt for the final checker,then compare every outcome field with the first receipt and replay on both runtimes. Native tests and integrity already passed;they need not be repeated."
+}

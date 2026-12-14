@@ -1,0 +1,68 @@
+{
+  "correct_pin_controls": {
+    "audit": "PASS",
+    "replay": "PASS"
+  },
+  "denial_probes_per_process": 8,
+  "exact_replay": true,
+  "files_sha256": {
+    "docs/results/2026/11-25/pv-lab-matrix-verification.json": "fe2670351d939df312c7e0d69839d6bccbdc843d5c72921e77db200817f654f6",
+    "docs/results/2026/12-02/pv-sparse-lab-transfer-verification.json": "b65b2e46551430cdee20ff179aa0f4392c203b3b4d8f867df461d6326ea783d6",
+    "scripts/verify_capped_dispatch_export.py": "bd2b2fce72a77afaf46442b7e3fa5ee88b9ae5ada19535f16be456eb52005045",
+    "scripts/verify_pv_ranking_export.py": "6731f1ce6c24449d6b77c61083b859f6c5462e079a5923259196072e474acd2b",
+    "successors/measured-module-intake-v1/raw/2018_07.csv": "40d84aaea31995b619dcd86fdd2a42d5ae0c35e75b53fe4bad3cd5369f858a4b",
+    "successors/measured-module-intake-v1/raw/IEC61853_1-2.xlsx": "22a6ae417ebda8738be107013aa0859fbda7f34d0e77ad9373a60d1a58c0780d",
+    "successors/pv-august-holdout-v1/raw/2018_08.csv": "7d60fef02c0ee3bc79fc45a8dccadf651410a40e5c69b5c376e9f322dd2c7078",
+    "successors/pv-lab-matrix-v1/README.md": "d0de0c4f4462cc4f47585750873bb664e0cc58d88973d971d3e71c24bff7a3d7",
+    "successors/pv-lab-matrix-v1/freeze.json": "6b007c93563b64d33b0e23d946078f54e822ab42826d004ddb5edb3e9eedac0e",
+    "successors/pv-lab-matrix-v1/independent.py": "314b98981814ae8eaac046437022f4f6e48a8a35763e47ec7f8ecee493ccc291",
+    "successors/pv-lab-matrix-v1/matrix.py": "76fa4be1ad2574341dd7af492d0826d9f010b5fab59382b5853c104328dafeb9",
+    "successors/pv-lab-matrix-v1/protocol.json": "c7c3a76b54409e25f5ce5d0c7fb46be1d4ce5fd2419ec8d69fcf7dc5ca37c9ef",
+    "successors/pv-lab-matrix-v1/run.py": "09e6f4cd024e517b3492eedb810fd57f6c1600cbdc2e6a9a3bc148df2dba2cdc",
+    "successors/pv-lab-ranking-uncertainty-v1/README.md": "ef46ac8a743ede7c171668a5ad27365ea586e6fb2043381409b341c37ef2bfb0",
+    "successors/pv-lab-ranking-uncertainty-v1/audit_ranking.py": "2ea129fa9b4b3524fbb2f7c2a37c0191ee28e04133b7eed09384704793573bf3",
+    "successors/pv-lab-ranking-uncertainty-v1/freeze.json": "86bca25eaf25d65174ea239c1e809d721ad901e8eac8b92e8e8f8ca8b3038af2",
+    "successors/pv-lab-ranking-uncertainty-v1/protocol.json": "49eea199f83a32037402045b248500c23981f3f0146d76172de3aecfc6eafe13",
+    "successors/pv-lab-ranking-uncertainty-v1/results/first-attempt.json": "8940d987ffe7897ccff851a907ae4f12b552c62d39407dd496da0c4f61b72bdc",
+    "successors/pv-lab-ranking-uncertainty-v1/results/study.json": "132efafb493d8dedb84814cf9e2c8663188c77412c5565d901032d513ea0a390",
+    "successors/pv-lab-ranking-uncertainty-v1/run_ranking.py": "d2b51efd4736df4f20a81501dc785e7e0d8eb7df2477f8d685f5010682f9cc11",
+    "successors/pv-power-attribution-v1/protocol.json": "8fcc96e4e8784df990c76323b6190e66616b759e1c1453386b575c150ded43ff",
+    "successors/pv-power-attribution-v1/source.py": "b16a6365dde2e13c000e2cbf475a8dd17e4dc6522c07a6ccc34903b639b3f848",
+    "successors/pv-sparse-lab-transfer-v1/README.md": "82edba7f8b95cac1ce07976fe27e4c27f01eea365a05add94b0670d19fd6a9d8",
+    "successors/pv-sparse-lab-transfer-v1/freeze.json": "16555c3684b17ae13e712bb1a7d35d2464df4d95446aa24792ebd80bf5aafb46",
+    "successors/pv-sparse-lab-transfer-v1/independent_tri.py": "7339180484488e829fdd620a742fb6d7ecb32522b9daf4092c5fbb9dbcf6cfa3",
+    "successors/pv-sparse-lab-transfer-v1/protocol.json": "035ed75697d6032a5d7d913150ad2af404a2c878448b65f64f8065cce4849f51",
+    "successors/pv-sparse-lab-transfer-v1/results/first-attempt.json": "38773ec7f33b2b6f7994587a617a11fbc6def7bbc1de8703f902e811cd2fbc88",
+    "successors/pv-sparse-lab-transfer-v1/results/study.json": "bd6b928aba5b066a2038372df0b492336f9d5873bcb521ef1d5497dda36b1970",
+    "successors/pv-sparse-lab-transfer-v1/run_tri.py": "9283872141c4d5f4c28938925ff81e77b752bb4ff84f1880ce5b6c4a0b9504a2",
+    "successors/pv-sparse-lab-transfer-v1/triangle.py": "29914d5730c9e7fd5613d5628bb0c1c1620851ff9c433c843b1ddab0e73256bd"
+  },
+  "freeze_sha256": "86bca25eaf25d65174ea239c1e809d721ad901e8eac8b92e8e8f8ca8b3038af2",
+  "gitless": true,
+  "independent_audit": {
+    "evaluated_tie_vertices": 30893,
+    "freeze_sha256": "86bca25eaf25d65174ea239c1e809d721ad901e8eac8b92e8e8f8ca8b3038af2",
+    "group_memberships_checked": 8571,
+    "july_gain_conditions": 3,
+    "paired_cohort_comparisons": 24,
+    "source_rows_checked": 6998,
+    "status": "PASS",
+    "study": "en01/pv-lab-ranking-uncertainty/1.0.0",
+    "study_sha256": "132efafb493d8dedb84814cf9e2c8663188c77412c5565d901032d513ea0a390",
+    "toy_controls": 627
+  },
+  "logical_bytes": 1053595,
+  "payload_bytes_copied": 0,
+  "runtimes": {
+    "audit": "Python 3.12.14",
+    "replay": "Python 3.11.16"
+  },
+  "source_files": 30,
+  "status": "PASS",
+  "study_sha256": "132efafb493d8dedb84814cf9e2c8663188c77412c5565d901032d513ea0a390",
+  "temporary_export_removed": true,
+  "wrong_pin_controls": {
+    "audit": "wrong study pin rejected",
+    "replay": "wrong freeze pin rejected"
+  }
+}

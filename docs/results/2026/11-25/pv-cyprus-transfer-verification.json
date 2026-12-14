@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "version": "en01/pv-cyprus-transfer/1.0.0",
+  "freeze_sha256": "ed1862f099723cd9388364508c775b062039951b562447f2abb6f1807902939d",
+  "study_sha256": "1f014ca1ec64f17d82c0d7c6ddf560169b8dc517800905bbd6c6507486e11984",
+  "source": {
+    "doi": "10.5281/zenodo.15779578",
+    "license": "CC BY 4.0",
+    "native_label_seconds": 900,
+    "source_rows": 35136,
+    "accepted_original_swiss_training_links": 3073,
+    "independent_csv_fields_reconciled": 4
+  },
+  "artifacts_sha256": {
+    "successors/pv-cyprus-transfer-v1/acquisition.json": "4c792f8957583712670fe8aa52914ed2fe6e3ef021879f3864878a5cf7775fdd",
+    "successors/pv-cyprus-transfer-v1/raw/cyprus-2015-2016.csv": "19db4546dfd20e2ce6e43ddefac42efff1be8ac8d0b85e8519e337223eb7493a",
+    "successors/pv-cyprus-transfer-v1/freeze.json": "ed1862f099723cd9388364508c775b062039951b562447f2abb6f1807902939d",
+    "successors/pv-cyprus-transfer-v1/results/first-attempt.json": "1ee1578fd721892b3275671c24cb84263eabfaa08e462a55814646a4af0df54f",
+    "successors/pv-cyprus-transfer-v1/results/study.json": "1f014ca1ec64f17d82c0d7c6ddf560169b8dc517800905bbd6c6507486e11984",
+    "docs/results/2026/11-25/pv-cyprus-transfer-findings.md": "d8ba1f8426f58d46584ea24840f053e4e5c1e76e4f61571d0df56ad15e644f15"
+  },
+  "counts": {
+    "accepted_links": 34770,
+    "primary_daylight_links": 2552,
+    "repeated_original_update_predictions_checked": 347700,
+    "total_scored_arm_link_roles": 486780
+  },
+  "checks": {
+    "original_archive_length_and_publisher_md5": true,
+    "forecast_reconstruction_tolerance_K": 1e-9,
+    "focused_unit_tests_per_python": 3,
+    "owner_unit_tests": 20,
+    "owner_core_replayed_rows": 254,
+    "owner_independent_annual_integrals": 18,
+    "owner_fnd01_envelopes": 17,
+    "owner_git_diff_check": "PASS",
+    "workspace_unit_tests": 18,
+    "isolated_successor_replay": {
+      "files": 49,
+      "bytes": 8572222,
+      "capture_python": "3.12",
+      "replay_python": "3.11.16",
+      "network_probes_denied": 2,
+      "byte_identical": true
+    },
+    "rejected": [
+      "wrong freeze pin",
+      "repeat capture",
+      "changed source bytes"
+    ]
+  },
+  "scope": "External-site module temperature forecasting under inferred channel semantics and held archived origin weather. No transfer of electrical energy yield, sensor timing identification, or field actuation."
+}

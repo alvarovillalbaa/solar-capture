@@ -1,0 +1,181 @@
+{
+  "counts": {
+    "AST_files": 19,
+    "strict_JSON_files_before_final_receipts": 64,
+    "whitespace_files_before_final_receipts": 122
+  },
+  "exact_replay_acceptance_not_claimed_by_this_static_check": true,
+  "git_diff_checks": [
+    {
+      "exit_code": 0,
+      "repository": "research-contracts",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "decision-runtime",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "solar-capture",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "storage-density",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "energy-orchestration",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "thermal-efficiency",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "demand-flexibility",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "sensing-aircraft",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "civilian-air-taxi",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "propulsion-architectures",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "drone-coordination",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "propulsion-durability",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "coupled-flight-validation",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "reflight-inspection",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "propellant-management",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "evaluation-lab",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "factuality-uncertainty",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "data-feedback",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "objectives-oversight",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "context-memory",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "photonic-agents",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "nanochat",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "low-level-code-exploration",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "distilroberta-finetuned-financial-news-sentiment-analysis",
+      "stderr": "",
+      "stdout": ""
+    }
+  ],
+  "local_markdown_targets_before_owner_receipt": 154,
+  "navigation_edits": [
+    "README.md",
+    "research-workspace.json",
+    "solar-capture/README.md"
+  ],
+  "owner_prior_non_navigation_bytes_and_mtime_unchanged": 124,
+  "pending_target": "solar-capture/docs/results/2026/11-18/two-node-pv-verification.json",
+  "prior_owner_and_root_README_content_preserved_except_explicit_additions_and_date": true,
+  "prior_raw_bindings_reopened": 2954,
+  "prior_raw_bindings_unchanged": 2951,
+  "root_unit_command": [
+    "python3",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests/unit",
+    "-p",
+    "test_workspace.py"
+  ],
+  "root_unit_exit_code": 0,
+  "root_unit_stderr": "..................\n----------------------------------------------------------------------\nRan 18 tests in 1.001s\n\nOK\n",
+  "root_unit_stdout": "",
+  "schema_version": "two-node-pv-static-preservation/1.0.0",
+  "status": "PASS"
+}

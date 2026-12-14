@@ -1,0 +1,111 @@
+{
+  "schema": "en01-measured-validation-verification-v1",
+  "observed_on": "2026-11-16",
+  "version": "1.0.0",
+  "classification": "Exploratory observation-comparison implementation; included observations are T2 authored arithmetic",
+  "source_and_artifact_sha256": {
+    "successors/measured-validation-v1/pv_validation.py": "e064a7cf91c242a60f0d76ed2c43709d83596f448db796869bece53018ab22e7",
+    "successors/measured-validation-v1/fixtures.py": "517c617cf84f31640298a2020f1dd5e01f7e552f8c1403b0ec9058dbab013880",
+    "successors/measured-validation-v1/assess.py": "5d04b8a07107b85490d307f4e936c18ca721506839698658dca445a50e59c43b",
+    "successors/measured-validation-v1/tests/test_validation.py": "3c6dcbb5f1909e207a9495a1393fd8780094bfd57eee134c0516e5984994a250",
+    "successors/measured-validation-v1/examples/request.json": "ef6f143160163f888de70781e8160d56422165fd557b6ff34ff43175828cd9a9",
+    "successors/measured-validation-v1/results/example.json": "99bbf099878fdbd920a228e3fd93835567140541c9e319c4bab400e60cdbd0e3",
+    "src/solar_capture/model.py": "0424715e191fb96f4ee735e61175d084614fbad916dccd524c4b5d97e70de92d",
+    "protocols/freeze.json": "1f6c80751f293f97078aace790087df7a402fb9fbc5daea798fef7b331849d8a",
+    "protocols/study.json": "e0e981235934b08b656d986d99548c7855bc666fe0a665064e7c0e1e03c8f134",
+    "results/main/study.json": "3d013fa71b4d575acc896084db1916fc29ec74a5b8dedffc383aa397f829b384",
+    "results/pilot/study.json": "743bb3dbd9276385390637f720cf12581aa60206c226360dbd09195e6906c470"
+  },
+  "checks": {
+    "successor_unit_tests": {
+      "status": "PASS",
+      "tests": 16,
+      "command": "PYTHONPATH=src:successors/measured-validation-v1 python3.12 -B -m unittest discover -s successors/measured-validation-v1/tests"
+    },
+    "legacy_unit_tests": {
+      "status": "PASS",
+      "tests": 20,
+      "command": "PYTHONPATH=src python3.12 -B -m unittest discover -s tests/unit"
+    },
+    "legacy_freeze": {
+      "status": "PASS",
+      "entries": 12
+    },
+    "legacy_exact_replay": {
+      "status": "PASS",
+      "command": "PYTHONPATH=src:. python3.12 -B scripts/study.py replay",
+      "pilot_sha256": "743bb3dbd9276385390637f720cf12581aa60206c226360dbd09195e6906c470",
+      "main_sha256": "3d013fa71b4d575acc896084db1916fc29ec74a5b8dedffc383aa397f829b384"
+    },
+    "retained_example": {
+      "status": "PASS",
+      "scheduled_seconds": 10800,
+      "coverage_fraction": 1,
+      "conditional_numeric_disposition": "passed",
+      "empirical_acceptance": "not_established",
+      "metrics": {
+        "duration_weighted_bias_W": -100,
+        "duration_weighted_mae_W": 166.66666666666666,
+        "duration_weighted_rmse_W": 173.20508075688772,
+        "paired_energy_bias_Wh": -300,
+        "paired_observed_Wh": 6300,
+        "paired_predicted_Wh": 6000
+      },
+      "metrology_bounds": {
+        "bias_W": [
+          -110,
+          -90
+        ],
+        "rmse_W": [
+          163.60521589077368,
+          182.84784202536636
+        ],
+        "semantics": "Deterministic bounds conditional on every supplied metrology bound; no confidence level"
+      }
+    },
+    "rejection_and_retention_coverage": [
+      "campaign and whole-site-year calibration/evaluation leakage",
+      "unregistered campaign/site-year",
+      "gross/net AC, power-unit and interval-semantics mismatch",
+      "unordered, duplicated, overlapping or unmatched observation windows",
+      "missing/rejected/imputed/absent observations retain scheduled denominator",
+      "missing prediction weather cannot pair",
+      "missing metrology bounds prevent numeric acceptance",
+      "nonfinite, negative and standard-deviation-only uncertainty rejected",
+      "uncertainty/tolerance overlap remains indeterminate",
+      "source and registered scenario/design hash mismatch",
+      "rights/calibration declarations required but never certified",
+      "negative net AC preserves auxiliary imports",
+      "source inputs remain unchanged"
+    ]
+  },
+  "method_sources": [
+    {
+      "url": "https://pvpmc.sandia.gov/model-validation/model-validation-procedure/",
+      "accessed_on": "2026-11-16",
+      "use": "Primary Sandia method: errors, residuals and baseline comparisons; complete model-chain errors do not isolate a component."
+    },
+    {
+      "url": "https://pvpmc.sandia.gov/app/uploads/sites/243/2022/10/Stein_PV-Validation_Paper_2010_FINAL_SP.pdf",
+      "accessed_on": "2026-11-16",
+      "use": "Primary Sandia 2010 paper: system/measurement characterization and uncertainty; no numerical accuracy target adopted."
+    }
+  ],
+  "initial_cli_setup": {
+    "status": "corrected",
+    "error": "FileNotFoundError: successor results directory was not yet created",
+    "resolution": "Created the task-owned successor results directory, then exclusive example write and exact --check passed; no existing outcome overwritten."
+  },
+  "measured_data": {
+    "ingested_records": 0,
+    "rights_verified_datasets": 0,
+    "empirical_acceptance": "not_established"
+  },
+  "proof_limits": [
+    "Supplied rights, calibration and registration statements are not independently verified",
+    "Bounds cover supplied meter error only; weather-input/model discrepancy not automatically propagated",
+    "Net-AC residuals cannot establish coating, spectral response or optical/material feasibility",
+    "No new independent empirical study, external human review, fresh installation, hosted CI, publication or physical operation"
+  ],
+  "environment": "Existing Python 3.12; standard library; no new environment/dependencies, provider calls or purchased spend"
+}

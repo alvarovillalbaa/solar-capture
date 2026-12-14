@@ -1,0 +1,96 @@
+{
+  "CSV_tables": {
+    "two-node-pv-contrasts.csv": {
+      "cells_reopened": 2112,
+      "rows": 96,
+      "sha256": "b1c77a9f670c49668e88e2d0dc6338d722780e6f1c0d30b1813232d46cbfa108"
+    },
+    "two-node-pv-runs.csv": {
+      "cells_reopened": 7776,
+      "rows": 288,
+      "sha256": "9ca5dff9ef5d6625b38374ca3fb7e9d08612d736f8c12a1706e2c38f47e0c9a5"
+    }
+  },
+  "annual_yield_estimate": null,
+  "display_rows": [
+    {
+      "cases": 32,
+      "conductance_W_m2K": 20,
+      "illuminated_cases": 24,
+      "max_net_export_minus_isothermal_Wh": 0.0,
+      "max_rear_readout_dc_bias_fraction": 0.05415123440115338,
+      "max_sampled_front_minus_back_K": 14.179014031697363,
+      "min_net_export_minus_isothermal_Wh": -39.6151557080947,
+      "min_sampled_front_minus_back_K": -4.195826992456716,
+      "net_export_directions": {
+        "below_display_guard": 24,
+        "within_display_guard": 8
+      }
+    },
+    {
+      "cases": 32,
+      "conductance_W_m2K": 100,
+      "illuminated_cases": 24,
+      "max_net_export_minus_isothermal_Wh": 0.0,
+      "max_rear_readout_dc_bias_fraction": 0.013754678088051574,
+      "max_sampled_front_minus_back_K": 3.7683983047710967,
+      "min_net_export_minus_isothermal_Wh": -9.8735369604782,
+      "min_sampled_front_minus_back_K": -1.4128605778752785,
+      "net_export_directions": {
+        "below_display_guard": 24,
+        "within_display_guard": 8
+      }
+    },
+    {
+      "cases": 32,
+      "conductance_W_m2K": 500,
+      "illuminated_cases": 24,
+      "max_net_export_minus_isothermal_Wh": 0.0,
+      "max_rear_readout_dc_bias_fraction": 0.0029364298508133897,
+      "max_sampled_front_minus_back_K": 0.8148995308570193,
+      "min_net_export_minus_isothermal_Wh": -2.0760974203515796,
+      "min_sampled_front_minus_back_K": -0.33209143184558343,
+      "net_export_directions": {
+        "below_display_guard": 24,
+        "within_display_guard": 8
+      }
+    }
+  ],
+  "empirical_or_continuous_bounds": false,
+  "independent_sha256": "10faab81abf4ab24a3ba18b69febc7761abb163c2e90bf4450003b068a1a5656",
+  "lineage": [
+    {
+      "audit_sha256": "ecfe53d6336554ddfd79fcdd53c7495ee96926fa9f6c2759af65954f32300ac3",
+      "independent_failed_cases": 2,
+      "primary_failed_refinements": 7,
+      "status": "RETAINED_NUMERICAL_FAILURE",
+      "study_sha256": "c46d46474d4464d6db949e2f1292bac090f1a5ec8742346f7e56e17fadaf19dd",
+      "version": "en01/two-node-pv/1.0.0"
+    },
+    {
+      "audit_sha256": "bea5ce32e10be51648271504b05eb443ed591d70b31f311765ba5c3169408066",
+      "independent_failed_cases": 0,
+      "primary_failed_refinements": 2,
+      "status": "RETAINED_NUMERICAL_FAILURE",
+      "study_sha256": "cc4d853506ad456c8b13dd6c43a25ff5d7bc34e8bcce6306f43833534af61253",
+      "version": "en01/two-node-pv/1.0.1"
+    },
+    {
+      "audit_sha256": "10faab81abf4ab24a3ba18b69febc7761abb163c2e90bf4450003b068a1a5656",
+      "independent_failed_cases": 0,
+      "primary_failed_refinements": 0,
+      "status": "PASS",
+      "study_sha256": "955f3439973c6b22ef52851e6c0b17cf0e3f8aff5afe5011b093688f104cf975",
+      "version": "en01/two-node-pv/1.0.2"
+    }
+  ],
+  "maximum_independent_energy_gross_normalized": 9.64236186771863e-09,
+  "maximum_independent_temperature_difference_K": 3.902594016835792e-07,
+  "maximum_primary_refinement_energy_gross_normalized": 9.685245326317733e-09,
+  "maximum_primary_refinement_temperature_difference_K": 2.6119973654203932e-05,
+  "new_measurements": 0,
+  "physical_validation": false,
+  "source_case_and_baseline_hashes_reopened": 288,
+  "status": "PASS",
+  "study_sha256": "955f3439973c6b22ef52851e6c0b17cf0e3f8aff5afe5011b093688f104cf975"
+}

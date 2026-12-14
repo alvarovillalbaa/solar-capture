@@ -1,0 +1,56 @@
+{
+  "complete_payload_refusals": [
+    {
+      "denied": true,
+      "mutation": "run_row_removed",
+      "reason": "run matrix incomplete"
+    },
+    {
+      "denied": true,
+      "mutation": "physical_validation_promoted",
+      "reason": "physical or proxy promotion"
+    },
+    {
+      "denied": true,
+      "mutation": "cell_back_calibration_invented",
+      "reason": "physical or proxy promotion"
+    },
+    {
+      "denied": true,
+      "mutation": "proxy_promoted_to_thermal_extraction",
+      "reason": "physical or proxy promotion"
+    },
+    {
+      "denied": true,
+      "mutation": "source_case_binding_forged",
+      "reason": "source coefficients,case or baseline binding differs"
+    },
+    {
+      "denied": true,
+      "mutation": "capacity_not_preserved",
+      "reason": "capacity,readout or extrema interpretation differs"
+    },
+    {
+      "denied": true,
+      "mutation": "sampled_extrema_promoted_to_continuous_bounds",
+      "reason": "capacity,readout or extrema interpretation differs"
+    },
+    {
+      "denied": true,
+      "mutation": "primary_balance_record_changed",
+      "reason": "primary numerical gate records differ"
+    }
+  ],
+  "scope": "Eight immediate complete-report admission failures and one separate Decimal node-ledger control;the first full audit executes96independent references. No claim of a formal checker.",
+  "separate_single_ledger_control": {
+    "detected": true,
+    "front_back_global_electrical_normalized_residuals": [
+      0.04758490484319159,
+      0.04006347734648852,
+      1.273614593753937e-15,
+      0.0
+    ],
+    "mutation": "omit_internal_transfer"
+  },
+  "status": "PASS"
+}

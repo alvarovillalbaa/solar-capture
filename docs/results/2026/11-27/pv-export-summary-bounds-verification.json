@@ -1,0 +1,153 @@
+{
+  "study": "en01/pv-export-summary-bounds/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "4f94db09af13b9dc3e9ea26e6b54ef4373569a9e8a0757a15205965f543d5a26",
+  "source": {
+    "dataset": "https://data.taltech.ee/records/6hayh-x0h25",
+    "dataset_doi": "10.48726/6hayh-x0h25",
+    "parent_receipt": "docs/results/2026/11-25/pv-export-cap-bias-verification.json",
+    "parent_receipt_sha256": "c58c5453ad44b234d5270631f9f031f2e2cdb47ddd9823fd4fd72d35311f0bc8",
+    "ramp_receipt": "docs/results/2026/11-25/pv-ten-second-ramps-verification.json",
+    "ramp_receipt_sha256": "da1e2e10c971ec4420f467e78cf49dcbf5683f54554b174af3a9bc279bdce296",
+    "projection": "successors/pv-ten-second-ramps-v1/power.csv.gz",
+    "projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+    "complete_quarter_hours": 8729,
+    "ten_second_means": 785610,
+    "quarter_hours_by_source_month": {
+      "2023-06": 2845,
+      "2023-07": 2939,
+      "2023-08": 2945
+    }
+  },
+  "primary": {
+    "cap_W": 2100,
+    "native_Wh": "120028207/72",
+    "summary_envelopes_Wh": {
+      "attained_extrema": [
+        "58137421/36",
+        "123887411/72"
+      ],
+      "bands_1024": [
+        "66602556271/40000",
+        "300110039/180"
+      ],
+      "bands_256": [
+        "199966630649/120000",
+        "66690941/40"
+      ],
+      "bands_512": [
+        "299847268351/180000",
+        "100036633/60"
+      ],
+      "mean": [
+        "24800779/24",
+        "20693287/12"
+      ]
+    },
+    "summary_widths_Wh": {
+      "attained_extrema": "845841/8",
+      "bands_1024": "797071561/360000",
+      "bands_256": "106192351/120000",
+      "bands_512": "262630649/180000",
+      "mean": "16585795/24"
+    },
+    "maximum_width_over_all_nonnegative_caps": {
+      "attained_extrema": {
+        "first_maximizing_cap_W": "2327091/1000",
+        "largest_width_Wh": "67540604/625",
+        "maximum_occupied_bands_per_block": 0,
+        "occupied_band_records": 0
+      },
+      "bands_1024": {
+        "first_maximizing_cap_W": "1494523/1000",
+        "largest_width_Wh": "8008808407/360000",
+        "maximum_occupied_bands_per_block": 5,
+        "occupied_band_records": 10840
+      },
+      "bands_256": {
+        "first_maximizing_cap_W": "888667/1000",
+        "largest_width_Wh": "1238416117/360000",
+        "maximum_occupied_bands_per_block": 16,
+        "occupied_band_records": 22675
+      },
+      "bands_512": {
+        "first_maximizing_cap_W": "318179/250",
+        "largest_width_Wh": "209549027/22500",
+        "maximum_occupied_bands_per_block": 9,
+        "occupied_band_records": 15108
+      },
+      "mean": {
+        "first_maximizing_cap_W": "489761/250",
+        "largest_width_Wh": "62388339341/90000",
+        "maximum_occupied_bands_per_block": 0,
+        "occupied_band_records": 0
+      }
+    },
+    "exact_breakpoints": 83322,
+    "modeled_support_W": [
+      0,
+      4620
+    ]
+  },
+  "checks": {
+    "focused_unit_tests": {
+      "3.11.16": 4,
+      "3.12.14": 4
+    },
+    "first_capture_runtime": "3.12.14",
+    "independent_audit": {
+      "independent_bound_curve_points": 916542,
+      "quarter_hours_checked": 8729,
+      "source_native_records_checked": 785610,
+      "source_projected_records": 794880,
+      "status": "PASS",
+      "study_sha256": "a69edfde8d7d546f11fa5c22270051aa1600055c18fb9400e2dd542239de9b05"
+    },
+    "isolated_replay": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "write",
+        "directory creation"
+      ],
+      "duplicated_payload_bytes": 0,
+      "file_count": 29,
+      "gitless": true,
+      "independent_audit": true,
+      "logical_bytes": 10147888,
+      "method": "Same-volume hard links under a write-denying Python audit hook",
+      "replay_runtime": "3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin",
+        "invented compact-summary endpoint"
+      ]
+    },
+    "native_verification": {
+      "status": "PASS",
+      "python": "3.14.7",
+      "unit_tests": 20,
+      "scheduled_rows_replayed": 254,
+      "annual_traces_independently_integrated": 18,
+      "fnd01_envelopes": 17,
+      "CLI": "PASS",
+      "table_and_figure": "PASS",
+      "tamper_rejection": "PASS"
+    },
+    "git_diff_check": "PASS"
+  },
+  "evidence_boundary": "Retrospective single-site summer generation under a hypothetical flat cap. Exact envelopes use complete, observed ten-second means and a declared milliwatt support. Net export, controls, physical operation and other sites or seasons remain unverified.",
+  "files_sha256": {
+    "successors/pv-export-summary-bounds-v1/freeze.json": "4f94db09af13b9dc3e9ea26e6b54ef4373569a9e8a0757a15205965f543d5a26",
+    "successors/pv-export-summary-bounds-v1/results/first-attempt.json": "6e25d15226266aa5fc0fbd6f40c8382e68e92f62d0f7fd5ceb7f38ce29d5b78a",
+    "successors/pv-export-summary-bounds-v1/results/study.json": "a69edfde8d7d546f11fa5c22270051aa1600055c18fb9400e2dd542239de9b05",
+    "successors/pv-export-summary-bounds-v1/results/audit.json": "ead2c39f606ab42624caa7ee710919fb25eb20c71116caedab6c474d71a553dd",
+    "successors/pv-export-summary-bounds-v1/results/export-manifest.json": "5f3cb6e22be18a1cbae70d04459d52074e812c7317447cf6f40564dd4f038ea1",
+    "docs/results/2026/11-27/pv-export-summary-bounds-findings.md": "9f117c542ea0c62c333ee4bb71935ddf023ca8115ed2d44a4c797ec23410479a"
+  }
+}

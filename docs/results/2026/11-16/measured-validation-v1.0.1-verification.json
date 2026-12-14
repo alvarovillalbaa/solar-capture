@@ -1,0 +1,72 @@
+{
+  "schema": "en01-measured-validation-verification-v1",
+  "version": "1.0.1",
+  "observed_on": "2026-11-16",
+  "classification": "Minor admission correction after independent review; same T2 inputs and physical comparison metrics",
+  "supersedes": "docs/results/2026/11-16/measured-validation-v1-verification.json",
+  "source_and_artifact_sha256": {
+    "successors/measured-validation-v1/pv_validation.py": "4ff0ee40cfa59367a13ddc5718ec14ebcb9682a67a7e7df984472d356fae8b4c",
+    "successors/measured-validation-v1/assess.py": "21435da16b8ab2f811d95c6be6569d3ab21f76eb82091a79c6ca297aab43165d",
+    "successors/measured-validation-v1/tests/test_validation.py": "f0c75e3b92b071be36cd2991294f9e543ccca1e2f53ff8086dda47bce59e97de",
+    "successors/measured-validation-v1/examples/request.json": "ef6f143160163f888de70781e8160d56422165fd557b6ff34ff43175828cd9a9",
+    "successors/measured-validation-v1/results/example-v1.0.1.json": "7ad51c76cbef9758598c4c0c4237211ac502ce9a0c4418dd74498e538996a841",
+    "successors/measured-validation-v1/history/v1.0.0-source.tar.gz": "b722d24f58f9f8b0800536fc7dd7a1b5311a1a9e10a56c0ca7b4ba918ebf73c0",
+    "successors/measured-validation-v1/history/v1.0.0-manifest.json": "42b48d40c82f90730cd4c13f2150ebc9307205a301cd3dd429e876c51459f947",
+    "docs/results/2026/11-16/measured-validation-v1-verification.json": "58d4fd7763c5f154109dcf79900bd81fd2b8a337d60c1969cdf432659fef2ab7",
+    "results/main/study.json": "3d013fa71b4d575acc896084db1916fc29ec74a5b8dedffc383aa397f829b384",
+    "results/pilot/study.json": "743bb3dbd9276385390637f720cf12581aa60206c226360dbd09195e6906c470"
+  },
+  "defect": {
+    "field": "observation.rows[0].uncertainty_W",
+    "input": "10**400",
+    "exception": "OverflowError",
+    "message": "int too large to convert to float"
+  },
+  "correction": "Numeric type and supported-range comparison precede math.isfinite, avoiding conversion overflow for oversized integers.",
+  "preservation": {
+    "archive": "successors/measured-validation-v1/history/v1.0.0-source.tar.gz",
+    "bytes": 15211,
+    "members": 10,
+    "per_member_byte_verification": "PASS",
+    "first_example_and_receipt_unchanged": true,
+    "original_source_example_replay": "PASS",
+    "temporary_original_source_export_removed": true
+  },
+  "checks": {
+    "successor_tests": {
+      "status": "PASS",
+      "tests": 17,
+      "oversized_integer_fields": [
+        "uncertainty_W",
+        "power_W",
+        "duration_s",
+        "minimum_coverage_fraction",
+        "maximum_abs_bias_fraction",
+        "maximum_rmse_fraction"
+      ]
+    },
+    "active_example_replay": {
+      "status": "PASS",
+      "path": "successors/measured-validation-v1/results/example-v1.0.1.json",
+      "input_hashes_equal_original": true,
+      "metrics_and_metrology_bounds_equal_original": true,
+      "empirical_acceptance": "not_established"
+    },
+    "original_solar_source_freeze": {
+      "status": "PASS",
+      "entries": 12
+    },
+    "original_outcome_hashes": {
+      "status": "PASS",
+      "same_as_first_receipt": true,
+      "full_physics_not_rerun_for_this_minor_correction": true,
+      "reason": "No original scientific source/input changed; original20-unit-test and exact pilot/main replay evidence is retained in the first receipt."
+    }
+  },
+  "proof_limits": [
+    "Supplied measurement, rights, metrology and preregistration claims remain unverified",
+    "No measured data ingested; no empirical acceptance",
+    "No new independent sample or original protocol/outcome change",
+    "No dependency/environment install, hosted CI, publication or physical operation"
+  ]
+}

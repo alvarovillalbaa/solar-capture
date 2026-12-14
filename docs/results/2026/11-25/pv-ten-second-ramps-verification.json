@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "version": "en01/pv-ten-second-ramps/1.0.0",
+  "dataset_doi": "10.48726/6hayh-x0h25",
+  "source_manifest_sha256": "c1479fe45f4525d70cb40c67f77f4be173dd7d0cc54e43b8bf77fda1839b18f2",
+  "projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+  "projection_bytes": 3225824,
+  "freeze_sha256": "aa438f6bb4e1c8e09031e70889bb590c4ddfb8bb76c86e84afdb78b83f02da2d",
+  "first_attempt_sha256": "9b305930b735b8938d3f8eb2a33c22531f38223d67b2d5b2b1e5542a9060647d",
+  "study_sha256": "c1d4c31c18ff96cfd568d1714dcdc14354da394cfe64530fc7c3c6c254d5bf89",
+  "acquisition": {
+    "pv_members_verified_against_publisher_crc_and_size": 3,
+    "pv_source_member_bytes": 51381561,
+    "author_method_members_read_and_verified": 2,
+    "rejected_short_member_transfers": 3,
+    "whole_archive_downloaded": false,
+    "projection_byte_identical_in": ["Python 3.11", "Python 3.12"]
+  },
+  "scientific_checks": {
+    "projected_bins": 794880,
+    "independently_rounded_complete_three_phase_sums": 794824,
+    "missing_phase_bins": 56,
+    "out_of_cohort_bins": 1,
+    "complete_windows": 26391,
+    "missing_windows": 13,
+    "envelope_inequality_cross_checks": 79173,
+    "heldout_windows": 17787,
+    "active_heldout_windows": 9518,
+    "focused_checks": ["hidden burst", "threshold equality", "missing phase", "missing day", "ties-to-even rounding"]
+  },
+  "post_study_diagnostic": {
+    "script_sha256": "41a4e7ee567e45e7c8a61a7ad25d0f60fab7e72c46a25fb3a3d8a3f19cda8556",
+    "result_sha256": "bd95643c20346d3450bc809d8c6ba5701014dd2a7ec5123567b5bfdef0c3438b"
+  },
+  "byte_identical_capture_and_replay": ["Python 3.12 local", "Python 3.11 socket-and-DNS-denied gitless export"],
+  "gitless_export": {"files": 8, "bytes": 10090004, "network_denial_checks": 2},
+  "native_unit_tests_passed": 20,
+  "git_diff_check": "PASS",
+  "boundary": "Ten-second mean inverter AC output of one system. Held-out months preserve the site and use a retrospective same-day coarse ramp. Instantaneous response and the prior DC module's ramp distribution remain unverified."
+}

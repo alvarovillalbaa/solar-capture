@@ -1,0 +1,325 @@
+{
+  "status": "PASS",
+  "date": "2026-11-28",
+  "studies": [
+    {
+      "path": "successors/pv-slew-converter-v1",
+      "freeze_sha256": "353d371f045d32712c61097f66710d22d373f5f5e1c015e04e2e685e59f1396f",
+      "study_sha256": "8103a6951fdced9aa967af0051edc27f0e50c526d7156afdd63ca4cc44be22c9"
+    },
+    {
+      "path": "successors/pv-slew-local-stock-v1",
+      "freeze_sha256": "ebab6e4b3dcd930a41d0a323ee6b1aa02a9297bb820e6f4faea03a95b3fbb4d8",
+      "study_sha256": "91b354ecf135de381cec2accde5a33dcc0cc3fde1776b5ce2a560f2c79a2f465"
+    }
+  ],
+  "source": {
+    "publisher": "Tallinn University of Technology",
+    "dataset_doi": "10.48726/6hayh-x0h25",
+    "parent_verification": "docs/results/2026/11-28/pv-export-slew-verification.json",
+    "parent_receipt_sha256": "a2af55eb4dd57383c6c1fe0b5177965877b9dd0e08610ec7749960d071f2f15c",
+    "projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+    "support": {
+      "native_bin_seconds": 10,
+      "summer_runs": 100,
+      "source_dates": 92,
+      "accepted_quarters": 8729
+    }
+  },
+  "primary": {
+    "export_cap_W": 2100,
+    "symmetric_limit_W_min": 420,
+    "converter_at_registered_intervals": {
+      "10": {
+        "binding_positive_cut_counts": {
+          "lower_energy": 0,
+          "pointwise": 96,
+          "upper_energy": 0
+        },
+        "cap_only_Wh": "120028207/72",
+        "common_initial_stock_Wh": "2952442502242/858775995",
+        "common_min_converter_W": "1015",
+        "common_usable_witness_Wh": "937113522661297408093/173575391896922400",
+        "limiting_runs": [
+          [
+            "2023-07-24",
+            0
+          ]
+        ],
+        "maximum_run_lower_Wh_at_run_power": "9617/90",
+        "maximum_run_upper_Wh_at_run_power": "8506117764079/1717551990",
+        "positive_power_runs": 96,
+        "recovered_Wh": "2126823/40",
+        "unbuffered_Wh": "145249907/90"
+      },
+      "60": {
+        "binding_positive_cut_counts": {
+          "lower_energy": 0,
+          "pointwise": 92,
+          "upper_energy": 0
+        },
+        "cap_only_Wh": "120028207/72",
+        "common_initial_stock_Wh": "165879805517/69505254",
+        "common_min_converter_W": "1679/2",
+        "common_usable_witness_Wh": "15648016616685192431/3920516832386700",
+        "limiting_runs": [
+          [
+            "2023-07-08",
+            36
+          ]
+        ],
+        "maximum_run_lower_Wh_at_run_power": "2789/60",
+        "maximum_run_upper_Wh_at_run_power": "9761864456201/2686370760",
+        "positive_power_runs": 92,
+        "recovered_Wh": "6522281/360",
+        "unbuffered_Wh": "98936459/60"
+      },
+      "300": {
+        "binding_positive_cut_counts": {
+          "lower_energy": 0,
+          "pointwise": 0,
+          "upper_energy": 0
+        },
+        "cap_only_Wh": "120028207/72",
+        "common_initial_stock_Wh": "0",
+        "common_min_converter_W": "0",
+        "common_usable_witness_Wh": "0",
+        "limiting_runs": [],
+        "maximum_run_lower_Wh_at_run_power": "0",
+        "maximum_run_upper_Wh_at_run_power": "0",
+        "positive_power_runs": 0,
+        "recovered_Wh": "0",
+        "unbuffered_Wh": "120028207/72"
+      },
+      "900": {
+        "binding_positive_cut_counts": {
+          "lower_energy": 0,
+          "pointwise": 0,
+          "upper_energy": 0
+        },
+        "cap_only_Wh": "120028207/72",
+        "common_initial_stock_Wh": "0",
+        "common_min_converter_W": "0",
+        "common_usable_witness_Wh": "0",
+        "limiting_runs": [],
+        "maximum_run_lower_Wh_at_run_power": "0",
+        "maximum_run_upper_Wh_at_run_power": "0",
+        "positive_power_runs": 0,
+        "recovered_Wh": "0",
+        "unbuffered_Wh": "120028207/72"
+      }
+    },
+    "localized_capacity": {
+      "common_capacity_lower_Wh": "12809/120",
+      "common_capacity_upper_Wh": "2137694322727/18787844160",
+      "common_initial_stock_Wh": "1298684753/22701600",
+      "largest_lower_bound_run": [
+        "2023-07-16",
+        0
+      ],
+      "max_converter_bound_Wh": "12809/120",
+      "max_window_bound_Wh": "1967/90"
+    },
+    "binding_adjacent_clipped_mW": [
+      2100000,
+      0
+    ],
+    "binding_adjacent_source_seconds": [
+      63970,
+      63980
+    ],
+    "binding_adjacent_date": "2023-07-24",
+    "binding_discharge_source_seconds": [
+      56880,
+      57910
+    ],
+    "binding_discharge_date": "2023-07-16"
+  },
+  "checks": {
+    "owner_verification": {
+      "CLI": "PASS",
+      "annual_traces_independently_integrated": 18,
+      "counts": {
+        "cold-windy": {
+          "failed": 0,
+          "incomplete": 0,
+          "infeasible": 0,
+          "valid": 10
+        },
+        "cool-clean": {
+          "failed": 0,
+          "incomplete": 0,
+          "infeasible": 0,
+          "valid": 10
+        },
+        "high-albedo": {
+          "failed": 0,
+          "incomplete": 0,
+          "infeasible": 0,
+          "valid": 10
+        },
+        "holdout": {
+          "failed": 0,
+          "incomplete": 0,
+          "infeasible": 0,
+          "valid": 60
+        },
+        "hot-lossy": {
+          "failed": 0,
+          "incomplete": 0,
+          "infeasible": 0,
+          "valid": 10
+        },
+        "hot-still": {
+          "failed": 0,
+          "incomplete": 0,
+          "infeasible": 0,
+          "valid": 10
+        },
+        "irradiance-extreme": {
+          "failed": 0,
+          "incomplete": 0,
+          "infeasible": 0,
+          "valid": 10
+        },
+        "low-albedo": {
+          "failed": 0,
+          "incomplete": 0,
+          "infeasible": 0,
+          "valid": 10
+        },
+        "missing-week": {
+          "failed": 0,
+          "incomplete": 10,
+          "infeasible": 0,
+          "valid": 0
+        },
+        "optical-only": {
+          "failed": 0,
+          "incomplete": 0,
+          "infeasible": 0,
+          "valid": 10
+        },
+        "outage": {
+          "failed": 0,
+          "incomplete": 0,
+          "infeasible": 0,
+          "valid": 10
+        },
+        "pilot": {
+          "failed": 0,
+          "incomplete": 36,
+          "infeasible": 0,
+          "valid": 0
+        },
+        "search": {
+          "failed": 0,
+          "incomplete": 0,
+          "infeasible": 0,
+          "valid": 48
+        },
+        "soiled-shaded": {
+          "failed": 0,
+          "incomplete": 0,
+          "infeasible": 0,
+          "valid": 10
+        }
+      },
+      "empirical_validation": false,
+      "fnd01_envelopes": 17,
+      "fresh_installation": false,
+      "human_review": false,
+      "max_normalized_integration_discrepancy": 0,
+      "provider_calls": 0,
+      "python": "3.11.8",
+      "scheduled_rows_replayed": 254,
+      "spend_EUR": 0,
+      "status": "PASS",
+      "table_and_figure": "PASS",
+      "tamper_rejection": "PASS",
+      "unit_tests": 20
+    },
+    "independent_audits": {
+      "pv-slew-converter-v1": {
+        "accepted_quarters": 8729,
+        "common_cases_verified": 32,
+        "export_and_stock_positions_verified": 7611688,
+        "minimal_power_cuts_checked": 9600,
+        "native_source_bins": 785610,
+        "status": "PASS",
+        "study_sha256": "8103a6951fdced9aa967af0051edc27f0e50c526d7156afdd63ca4cc44be22c9",
+        "traces_verified": 3200
+      },
+      "pv-slew-local-stock-v1": {
+        "paired_window_witnesses_checked": 96,
+        "paths_checked": 100,
+        "status": "PASS",
+        "stock_and_ramp_positions_checked": 785610,
+        "study_sha256": "91b354ecf135de381cec2accde5a33dcc0cc3fde1776b5ce2a560f2c79a2f465"
+      }
+    },
+    "isolated_stage": {
+      "audit_hook_denial_probes": [
+        "socket creation",
+        "DNS",
+        "source read",
+        "write",
+        "mkdir"
+      ],
+      "audit_python": "3.12.14",
+      "byte_identical_replays": 2,
+      "fresh_installation": false,
+      "gitless": true,
+      "logical_bytes": 12219303,
+      "native_audits_reproduced": {
+        "pv-slew-converter-v1": {
+          "accepted_quarters": 8729,
+          "common_cases_verified": 32,
+          "export_and_stock_positions_verified": 7611688,
+          "minimal_power_cuts_checked": 9600,
+          "native_source_bins": 785610,
+          "status": "PASS",
+          "study_sha256": "8103a6951fdced9aa967af0051edc27f0e50c526d7156afdd63ca4cc44be22c9",
+          "traces_verified": 3200
+        },
+        "pv-slew-local-stock-v1": {
+          "paired_window_witnesses_checked": 96,
+          "paths_checked": 100,
+          "status": "PASS",
+          "stock_and_ramp_positions_checked": 785610,
+          "study_sha256": "91b354ecf135de381cec2accde5a33dcc0cc3fde1776b5ce2a560f2c79a2f465"
+        }
+      },
+      "payload_bytes_copied": 0,
+      "replay_python": "3.11.16",
+      "source_and_stage_hashes_verified": true,
+      "status": "PASS",
+      "temporary_tree_removed": true,
+      "wrong_freeze_and_outcome_pins_refused_for_each_successor": true
+    }
+  },
+  "evidence_scope": "Same observed inverter-side means and a retrospective ideal lossless buffer model. Exact sampled resolution and energy balance only. Meter export, within-bin dynamics, field design and fresh installation remain open.",
+  "files_sha256": {
+    "docs/results/2026/11-28/pv-slew-converter-findings.md": "db81f0e090f1d483440c9097e52fca84598dd6f0653f66a28faf1414b870d41c",
+    "successors/pv-slew-converter-v1/README.md": "a7fa3173eef0bf0624304ae4c672d52ccbc7d48f3efe98580ef33431a5f6196e",
+    "successors/pv-slew-converter-v1/audit_converter.py": "7dee2c312e4065b12c0042e3cceecfe52d42bb3e2e9164c48bb7dd16a8055cb5",
+    "successors/pv-slew-converter-v1/converter.py": "d736289aa6540dde532f3d8b9b62bd5bc27c95fdfeb29fc2092bc3a26358bbfa",
+    "successors/pv-slew-converter-v1/freeze.json": "353d371f045d32712c61097f66710d22d373f5f5e1c015e04e2e685e59f1396f",
+    "successors/pv-slew-converter-v1/protocol.json": "3ae30b727d4e65f205435e23b0f712db93686c0d32a0104c0f80864b3780728b",
+    "successors/pv-slew-converter-v1/results/audit.json": "0d903f75a34b2874fd66ab8d05425641be943d7ffdaa377c2bc9a72106ba0f9a",
+    "successors/pv-slew-converter-v1/results/first-attempt.json": "0fff47319ca14c7eb37469358771ee516990d56df380d04ef6f475a75ec7bc6d",
+    "successors/pv-slew-converter-v1/results/study.json": "8103a6951fdced9aa967af0051edc27f0e50c526d7156afdd63ca4cc44be22c9",
+    "successors/pv-slew-converter-v1/run_converter.py": "27b0537d0b189e6d48cf69c562997262acd202870a19db14287af5cbd9a69564",
+    "successors/pv-slew-converter-v1/tests/test_converter.py": "5e842b7df1d9c30391793be48c51688fb453611db94987ada137eca03c7186a4",
+    "successors/pv-slew-local-stock-v1/README.md": "6a4d5909fbeb51bcd64dba239a584a2f0c4ecf8215f6b8804758e1a5b84927ec",
+    "successors/pv-slew-local-stock-v1/freeze.json": "ebab6e4b3dcd930a41d0a323ee6b1aa02a9297bb820e6f4faea03a95b3fbb4d8",
+    "successors/pv-slew-local-stock-v1/local_stock.py": "fb7161b81c7279004efc77338cb730639c5eae0efc273fbe797db12ed3b6679c",
+    "successors/pv-slew-local-stock-v1/protocol.json": "3d0bc5a9842e0d8068512bb6a044e8395b4875658453c44cc318645c77ea4a30",
+    "successors/pv-slew-local-stock-v1/results/audit.json": "6a6affb454fa642df2a8129405f1c7e90e5bf1bfba188537aaa6c816a13af6f7",
+    "successors/pv-slew-local-stock-v1/results/export-manifest.json": "92044e1f13e10ab095d4ad6d2cd544d74d6bdf30b6c82d2045ec4df28c504b6e",
+    "successors/pv-slew-local-stock-v1/results/first-attempt.json": "39ca2fc9118b505e454935b95c68838361df69323013205680dc6cd55defa09b",
+    "successors/pv-slew-local-stock-v1/results/study.json": "91b354ecf135de381cec2accde5a33dcc0cc3fde1776b5ce2a560f2c79a2f465",
+    "successors/pv-slew-local-stock-v1/run_stock.py": "bf75f26c85f8e3a11adec38704a8a3b4915672d1209ce5cb1dac2d2c41a23bd3",
+    "successors/pv-slew-local-stock-v1/tests/test_stock.py": "42c31ca3f1f18892d4eb0257c7f2733a3a77bd67de9c1e4a26c7942d87ac1747"
+  }
+}

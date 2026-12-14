@@ -1,0 +1,35 @@
+{
+  "artifact_id": "EN-01:cooling-allocation:1.0.0:audit",
+  "artifact_type": "SteadyPVAllocationAudit",
+  "evidence_class": "derived",
+  "limitations": [
+    "Authored equilibrium equations and finite coefficients;exact rational boxes are arithmetic bounds,not physical confidence intervals.",
+    "Continuous endpoint argument is conditional on the written proxy-node model and checked hypotheses;no formal proof assistant or hardware feasibility.",
+    "Night DC is zero for every split. Potential DC gain does not establish net AC,annual yield or equal real cooling energy.",
+    "No measurements,calibrated material/sensor mapping,new empirical holdout,source export,fresh-install proof,publication or operating authority.",
+    "FND validates structural/raw integrity,not physical truth or the mathematical theorem."
+  ],
+  "payload_path": "successors/cooling-allocation-v1/results/audit.json",
+  "payload_schema": "en01/cooling-allocation-audit/1.0.0",
+  "payload_sha256": "5abeb2c5ce77d914b2ed0bb445886e50b7a08237cb4aac21036075b03b219d91",
+  "producer_version": "sha256:d969ce81f2b33a4194c971125f7d5ef8e9298b27ed7c8e29aeaea765d4b8415a",
+  "project_id": "EN-01",
+  "provenance": {
+    "created_at": "2026-11-19T00:32:21.091563+00:00",
+    "parent_artifact_ids": [
+      "EN-01:cooling-allocation:1.0.0:freeze"
+    ],
+    "producer_revision": "sha256:d969ce81f2b33a4194c971125f7d5ef8e9298b27ed7c8e29aeaea765d4b8415a",
+    "source_refs": [
+      "urn:sha256:d969ce81f2b33a4194c971125f7d5ef8e9298b27ed7c8e29aeaea765d4b8415a",
+      "urn:sha256:ee6b333bb3468ad3c7a2cc4cbea4c0085df27d3e8d81b3b20bc15dd6b909532a",
+      "urn:sha256:5abeb2c5ce77d914b2ed0bb445886e50b7a08237cb4aac21036075b03b219d91"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "conductance_per_aperture": "W/m2/K",
+    "power_per_aperture": "W/m2",
+    "temperature": "K"
+  }
+}

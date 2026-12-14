@@ -1,0 +1,8 @@
+{
+  "status": "PRESERVED_PRE_FREEZE_CONTROL_FAILURE",
+  "scientific_matrix_started": false,
+  "case": "test_initial_order_and_electrical_order",
+  "observed": "The cold and nominal starts both clip at1600W for the10s1000W/m2fixture. Strict exported-power order is therefore false,although nonincreasing order holds.",
+  "correction": "Move the strict-order control to100W/m2,below clipping. Keep the model and mathematical nonincreasing claim unchanged.",
+  "first_run": {"tests":30,"failures":1,"returncode":1}
+}

@@ -1,0 +1,106 @@
+{
+  "status": "PASS",
+  "study": "en01/pv-export-slew/1.0.0",
+  "date": "2026-11-28",
+  "checkout_head": "eebaac5c1755df886725ba93348b8f61a25c9d28",
+  "source": {
+    "solar_doi": "https://doi.org/10.48726/6hayh-x0h25",
+    "projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+    "static_cap_receipt_sha256": "c58c5453ad44b234d5270631f9f031f2e2cdb47ddd9823fd4fd72d35311f0bc8",
+    "compact_support_receipt_sha256": "0555d0fa85a086d5becc00b43668cdf795a2f6ed8e4428056d6900f1e57e66c0",
+    "native_seconds": 10,
+    "dates": 92,
+    "admitted_quarters": 8729,
+    "contiguous_runs": 100
+  },
+  "evidence_scope": "Same-date and same-run maximum no-storage export of measured inverter AC means under authored cap and slew limits. The symmetric model uses exact future availability.",
+  "primary": {
+    "cap_W": 2100,
+    "slew_W_per_min": 420,
+    "by_resolution_seconds": {
+      "10": {
+        "cap_only_Wh": "120028207/72",
+        "downward_limit_extra_loss_Wh": "3847819/180",
+        "largest_daily_symmetric_overestimate_Wh": "0",
+        "largest_daily_symmetric_overestimate_date": null,
+        "symmetric_Wh": "145249907/90",
+        "symmetric_loss_Wh": "2126823/40",
+        "upward_only_Wh": "294347633/180"
+      },
+      "60": {
+        "cap_only_Wh": "120028207/72",
+        "downward_limit_extra_loss_Wh": "1479799/180",
+        "largest_daily_symmetric_overestimate_Wh": "469517/360",
+        "largest_daily_symmetric_overestimate_date": "2023-07-01",
+        "symmetric_Wh": "98936459/60",
+        "symmetric_loss_Wh": "6522281/360",
+        "upward_only_Wh": "74572294/45"
+      },
+      "300": {
+        "cap_only_Wh": "120028207/72",
+        "downward_limit_extra_loss_Wh": "0",
+        "largest_daily_symmetric_overestimate_Wh": "408473/180",
+        "largest_daily_symmetric_overestimate_date": "2023-07-01",
+        "symmetric_Wh": "120028207/72",
+        "symmetric_loss_Wh": "0",
+        "upward_only_Wh": "120028207/72"
+      },
+      "900": {
+        "cap_only_Wh": "120028207/72",
+        "downward_limit_extra_loss_Wh": "0",
+        "largest_daily_symmetric_overestimate_Wh": "408473/180",
+        "largest_daily_symmetric_overestimate_date": "2023-07-01",
+        "symmetric_Wh": "120028207/72",
+        "symmetric_loss_Wh": "0",
+        "upward_only_Wh": "120028207/72"
+      }
+    }
+  },
+  "quarter_hour_symmetric_optimism_Wh_by_cap_and_ramp": {
+    "2100": {
+      "42": "96298841/360",
+      "210": "4329214/45",
+      "420": "2126823/40",
+      "840": "9398429/360"
+    },
+    "4200": {
+      "42": "2001883/4",
+      "210": "35593571/120",
+      "420": "71877841/360",
+      "840": "43386601/360"
+    }
+  },
+  "checks": {
+    "focused_tests": {
+      "3.11.16": 4,
+      "3.12.14": 4
+    },
+    "explicit_cone_cases_per_runtime": 100,
+    "owner_unit_tests": 20,
+    "workspace_unit_tests": 23,
+    "independent_audit": {
+      "accepted_quarters_checked": 8729,
+      "contiguous_runs_checked": 100,
+      "native_source_bins_checked": 785610,
+      "ordered_envelope_digests_checked": 64,
+      "ordered_envelope_positions_checked": 15223376,
+      "source_projection_rows_checked": 794880,
+      "status": "PASS",
+      "study_sha256": "c5f2213076972e45aaffa8046cfe0f94581695df9249bec842dd810537c9b0c8"
+    },
+    "gitless_stage_files": 34,
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "docs/results/2026/11-25/pv-export-cap-bias-verification.json": "c58c5453ad44b234d5270631f9f031f2e2cdb47ddd9823fd4fd72d35311f0bc8",
+    "docs/results/2026/11-27/pv-compact-dispatch-exchange-verification.json": "0555d0fa85a086d5becc00b43668cdf795a2f6ed8e4428056d6900f1e57e66c0",
+    "successors/pv-export-slew-v1/README.md": "96ede1bb2376d412ae6c3a8bb1991375a51652a74e4a3dd82a6803223e364b45",
+    "successors/pv-export-slew-v1/protocol.json": "38f8e01851fa25def5ebec7fa892c0acd66b02aec4578ab12e5ac6b64b9e0912",
+    "successors/pv-export-slew-v1/freeze.json": "60f353d00a3ed1a535fbad827f6eab8fd5cbfe47bd655a2fd7c579efd19db303",
+    "successors/pv-export-slew-v1/results/first-attempt.json": "e965e5cde3dd315c47781c3930c0df95b0745ba45bee838f633695674b5700d0",
+    "successors/pv-export-slew-v1/results/study.json": "c5f2213076972e45aaffa8046cfe0f94581695df9249bec842dd810537c9b0c8",
+    "successors/pv-export-slew-v1/results/audit.json": "755bf249c086cf9f3c2dedf307a789dc9c7d90b42cb01630134dd0a139e9d3e0",
+    "successors/pv-export-slew-v1/results/export-manifest.json": "ef1e6a9dfef978c3803ad03090e8bfc48a7e7f169c95d432d8de636b38a50f50",
+    "docs/results/2026/11-28/pv-export-slew-findings.md": "121eb4121e16eee3bd80e6b36b76bde3fce99f258a053438f3d1e547deb627f6"
+  }
+}
