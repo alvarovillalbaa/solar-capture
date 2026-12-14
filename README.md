@@ -4,6 +4,10 @@
 > **Project family:** [Engineering Research](https://github.com/alvarovillalbaa#engineering-research) · **Area:** Energy
 <!-- project-family:end -->
 
+## Field studies
+
+- [EN-01 · Does a darker panel export more electricity?](studies/EN-01/README.md)
+
 Last updated: 2026-12-04
 
 On fixed August support, a common +0.19795 °C back-of-module
