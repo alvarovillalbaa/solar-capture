@@ -1,0 +1,1 @@
+{"checks":{"frontier_endpoints":707,"frontier_midpoint_contacts":699,"reconstructed_path_points":13422},"counts":{"folds":3,"literal_rows":3372,"refused_rows":226,"source_links":3073,"test_links":2241,"test_segments":65},"freeze_sha256":"6a567e908fb2b6b57913f28e82ed6b6f212298d1f3ecfae7c0694efeb6c505b2","status":"PASS"}

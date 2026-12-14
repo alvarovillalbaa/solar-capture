@@ -1,0 +1,10 @@
+{
+  "closing_profiles_checked": 288,
+  "closing_sample_positions_checked": 2306880,
+  "dual_certificates_checked": 288,
+  "paired_seasonal_comparisons_checked": 3,
+  "proposal_sha256": "a27918244fd3b75a5d06dd8fa929625f7bceb8f81bc371001d005d44a73d9050",
+  "status": "PASS",
+  "study_sha256": "d84417e28bab1a43521715f346c1a895ceec9d55c31c3346753e42581a0b391d",
+  "target_cases_checked": 288
+}

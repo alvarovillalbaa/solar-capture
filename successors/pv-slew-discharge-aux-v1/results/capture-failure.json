@@ -1,0 +1,12 @@
+{
+  "status": "FAILED",
+  "study": "en01/pv-slew-discharge-aux/1.0.0",
+  "freeze_sha256": "de32eb805f11ac97f92d0a9916e5c72d78737fe187429294772b4c095a5a8d2f",
+  "first_attempt_sha256": "e32e5caf9ec84f35c196ec9c1347e7d80cd78bae6b29733834bd3c489fc2b585",
+  "exit_code": 1,
+  "interpreter": "Python 3.11.16",
+  "phase": "first discharge requirement in capture",
+  "error": "TypeError: unsupported operand type(s) for -: 'Fraction' and 'list'",
+  "cause": "Both envelope APIs return two export paths. The first implementation treated one path as an integrated export total.",
+  "scientific_outcome_written": false
+}

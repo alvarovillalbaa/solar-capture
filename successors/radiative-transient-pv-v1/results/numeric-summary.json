@@ -1,0 +1,75 @@
+{
+  "all_clipped_energy_J": {
+    "maximum": 0.0,
+    "minimum": 0.0
+  },
+  "equal_irradiation_history_net_AC_difference_Wh_by_arm": {
+    "steady_convection": {
+      "max": "0.000000",
+      "min": "0.000000"
+    },
+    "steady_radiative": {
+      "max": "0.000000",
+      "min": "0.000000"
+    },
+    "transient_convection": {
+      "max": "18.798339",
+      "min": "4.169495"
+    },
+    "transient_radiative": {
+      "max": "7.599660",
+      "min": "2.287082"
+    }
+  },
+  "rounding": "Decimal ROUND_HALF_EVEN from retained float decimal representations; display precision is not measurement accuracy",
+  "sample": [
+    {
+      "arm": "steady_convection",
+      "grouped_final_K": "293.150000",
+      "grouped_net_AC_Wh": "392.402051",
+      "night_final_K": "293.150000",
+      "split_final_K": "293.150000",
+      "split_minus_grouped_AC_Wh": "0.000000",
+      "split_minus_grouped_storage_J": "0.000000",
+      "split_net_AC_Wh": "392.402051"
+    },
+    {
+      "arm": "steady_radiative",
+      "grouped_final_K": "288.736985",
+      "grouped_net_AC_Wh": "465.865719",
+      "night_final_K": "288.736985",
+      "split_final_K": "288.736985",
+      "split_minus_grouped_AC_Wh": "0.000000",
+      "split_minus_grouped_storage_J": "0.000000",
+      "split_net_AC_Wh": "465.865719"
+    },
+    {
+      "arm": "transient_convection",
+      "grouped_final_K": "293.770977",
+      "grouped_net_AC_Wh": "432.356002",
+      "night_final_K": "293.150000",
+      "split_final_K": "295.506709",
+      "split_minus_grouped_AC_Wh": "18.798339",
+      "split_minus_grouped_storage_J": "69429.276849",
+      "split_net_AC_Wh": "451.154341"
+    },
+    {
+      "arm": "transient_radiative",
+      "grouped_final_K": "288.740917",
+      "grouped_net_AC_Wh": "474.458878",
+      "night_final_K": "288.736985",
+      "split_final_K": "288.807733",
+      "split_minus_grouped_AC_Wh": "7.599660",
+      "split_minus_grouped_storage_J": "2672.642077",
+      "split_net_AC_Wh": "482.058538"
+    }
+  ],
+  "sample_case_factors": {
+    "C_J_m2K": 4000,
+    "air_ground_initial_K": 293.15,
+    "aperture_m2": 10,
+    "h_W_m2K": 10,
+    "sky_K": 273.15
+  },
+  "schema": "pv-radiative-six-decimal-summary/1.0.0"
+}

@@ -1,0 +1,11 @@
+{
+  "status": "FAILED_BEFORE_NUMERICAL_OUTCOME",
+  "study": "en01/pv-slew-directional-efficiency/1.0.0",
+  "freeze_sha256": "56e498145e9bab7ffda638df47f6893da41b21a18038203691f4987e719b9479",
+  "first_attempt_sha256": "a6685f4ce4ac082d033f4a6ec56dea78bdd85749de64e64aae6f3e0d5b7010b5",
+  "failed_run": ["2023-07-02", 0],
+  "exception": "ValueError: positive clipped target and above-cap input",
+  "preceding_proposal_statuses": ["2023-06-22 symmetric PROPOSED", "2023-06-22 up_only PROPOSED", "2023-06-22 down_only PROPOSED"],
+  "finding": "The input arm permits above-cap generation but the July 2 run has zero excess over its clipped target. The original source guard incorrectly required strictly positive excess.",
+  "outcome_or_proposal_archive_persisted": false
+}

@@ -1,0 +1,11 @@
+{
+  "archived_episodes": 48,
+  "certified_common_optima": 1,
+  "constructive_episode_checks": 192,
+  "continuous_quadratic_extrema": 16,
+  "source_rows": 35136,
+  "status": "PASS",
+  "study_sha256": "799846686b66248691698d7cbd03ef83e2cfcef189c1d92169c4822dcc5613cf",
+  "verified_width_enclosures": 3,
+  "within_tolerance": 3
+}
