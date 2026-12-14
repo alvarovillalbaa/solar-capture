@@ -1,0 +1,449 @@
+[
+  {
+    "source": "docs/results/2026/11-18/two-node-pv-development-first-checks.json",
+    "original_sha256": "d33fde6c8208c0f96a1a07183c3f0670a673745fb02d76751ea86ebb5751218b",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "successors/two-node-pv-v1/tests/unit",
+            "-v"
+          ],
+          "exit_code": 0,
+          "stderr": "test_back_temperature_proxy_is_electrical_diagnostic (test_two_node.TwoNodeControls.test_back_temperature_proxy_is_electrical_diagnostic) ... ok\ntest_clipping_does_not_change_thermal_extraction (test_two_node.TwoNodeControls.test_clipping_does_not_change_thermal_extraction) ... ok\ntest_closed_exchange_matches_exact_two_capacity_decay (test_two_node.TwoNodeControls.test_closed_exchange_matches_exact_two_capacity_decay) ... ok\ntest_cool_sky_keeps_signed_heat_import (test_two_node.TwoNodeControls.test_cool_sky_keeps_signed_heat_import) ... ok\ntest_each_node_and_external_balance_close (test_two_node.TwoNodeControls.test_each_node_and_external_balance_close) ... ok\ntest_equal_environment_dark_equilibrium (test_two_node.TwoNodeControls.test_equal_environment_dark_equilibrium) ... ok\ntest_external_gross_excludes_recycled_internal_heat (test_two_node.TwoNodeControls.test_external_gross_excludes_recycled_internal_heat) ... ok\ntest_fan_remains_external_at_night (test_two_node.TwoNodeControls.test_fan_remains_external_at_night) ... ok\ntest_independent_Heun_trajectory_control (test_two_node.TwoNodeControls.test_independent_Heun_trajectory_control) ... ok\ntest_independent_fluxes_match_authored_points (test_two_node.TwoNodeControls.test_independent_fluxes_match_authored_points) ... ok\ntest_internal_exchange_cancels_in_total_heat (test_two_node.TwoNodeControls.test_internal_exchange_cancels_in_total_heat) ... ok\ntest_isolated_front_matches_exact_linear_heating (test_two_node.TwoNodeControls.test_isolated_front_matches_exact_linear_heating) ... ok\ntest_radiation_faces_sum_without_double_counting (test_two_node.TwoNodeControls.test_radiation_faces_sum_without_double_counting) ... ok\ntest_refuses_nonfinite_or_negative_conductance (test_two_node.TwoNodeControls.test_refuses_nonfinite_or_negative_conductance) ... ok\ntest_refuses_unknown_card_and_temperature (test_two_node.TwoNodeControls.test_refuses_unknown_card_and_temperature) ... ok\ntest_refuses_unsupported_step_or_fraction (test_two_node.TwoNodeControls.test_refuses_unsupported_step_or_fraction) ... ok\ntest_total_capacity_is_preserved (test_two_node.TwoNodeControls.test_total_capacity_is_preserved) ... ok\ntest_uniform_state_sums_to_source_heat_rate (test_two_node.TwoNodeControls.test_uniform_state_sums_to_source_heat_rate) ... ok\n\n----------------------------------------------------------------------\nRan 18 tests in 0.022s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "successors/two-node-pv-v1/tests/unit",
+            "-v"
+          ],
+          "exit_code": 0,
+          "stderr": "test_back_temperature_proxy_is_electrical_diagnostic (test_two_node.TwoNodeControls.test_back_temperature_proxy_is_electrical_diagnostic) ... ok\ntest_clipping_does_not_change_thermal_extraction (test_two_node.TwoNodeControls.test_clipping_does_not_change_thermal_extraction) ... ok\ntest_closed_exchange_matches_exact_two_capacity_decay (test_two_node.TwoNodeControls.test_closed_exchange_matches_exact_two_capacity_decay) ... ok\ntest_cool_sky_keeps_signed_heat_import (test_two_node.TwoNodeControls.test_cool_sky_keeps_signed_heat_import) ... ok\ntest_each_node_and_external_balance_close (test_two_node.TwoNodeControls.test_each_node_and_external_balance_close) ... ok\ntest_equal_environment_dark_equilibrium (test_two_node.TwoNodeControls.test_equal_environment_dark_equilibrium) ... ok\ntest_external_gross_excludes_recycled_internal_heat (test_two_node.TwoNodeControls.test_external_gross_excludes_recycled_internal_heat) ... ok\ntest_fan_remains_external_at_night (test_two_node.TwoNodeControls.test_fan_remains_external_at_night) ... ok\ntest_independent_Heun_trajectory_control (test_two_node.TwoNodeControls.test_independent_Heun_trajectory_control) ... ok\ntest_independent_fluxes_match_authored_points (test_two_node.TwoNodeControls.test_independent_fluxes_match_authored_points) ... ok\ntest_internal_exchange_cancels_in_total_heat (test_two_node.TwoNodeControls.test_internal_exchange_cancels_in_total_heat) ... ok\ntest_isolated_front_matches_exact_linear_heating (test_two_node.TwoNodeControls.test_isolated_front_matches_exact_linear_heating) ... ok\ntest_radiation_faces_sum_without_double_counting (test_two_node.TwoNodeControls.test_radiation_faces_sum_without_double_counting) ... ok\ntest_refuses_nonfinite_or_negative_conductance (test_two_node.TwoNodeControls.test_refuses_nonfinite_or_negative_conductance) ... ok\ntest_refuses_unknown_card_and_temperature (test_two_node.TwoNodeControls.test_refuses_unknown_card_and_temperature) ... ok\ntest_refuses_unsupported_step_or_fraction (test_two_node.TwoNodeControls.test_refuses_unsupported_step_or_fraction) ... ok\ntest_total_capacity_is_preserved (test_two_node.TwoNodeControls.test_total_capacity_is_preserved) ... ok\ntest_uniform_state_sums_to_source_heat_rate (test_two_node.TwoNodeControls.test_uniform_state_sums_to_source_heat_rate) ... ok\n\n----------------------------------------------------------------------\nRan 18 tests in 0.026s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "new_source_matrix_executed": false,
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/two-node-pv-first-audit-command.json",
+    "original_sha256": "0b634a494e10b86b044d8419cad746c81e2f3eded4ad584966386f904a56d2de",
+    "content": {
+      "command": [
+        "{python312}",
+        "-B",
+        "successors/two-node-pv-v1/study.py",
+        "audit",
+        "--freeze-sha256",
+        "a887c7b0c4a75dd007564cf8ffc011c2fc00509bf8a48761560863d9b455d62f",
+        "--study-sha256",
+        "c46d46474d4464d6db949e2f1292bac090f1a5ec8742346f7e56e17fadaf19dd"
+      ],
+      "elapsed_s": 18.268357791006565,
+      "exit_code": 1,
+      "stderr_path": "docs/results/2026/11-18/two-node-pv-first-audit.stderr.txt",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_path": "docs/results/2026/11-18/two-node-pv-first-audit.stdout.txt",
+      "stdout_sha256": "affc8a7eb0e5cf298e0a74c596e5c02b6c90569e5e37277332a8fc7277bc6718"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/two-node-pv-first-capture-command.json",
+    "original_sha256": "a252ce1d9c5811f9ee83e5abf14d6a4723b69b6dcc05c743fcfbece212c3a7d2",
+    "content": {
+      "command": [
+        "{python312}",
+        "-B",
+        "successors/two-node-pv-v1/study.py",
+        "capture",
+        "--freeze-sha256",
+        "a887c7b0c4a75dd007564cf8ffc011c2fc00509bf8a48761560863d9b455d62f"
+      ],
+      "elapsed_s": 33.05554408300668,
+      "exit_code": 1,
+      "stderr_path": "docs/results/2026/11-18/two-node-pv-first-capture.stderr.txt",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_path": "docs/results/2026/11-18/two-node-pv-first-capture.stdout.txt",
+      "stdout_sha256": "cd3554f929ad420bbcf304dbdc4293c711079ec8e8e07111f99cb417c0bf2e4b"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/two-node-pv-native-checks.json",
+    "original_sha256": "2ecabcd70e461f297798c8596047eb1848d521d2645e3c4d88c1ad1ac22b8185",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "exit_code": 0,
+          "stderr": "....................\n----------------------------------------------------------------------\nRan 20 tests in 0.455s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "exit_code": 0,
+          "stderr": "....................\n----------------------------------------------------------------------\nRan 20 tests in 0.110s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "current_source_export_or_fresh_install": "NOT_EXECUTED_storage_guard_failed",
+      "environment": {
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "PYTHONPATH": "src"
+      },
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/two-node-pv-postcapture-checks.json",
+    "original_sha256": "ee66cba9f150121e3bd9207d63191731638f1a8e429eb524ae38974252287a5d",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "docs/results/2026/11-18/check_two_node_pv.py",
+            "refusals",
+            "--study-sha256",
+            "955f3439973c6b22ef52851e6c0b17cf0e3f8aff5afe5011b093688f104cf975",
+            "--audit-sha256",
+            "10faab81abf4ab24a3ba18b69febc7761abb163c2e90bf4450003b068a1a5656"
+          ],
+          "elapsed_s": 0.5027564580086619,
+          "exit_code": 0,
+          "stderr": "",
+          "stdout": "PASS refusals\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "docs/results/2026/11-18/check_two_node_pv.py",
+            "fnd",
+            "--study-sha256",
+            "955f3439973c6b22ef52851e6c0b17cf0e3f8aff5afe5011b093688f104cf975",
+            "--audit-sha256",
+            "10faab81abf4ab24a3ba18b69febc7761abb163c2e90bf4450003b068a1a5656"
+          ],
+          "elapsed_s": 0.3691282080108067,
+          "exit_code": 0,
+          "stderr": "",
+          "stdout": "PASS fnd\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "docs/results/2026/11-18/check_two_node_pv.py",
+            "presentation",
+            "--study-sha256",
+            "955f3439973c6b22ef52851e6c0b17cf0e3f8aff5afe5011b093688f104cf975",
+            "--audit-sha256",
+            "10faab81abf4ab24a3ba18b69febc7761abb163c2e90bf4450003b068a1a5656"
+          ],
+          "elapsed_s": 0.28279595800268,
+          "exit_code": 0,
+          "stderr": "",
+          "stdout": "PASS presentation\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/two-node-pv-v1-negative-audit-replay-312-command.json",
+    "original_sha256": "ecac4c8346b29cd45eff5e35106e1a93ccdab0786a970a10aad9d56746da96f5",
+    "content": {
+      "command": [
+        "{python312}",
+        "-B",
+        "successors/two-node-pv-v1/study.py",
+        "audit-replay",
+        "--freeze-sha256",
+        "a887c7b0c4a75dd007564cf8ffc011c2fc00509bf8a48761560863d9b455d62f",
+        "--study-sha256",
+        "c46d46474d4464d6db949e2f1292bac090f1a5ec8742346f7e56e17fadaf19dd",
+        "--audit-sha256",
+        "ecfe53d6336554ddfd79fcdd53c7495ee96926fa9f6c2759af65954f32300ac3"
+      ],
+      "elapsed_s": 27.049679375006235,
+      "exit_code": 1,
+      "expected_retained_failure_exit_code": 1,
+      "negative_result_replayed_exactly": true,
+      "stderr_path": "docs/results/2026/11-18/two-node-pv-v1-negative-audit-replay-312.stderr.txt",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_path": "docs/results/2026/11-18/two-node-pv-v1-negative-audit-replay-312.stdout.txt",
+      "stdout_sha256": "affc8a7eb0e5cf298e0a74c596e5c02b6c90569e5e37277332a8fc7277bc6718"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/two-node-pv-v1-negative-replay-312-command.json",
+    "original_sha256": "6b8728a8771e190db99c71505d3a2bc9ba517416780a6dbd18c90128f1688a9c",
+    "content": {
+      "command": [
+        "{python312}",
+        "-B",
+        "successors/two-node-pv-v1/study.py",
+        "replay",
+        "--freeze-sha256",
+        "a887c7b0c4a75dd007564cf8ffc011c2fc00509bf8a48761560863d9b455d62f",
+        "--study-sha256",
+        "c46d46474d4464d6db949e2f1292bac090f1a5ec8742346f7e56e17fadaf19dd",
+        "--audit-sha256",
+        "ecfe53d6336554ddfd79fcdd53c7495ee96926fa9f6c2759af65954f32300ac3"
+      ],
+      "elapsed_s": 32.74313516600523,
+      "exit_code": 1,
+      "expected_retained_failure_exit_code": 1,
+      "negative_result_replayed_exactly": true,
+      "stderr_path": "docs/results/2026/11-18/two-node-pv-v1-negative-replay-312.stderr.txt",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_path": "docs/results/2026/11-18/two-node-pv-v1-negative-replay-312.stdout.txt",
+      "stdout_sha256": "cd3554f929ad420bbcf304dbdc4293c711079ec8e8e07111f99cb417c0bf2e4b"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/two-node-pv-v1.0.1-development-checks.json",
+    "original_sha256": "b2612644bd2b6fee7f7026c3d7edae6035d1e8b85656d8bf20b4e6a4abb8aee5",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "successors/two-node-pv-v1.0.1/tests/unit",
+            "-v"
+          ],
+          "exit_code": 0,
+          "stderr": "test_back_temperature_proxy_is_electrical_diagnostic (test_two_node.TwoNodeControls.test_back_temperature_proxy_is_electrical_diagnostic) ... ok\ntest_clipping_does_not_change_thermal_extraction (test_two_node.TwoNodeControls.test_clipping_does_not_change_thermal_extraction) ... ok\ntest_closed_exchange_matches_exact_two_capacity_decay (test_two_node.TwoNodeControls.test_closed_exchange_matches_exact_two_capacity_decay) ... ok\ntest_cool_sky_keeps_signed_heat_import (test_two_node.TwoNodeControls.test_cool_sky_keeps_signed_heat_import) ... ok\ntest_each_node_and_external_balance_close (test_two_node.TwoNodeControls.test_each_node_and_external_balance_close) ... ok\ntest_equal_environment_dark_equilibrium (test_two_node.TwoNodeControls.test_equal_environment_dark_equilibrium) ... ok\ntest_external_gross_excludes_recycled_internal_heat (test_two_node.TwoNodeControls.test_external_gross_excludes_recycled_internal_heat) ... ok\ntest_fan_remains_external_at_night (test_two_node.TwoNodeControls.test_fan_remains_external_at_night) ... ok\ntest_fine_step_budget_uses_actual_coupled_solver_step (test_two_node.TwoNodeControls.test_fine_step_budget_uses_actual_coupled_solver_step) ... ok\ntest_independent_Heun_trajectory_control (test_two_node.TwoNodeControls.test_independent_Heun_trajectory_control) ... ok\ntest_independent_fluxes_match_authored_points (test_two_node.TwoNodeControls.test_independent_fluxes_match_authored_points) ... ok\ntest_independent_step_budget_refuses_before_integration (test_two_node.TwoNodeControls.test_independent_step_budget_refuses_before_integration) ... ok\ntest_internal_exchange_cancels_in_total_heat (test_two_node.TwoNodeControls.test_internal_exchange_cancels_in_total_heat) ... ok\ntest_isolated_front_matches_exact_linear_heating (test_two_node.TwoNodeControls.test_isolated_front_matches_exact_linear_heating) ... ok\ntest_radiation_faces_sum_without_double_counting (test_two_node.TwoNodeControls.test_radiation_faces_sum_without_double_counting) ... ok\ntest_refuses_nonfinite_or_negative_conductance (test_two_node.TwoNodeControls.test_refuses_nonfinite_or_negative_conductance) ... ok\ntest_refuses_unknown_card_and_temperature (test_two_node.TwoNodeControls.test_refuses_unknown_card_and_temperature) ... ok\ntest_refuses_unsupported_step_or_fraction (test_two_node.TwoNodeControls.test_refuses_unsupported_step_or_fraction) ... ok\ntest_total_capacity_is_preserved (test_two_node.TwoNodeControls.test_total_capacity_is_preserved) ... ok\ntest_uniform_state_sums_to_source_heat_rate (test_two_node.TwoNodeControls.test_uniform_state_sums_to_source_heat_rate) ... ok\n\n----------------------------------------------------------------------\nRan 20 tests in 0.022s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "successors/two-node-pv-v1.0.1/tests/unit",
+            "-v"
+          ],
+          "exit_code": 0,
+          "stderr": "test_back_temperature_proxy_is_electrical_diagnostic (test_two_node.TwoNodeControls.test_back_temperature_proxy_is_electrical_diagnostic) ... ok\ntest_clipping_does_not_change_thermal_extraction (test_two_node.TwoNodeControls.test_clipping_does_not_change_thermal_extraction) ... ok\ntest_closed_exchange_matches_exact_two_capacity_decay (test_two_node.TwoNodeControls.test_closed_exchange_matches_exact_two_capacity_decay) ... ok\ntest_cool_sky_keeps_signed_heat_import (test_two_node.TwoNodeControls.test_cool_sky_keeps_signed_heat_import) ... ok\ntest_each_node_and_external_balance_close (test_two_node.TwoNodeControls.test_each_node_and_external_balance_close) ... ok\ntest_equal_environment_dark_equilibrium (test_two_node.TwoNodeControls.test_equal_environment_dark_equilibrium) ... ok\ntest_external_gross_excludes_recycled_internal_heat (test_two_node.TwoNodeControls.test_external_gross_excludes_recycled_internal_heat) ... ok\ntest_fan_remains_external_at_night (test_two_node.TwoNodeControls.test_fan_remains_external_at_night) ... ok\ntest_fine_step_budget_uses_actual_coupled_solver_step (test_two_node.TwoNodeControls.test_fine_step_budget_uses_actual_coupled_solver_step) ... ok\ntest_independent_Heun_trajectory_control (test_two_node.TwoNodeControls.test_independent_Heun_trajectory_control) ... ok\ntest_independent_fluxes_match_authored_points (test_two_node.TwoNodeControls.test_independent_fluxes_match_authored_points) ... ok\ntest_independent_step_budget_refuses_before_integration (test_two_node.TwoNodeControls.test_independent_step_budget_refuses_before_integration) ... ok\ntest_internal_exchange_cancels_in_total_heat (test_two_node.TwoNodeControls.test_internal_exchange_cancels_in_total_heat) ... ok\ntest_isolated_front_matches_exact_linear_heating (test_two_node.TwoNodeControls.test_isolated_front_matches_exact_linear_heating) ... ok\ntest_radiation_faces_sum_without_double_counting (test_two_node.TwoNodeControls.test_radiation_faces_sum_without_double_counting) ... ok\ntest_refuses_nonfinite_or_negative_conductance (test_two_node.TwoNodeControls.test_refuses_nonfinite_or_negative_conductance) ... ok\ntest_refuses_unknown_card_and_temperature (test_two_node.TwoNodeControls.test_refuses_unknown_card_and_temperature) ... ok\ntest_refuses_unsupported_step_or_fraction (test_two_node.TwoNodeControls.test_refuses_unsupported_step_or_fraction) ... ok\ntest_total_capacity_is_preserved (test_two_node.TwoNodeControls.test_total_capacity_is_preserved) ... ok\ntest_uniform_state_sums_to_source_heat_rate (test_two_node.TwoNodeControls.test_uniform_state_sums_to_source_heat_rate) ... ok\n\n----------------------------------------------------------------------\nRan 20 tests in 0.022s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "new_corrected_source_matrix_executed": false,
+      "primary_rates_RK4_and_energy_code_unchanged": true,
+      "reference_equations_Heun_and_quadrature_code_unchanged": true,
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/two-node-pv-v1.0.1-first-audit-command.json",
+    "original_sha256": "3ce6b7461786e11ffc2cba14e75957a3464eb569d5c80efb52c3de43738da8bf",
+    "content": {
+      "command": [
+        "{python312}",
+        "-B",
+        "successors/two-node-pv-v1.0.1/study.py",
+        "audit",
+        "--freeze-sha256",
+        "f4997cb222470b7d1497425b6d61fab245b452140f37c40b66af0c0d614aeddd",
+        "--study-sha256",
+        "cc4d853506ad456c8b13dd6c43a25ff5d7bc34e8bcce6306f43833534af61253"
+      ],
+      "elapsed_s": 59.14412700000685,
+      "exit_code": 1,
+      "stderr_path": "docs/results/2026/11-18/two-node-pv-v1.0.1-first-audit.stderr.txt",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_path": "docs/results/2026/11-18/two-node-pv-v1.0.1-first-audit.stdout.txt",
+      "stdout_sha256": "efd9a078972e93300a51e7e2af1ffd85050642ce980485f44f5c50d577691ef8"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/two-node-pv-v1.0.1-first-capture-command.json",
+    "original_sha256": "4e7ac5b83e270a110f4d40e4e86c9b3c12f46c676ca563580956605089ba200b",
+    "content": {
+      "command": [
+        "{python312}",
+        "-B",
+        "successors/two-node-pv-v1.0.1/study.py",
+        "capture",
+        "--freeze-sha256",
+        "f4997cb222470b7d1497425b6d61fab245b452140f37c40b66af0c0d614aeddd"
+      ],
+      "elapsed_s": 127.9236061660049,
+      "exit_code": 1,
+      "stderr_path": "docs/results/2026/11-18/two-node-pv-v1.0.1-first-capture.stderr.txt",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_path": "docs/results/2026/11-18/two-node-pv-v1.0.1-first-capture.stdout.txt",
+      "stdout_sha256": "e4f587d86d41786bce820968a40f59309b21eadcb410e79c8e09a3d16ff12cc0"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/two-node-pv-v1.0.2-audit-replay-312-command.json",
+    "original_sha256": "ee7954918adc7cae58de275d18c33c82113a1920d94ba88ca219542ec2718a5e",
+    "content": {
+      "command": [
+        "{python312}",
+        "-B",
+        "successors/two-node-pv-v1.0.2/study.py",
+        "audit-replay",
+        "--freeze-sha256",
+        "2eed62fa02b1c84f4f8e1b506805d610f70c1db14e21dc90286b4d13e56d9cce",
+        "--study-sha256",
+        "955f3439973c6b22ef52851e6c0b17cf0e3f8aff5afe5011b093688f104cf975",
+        "--audit-sha256",
+        "10faab81abf4ab24a3ba18b69febc7761abb163c2e90bf4450003b068a1a5656"
+      ],
+      "elapsed_s": 72.35971545799111,
+      "exit_code": 0,
+      "stderr_path": "docs/results/2026/11-18/two-node-pv-v1.0.2-audit-replay-312.stderr.txt",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_path": "docs/results/2026/11-18/two-node-pv-v1.0.2-audit-replay-312.stdout.txt",
+      "stdout_sha256": "525c6fada85e26fe97eb05dc5e0720cd939a98df6a90cda792b74abc0fbcd777"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/two-node-pv-v1.0.2-development-checks.json",
+    "original_sha256": "f090929aaab3d64b27c1fdfbc507823a3906e1c44d3b2b93b46060b4db9e3b7c",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "successors/two-node-pv-v1.0.2/tests/unit",
+            "-v"
+          ],
+          "exit_code": 0,
+          "stderr": "test_back_temperature_proxy_is_electrical_diagnostic (test_two_node.TwoNodeControls.test_back_temperature_proxy_is_electrical_diagnostic) ... ok\ntest_clipping_does_not_change_thermal_extraction (test_two_node.TwoNodeControls.test_clipping_does_not_change_thermal_extraction) ... ok\ntest_closed_exchange_matches_exact_two_capacity_decay (test_two_node.TwoNodeControls.test_closed_exchange_matches_exact_two_capacity_decay) ... ok\ntest_cool_sky_keeps_signed_heat_import (test_two_node.TwoNodeControls.test_cool_sky_keeps_signed_heat_import) ... ok\ntest_each_node_and_external_balance_close (test_two_node.TwoNodeControls.test_each_node_and_external_balance_close) ... ok\ntest_equal_environment_dark_equilibrium (test_two_node.TwoNodeControls.test_equal_environment_dark_equilibrium) ... ok\ntest_external_gross_excludes_recycled_internal_heat (test_two_node.TwoNodeControls.test_external_gross_excludes_recycled_internal_heat) ... ok\ntest_fan_remains_external_at_night (test_two_node.TwoNodeControls.test_fan_remains_external_at_night) ... ok\ntest_fine_step_budget_uses_actual_coupled_solver_step (test_two_node.TwoNodeControls.test_fine_step_budget_uses_actual_coupled_solver_step) ... ok\ntest_independent_Heun_trajectory_control (test_two_node.TwoNodeControls.test_independent_Heun_trajectory_control) ... ok\ntest_independent_fluxes_match_authored_points (test_two_node.TwoNodeControls.test_independent_fluxes_match_authored_points) ... ok\ntest_independent_step_budget_refuses_before_integration (test_two_node.TwoNodeControls.test_independent_step_budget_refuses_before_integration) ... ok\ntest_internal_exchange_cancels_in_total_heat (test_two_node.TwoNodeControls.test_internal_exchange_cancels_in_total_heat) ... ok\ntest_isolated_front_matches_exact_linear_heating (test_two_node.TwoNodeControls.test_isolated_front_matches_exact_linear_heating) ... ok\ntest_radiation_faces_sum_without_double_counting (test_two_node.TwoNodeControls.test_radiation_faces_sum_without_double_counting) ... ok\ntest_refuses_nonfinite_or_negative_conductance (test_two_node.TwoNodeControls.test_refuses_nonfinite_or_negative_conductance) ... ok\ntest_refuses_unknown_card_and_temperature (test_two_node.TwoNodeControls.test_refuses_unknown_card_and_temperature) ... ok\ntest_refuses_unsupported_step_or_fraction (test_two_node.TwoNodeControls.test_refuses_unsupported_step_or_fraction) ... ok\ntest_total_capacity_is_preserved (test_two_node.TwoNodeControls.test_total_capacity_is_preserved) ... ok\ntest_uniform_state_sums_to_source_heat_rate (test_two_node.TwoNodeControls.test_uniform_state_sums_to_source_heat_rate) ... ok\n\n----------------------------------------------------------------------\nRan 20 tests in 0.022s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "successors/two-node-pv-v1.0.2/tests/unit",
+            "-v"
+          ],
+          "exit_code": 0,
+          "stderr": "test_back_temperature_proxy_is_electrical_diagnostic (test_two_node.TwoNodeControls.test_back_temperature_proxy_is_electrical_diagnostic) ... ok\ntest_clipping_does_not_change_thermal_extraction (test_two_node.TwoNodeControls.test_clipping_does_not_change_thermal_extraction) ... ok\ntest_closed_exchange_matches_exact_two_capacity_decay (test_two_node.TwoNodeControls.test_closed_exchange_matches_exact_two_capacity_decay) ... ok\ntest_cool_sky_keeps_signed_heat_import (test_two_node.TwoNodeControls.test_cool_sky_keeps_signed_heat_import) ... ok\ntest_each_node_and_external_balance_close (test_two_node.TwoNodeControls.test_each_node_and_external_balance_close) ... ok\ntest_equal_environment_dark_equilibrium (test_two_node.TwoNodeControls.test_equal_environment_dark_equilibrium) ... ok\ntest_external_gross_excludes_recycled_internal_heat (test_two_node.TwoNodeControls.test_external_gross_excludes_recycled_internal_heat) ... ok\ntest_fan_remains_external_at_night (test_two_node.TwoNodeControls.test_fan_remains_external_at_night) ... ok\ntest_fine_step_budget_uses_actual_coupled_solver_step (test_two_node.TwoNodeControls.test_fine_step_budget_uses_actual_coupled_solver_step) ... ok\ntest_independent_Heun_trajectory_control (test_two_node.TwoNodeControls.test_independent_Heun_trajectory_control) ... ok\ntest_independent_fluxes_match_authored_points (test_two_node.TwoNodeControls.test_independent_fluxes_match_authored_points) ... ok\ntest_independent_step_budget_refuses_before_integration (test_two_node.TwoNodeControls.test_independent_step_budget_refuses_before_integration) ... ok\ntest_internal_exchange_cancels_in_total_heat (test_two_node.TwoNodeControls.test_internal_exchange_cancels_in_total_heat) ... ok\ntest_isolated_front_matches_exact_linear_heating (test_two_node.TwoNodeControls.test_isolated_front_matches_exact_linear_heating) ... ok\ntest_radiation_faces_sum_without_double_counting (test_two_node.TwoNodeControls.test_radiation_faces_sum_without_double_counting) ... ok\ntest_refuses_nonfinite_or_negative_conductance (test_two_node.TwoNodeControls.test_refuses_nonfinite_or_negative_conductance) ... ok\ntest_refuses_unknown_card_and_temperature (test_two_node.TwoNodeControls.test_refuses_unknown_card_and_temperature) ... ok\ntest_refuses_unsupported_step_or_fraction (test_two_node.TwoNodeControls.test_refuses_unsupported_step_or_fraction) ... ok\ntest_total_capacity_is_preserved (test_two_node.TwoNodeControls.test_total_capacity_is_preserved) ... ok\ntest_uniform_state_sums_to_source_heat_rate (test_two_node.TwoNodeControls.test_uniform_state_sums_to_source_heat_rate) ... ok\n\n----------------------------------------------------------------------\nRan 20 tests in 0.022s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "new_corrected_source_matrix_executed": false,
+      "primary_physics_RK4_energy_code_unchanged": true,
+      "reference_code_and_step_unchanged": true,
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/two-node-pv-v1.0.2-first-audit-command.json",
+    "original_sha256": "b63e4d971c026cf350c2d9c42a3aa7a743772838fc704531450d82d5cd13b0c8",
+    "content": {
+      "command": [
+        "{python312}",
+        "-B",
+        "successors/two-node-pv-v1.0.2/study.py",
+        "audit",
+        "--freeze-sha256",
+        "2eed62fa02b1c84f4f8e1b506805d610f70c1db14e21dc90286b4d13e56d9cce",
+        "--study-sha256",
+        "955f3439973c6b22ef52851e6c0b17cf0e3f8aff5afe5011b093688f104cf975"
+      ],
+      "elapsed_s": 53.978911582991714,
+      "exit_code": 0,
+      "stderr_path": "docs/results/2026/11-18/two-node-pv-v1.0.2-first-audit.stderr.txt",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_path": "docs/results/2026/11-18/two-node-pv-v1.0.2-first-audit.stdout.txt",
+      "stdout_sha256": "525c6fada85e26fe97eb05dc5e0720cd939a98df6a90cda792b74abc0fbcd777"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/two-node-pv-v1.0.2-first-capture-command.json",
+    "original_sha256": "3da983a47ce121c1d05cbbc1b655b3034847287715c108f23220cb0fa07ef6cf",
+    "content": {
+      "command": [
+        "{python312}",
+        "-B",
+        "successors/two-node-pv-v1.0.2/study.py",
+        "capture",
+        "--freeze-sha256",
+        "2eed62fa02b1c84f4f8e1b506805d610f70c1db14e21dc90286b4d13e56d9cce"
+      ],
+      "elapsed_s": 222.17348470799334,
+      "exit_code": 0,
+      "stderr_path": "docs/results/2026/11-18/two-node-pv-v1.0.2-first-capture.stderr.txt",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_path": "docs/results/2026/11-18/two-node-pv-v1.0.2-first-capture.stdout.txt",
+      "stdout_sha256": "dd3ffca3c7250faec24fd08b7db32944592611e4c0e14a6ac7b2cc209041be5b"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/two-node-pv-v1.0.2-replay-312-command.json",
+    "original_sha256": "4f505a21cc65c4fc4eebfd3cc564c4c2918faa8cbcc815199f73b7e9e98d1f1f",
+    "content": {
+      "command": [
+        "{python312}",
+        "-B",
+        "successors/two-node-pv-v1.0.2/study.py",
+        "replay",
+        "--freeze-sha256",
+        "2eed62fa02b1c84f4f8e1b506805d610f70c1db14e21dc90286b4d13e56d9cce",
+        "--study-sha256",
+        "955f3439973c6b22ef52851e6c0b17cf0e3f8aff5afe5011b093688f104cf975"
+      ],
+      "elapsed_s": 223.73081912500493,
+      "exit_code": 0,
+      "stderr_path": "docs/results/2026/11-18/two-node-pv-v1.0.2-replay-312.stderr.txt",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_path": "docs/results/2026/11-18/two-node-pv-v1.0.2-replay-312.stdout.txt",
+      "stdout_sha256": "dd3ffca3c7250faec24fd08b7db32944592611e4c0e14a6ac7b2cc209041be5b"
+    }
+  }
+]
