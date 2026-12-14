@@ -1,0 +1,14 @@
+{
+  "study": "en01/pv-slew-free-dispatch/1.0.0",
+  "prior_receipt_sha256": "3fb1e88d535565f58d4264dcb7795c3a6d9332c6255aa35c79603ebf5bc94e16",
+  "arm": "above_cap",
+  "efficiencies": ["81/100", "9/10", "19/20"],
+  "expected_nonfull_runs_by_efficiency": {"81/100": 8, "9/10": 5, "19/20": 5},
+  "microwatts_per_milliwatt": 1000,
+  "candidate_margins_microwatts": [1, 8, 64, 512, 4096],
+  "dual_denominator": 1000000000000,
+  "proposal_solver": {"scipy": "1.16.3", "numpy": "2.0.1", "methods": ["highs-ipm", "highs-ds"], "seconds_per_attempt": 45},
+  "registration": "Frozen after the earlier interpolation-family evidence and before unrestricted dispatch proposal generation.",
+  "primary": "Seek export profiles for every case with positive witnessed loss under above-cap PV. Certify full cap-only energy whenever there is an exact feasible path, and exclude it whenever a rational dual and box bound lies strictly below target.",
+  "scope": "All inherited capacities, power, reserve, efficiency and run boundaries are held fixed. Source inputs and results remain local. Floating proposals carry no proof authority."
+}

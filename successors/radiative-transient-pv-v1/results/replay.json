@@ -1,0 +1,44 @@
+{
+  "first_capture": {
+    "attempts": 1,
+    "execution_errors": 0,
+    "execution_rows": 256,
+    "exit_code": 1,
+    "result_sha256": "8be5d7cd7344ae7d339fee4699698600a9a7d6646629ed44994d759413f202b9",
+    "status": "retained_failures_or_numerical_gate_not_satisfied"
+  },
+  "freeze_sha256": "b2d18e21b077ec87ded3588b68eeb3668c4567e47042a6748225344668bcf98f",
+  "independent_report": {
+    "all_primary_numerical_gates_passed": false,
+    "arithmetic_reconstruction_pass": true,
+    "exit_code_both": 1,
+    "same_report_bytes_python312_python311": true,
+    "sha256": "78c7358bb3d7afefa8e91ab7f3d02ef4ee2a1a8f7a4296e18bac68a883a0be3d"
+  },
+  "new_captures_or_retries_during_replay": 0,
+  "physical_validation": false,
+  "primary_numerical_gates": {
+    "balances_passed": 256,
+    "overall_acceptance": false,
+    "refinement_failed": 1,
+    "refinement_passed": 127
+  },
+  "replays": [
+    {
+      "exact_result_bytes_match": true,
+      "exit_code": 1,
+      "interpretation": "CLI1 retains the first numerical-gate failure; exact-byte comparison itself matched",
+      "python": "3.12.14",
+      "result_sha256": "8be5d7cd7344ae7d339fee4699698600a9a7d6646629ed44994d759413f202b9",
+      "status_reproduced": "retained_failures_or_numerical_gate_not_satisfied"
+    },
+    {
+      "exact_result_bytes_match": true,
+      "exit_code": 1,
+      "interpretation": "CLI1 retains the first numerical-gate failure; exact-byte comparison itself matched",
+      "python": "3.11.16",
+      "result_sha256": "8be5d7cd7344ae7d339fee4699698600a9a7d6646629ed44994d759413f202b9",
+      "status_reproduced": "retained_failures_or_numerical_gate_not_satisfied"
+    }
+  ]
+}

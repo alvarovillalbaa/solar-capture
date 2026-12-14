@@ -1,0 +1,12 @@
+{
+  "status": "FAILED_CAPTURE_RECONCILIATION",
+  "study": "en01/pv-slew-finite-preview/1.0.1",
+  "freeze_sha256": "acdbe5bc972cabfdc4bc30b725d64a86b55d446c75f0ce7b48fa2d7e4b34a084",
+  "first_attempt_sha256": "385ecbee65120c22ff7c46e3df71857c451ac5da5a270c0d1003ff2eb9f7e85d",
+  "first_capture_sha256": "d571910bd44f5cbc4e55a7a8782e9cf40979e44738af0d55bd8f7fa6624fee2b",
+  "capture_python": "3.12.14",
+  "error": "ValueError: identical first capture apart from method identity",
+  "cause": "The horizon histogram uses integer keys in the live result and JSON string keys in the stored first capture. The parity check compared the Python dictionaries before normalizing the live result to JSON.",
+  "correction": "Compare the complete JSON object after encoding and decoding the live result. Add a regression for integer horizon keys in the nested histogram.",
+  "study_written": false
+}

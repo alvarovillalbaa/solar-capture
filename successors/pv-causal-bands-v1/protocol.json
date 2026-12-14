@@ -1,0 +1,22 @@
+{
+  "version": "en01/pv-causal-bands/1.0.0",
+  "source": "pv-ten-second-ramps-v1",
+  "source_version": "en01/pv-ten-second-ramps/1.0.0",
+  "source_freeze_sha256": "aa438f6bb4e1c8e09031e70889bb590c4ddfb8bb76c86e84afdb78b83f02da2d",
+  "source_projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+  "development_end": "2023-06-15",
+  "calibration_end": "2023-06-30",
+  "holdout_months": ["2023-07", "2023-08"],
+  "steps": 30,
+  "step_s": 10,
+  "probability_rank": "9/10",
+  "fit_quantile": "9/10",
+  "minimum_half_width_W": 10,
+  "active_W": 210,
+  "recent_range_W": 210,
+  "caps_W": {"unbounded": null, "nameplate": 4200, "headroom": 4620},
+  "forecast_origin": "Every local five-minute boundary from 00:05 through 23:55. Hold the last completed ten-second mean as the center. Use exactly thirty completed ten-second bins for regime selection. The next thirty bins belong to the target.",
+  "models": "Compare a symmetric constant-rate cone with horizon-specific directional deviations pooled over development windows and the same template conditioned on recent range and latest power. Fit all scalars on separate whole-day maxima of normalized future deviations.",
+  "primary": "At the 4620 W modeled cap, the conditioned template must give a strictly narrower median 150-second band on active held-out windows and cover at least as many entire held-out days as the constant-rate cone. All remaining comparisons are descriptive.",
+  "limits": "Time split on one previously analyzed site. The nameplate and 110 percent cap are explicit hypotheses. Preserve measured cap violations and abstain when the anchor is above the cap. Calibration ranks are descriptive under temporal shift and do not establish population coverage."
+}

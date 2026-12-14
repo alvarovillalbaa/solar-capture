@@ -1,0 +1,33 @@
+{
+  "ledger_by_efficiency": {
+    "19/20": {
+      "charge_Wh": "2482629118597/171000000",
+      "conversion_lower_bound_for_any_optimum_Wh": "2414615653591/3420000000",
+      "discharge_Wh": "2482629118597/180000000",
+      "optimal_conversion_upper_bound_Wh": "261330385687/360000000",
+      "witness_conversion_loss_Wh": "2482629118597/3420000000",
+      "witness_spill_Wh": "19090859/6840000000"
+    },
+    "81/100": {
+      "charge_Wh": "4560667850611/291600000",
+      "conversion_lower_bound_for_any_optimum_Wh": "168082114203517/58320000000",
+      "discharge_Wh": "4560667850611/360000000",
+      "optimal_conversion_upper_bound_Wh": "1073140936657/360000000",
+      "witness_conversion_loss_Wh": "86652689161609/29160000000",
+      "witness_spill_Wh": "33965838451/3645000000"
+    },
+    "9/10": {
+      "charge_Wh": "536208342343/36000000",
+      "conversion_lower_bound_for_any_optimum_Wh": "4691305926781/3240000000",
+      "discharge_Wh": "536208342343/40000000",
+      "optimal_conversion_upper_bound_Wh": "89492691073/60000000",
+      "witness_conversion_loss_Wh": "536208342343/360000000",
+      "witness_spill_Wh": "149560819/72000000"
+    }
+  },
+  "proposal_sha256": "a27918244fd3b75a5d06dd8fa929625f7bceb8f81bc371001d005d44a73d9050",
+  "status": "PASS",
+  "study_sha256": "d84417e28bab1a43521715f346c1a895ceec9d55c31c3346753e42581a0b391d",
+  "ten_second_bins_checked": 2356830,
+  "witnesses_checked": 300
+}

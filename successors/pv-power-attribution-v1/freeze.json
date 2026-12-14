@@ -1,0 +1,13 @@
+{
+  "before_first_calculation": true,
+  "files_sha256": {
+    "README.md": "d9cf03d01a490dc646ec8be5276fce5e08b3052c4354be78c88ab2b5c2f9f37a",
+    "power_audit.py": "ac81ed97c9bd1da4e53ca86892d1ea71acf4f12be0fe2263dabe93b260f9ad87",
+    "protocol.json": "8fcc96e4e8784df990c76323b6190e66616b759e1c1453386b575c150ded43ff",
+    "run.py": "bf029fdbfaeec3f94b3632b6b951d0f7374752bfd635e3b8968e1f42c6278273",
+    "source.py": "b16a6365dde2e13c000e2cbf475a8dd17e4dc6522c07a6ccc34903b639b3f848",
+    "tests/test_power.py": "7f56d383b096c2b9937deb086ec51ef7fd081f1849daf3b13269ed2a55ae14d6"
+  },
+  "recorded_at": "2026-11-25T05:00:09.311518+00:00",
+  "version": "en01/pv-power-attribution/1.0.0"
+}

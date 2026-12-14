@@ -1,0 +1,15 @@
+{
+  "dataset": "IEA PVPS Task 13 module validation dataset",
+  "index": "https://pvpmc.sandia.gov/datasets/iea-pvps-task-13-module-validation-dataset/",
+  "index_archive": "successors/measured-module-intake-v1/raw/index.html",
+  "request_url": "https://pvpmc.sandia.gov/download/3978/?tmstv=1795225997",
+  "http_status_chain": [302, 200],
+  "target_url": "https://pvpmc.sandia.gov/app/uploads/sites/243/2022/10/2018_08.csv",
+  "content_type": "text/csv",
+  "etag": "\"56d43-5fd17156b9340\"",
+  "last_modified": "Thu, 01 Jun 2023 20:14:29 GMT",
+  "bytes": 355651,
+  "sha256": "7d60fef02c0ee3bc79fc45a8dccadf651410a40e5c69b5c376e9f322dd2c7078",
+  "path": "raw/2018_08.csv",
+  "capture": "Unmodified response body; transport headers retained here selectively."
+}

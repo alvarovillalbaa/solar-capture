@@ -1,0 +1,58 @@
+{
+  "version": "en01/pv-august-holdout/1.0.0",
+  "question": "Does July calibration with ending weather lower August backside-temperature forecast errors when every August prediction uses beginning weather?",
+  "parent_freeze_sha256": "ab7a53c171f9e70e09b03a35454a413b793c8942b2ae856e4d04a69a8be69d6b",
+  "intake_reader_sha256": "ffcfd3df18ddb8739f85bd0a5714c0abd965fb6f3cb59dc7a8d7a0a21e654255",
+  "training_month": "2018-07",
+  "evaluation_month": "2018-08",
+  "source_exposure": "July saw prior analysis and design selection. Only August headers and download metadata were examined before this protocol was fixed. Both records belong to the same source module and site.",
+  "raw_header": [
+    "Date",
+    "Time",
+    "Pm",
+    "Voc",
+    "Isc",
+    "Tbom",
+    "Gpoa",
+    "Gglob_hor",
+    "Gdiff_hor",
+    "RH_AIR",
+    "AIR_TEMP",
+    "WIND_SPEED"
+  ],
+  "thermal_fields": [
+    "Gpoa",
+    "WIND_SPEED",
+    "AIR_TEMP",
+    "Tbom"
+  ],
+  "admission": "Use the July literal missing markers and reject missing thermal fields or negative POA irradiance or wind. Fail on malformed thermal fields, month, or row order. Link two admitted adjacent literal rows only at 300 seconds. Excluded or non-cadence rows break the trajectory. Retain all row and link dispositions.",
+  "models": "Use the July parent constraints, exact minimax solver, ordered nonnegative response extension and cap. Fit steady and memory for each historical forcing endpoint across all 3073 eligible July links. Include segment-start persistence as a baseline.",
+  "evaluation": "On every admitted August link use beginning weather exclusively. Initialize each trajectory from the measured backside temperature at the first left endpoint of its segment. Score the measured right backside temperature. Carry states through block boundaries.",
+  "primary_comparison": "Compare ending-calibrated memory to beginning-calibrated memory on both pooled MAE and pooled maximum absolute error. Require both strictly smaller for agreement with the July result. Report all controls and fixed block scores regardless of direction.",
+  "scoring": "Use the mean of the four directed ticks as the point prediction and report exact rational errors in kelvin. Report pooled and fixed calendar-block errors and per-link improvement counts. Block labels use the score timestamp and are descriptive, with no inferential claim.",
+  "calendar_blocks": [
+    [
+      1,
+      7
+    ],
+    [
+      8,
+      14
+    ],
+    [
+      15,
+      21
+    ],
+    [
+      22,
+      31
+    ]
+  ],
+  "limits": [
+    "Same site and module; no external-site or instrument validation",
+    "Eligibility is complete-case and source time semantics remain unresolved",
+    "Measured backside temperature, not cell temperature or electrical yield",
+    "The ordered response range is not a calibrated prediction interval"
+  ]
+}

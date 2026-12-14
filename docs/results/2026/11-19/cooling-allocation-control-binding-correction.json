@@ -1,0 +1,9 @@
+{
+  "all12mutation_outcomes_unchanged": true,
+  "correction_scope": "Postcapture checker source binding only;separate successor receipt,no old receipt overwrite.",
+  "final_source_sha256": "94cafb74c80199dd23c02e0193e884e8a87e4a02f8ee5f61e4d5fba2763ffb18",
+  "first_receipt_preserved": true,
+  "first_source_sha256": "e2996112b10f4cdc60fca3dd2e6ae9f7e477d4d8f825cc72676f630931f128cf",
+  "scientific_freeze_and_outcomes_unchanged": true,
+  "status": "PASS"
+}

@@ -1,0 +1,75 @@
+{
+  "study": "en01/pv-cyprus-gamma-band/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "a0cad46dd4b33205390df5046123a5319bfd32e2ea6a566a806335eb23f7187c",
+  "source": {
+    "dataset": "https://zenodo.org/records/15779578",
+    "doi": "10.5281/zenodo.15779578",
+    "parent_profile_receipt_sha256": "11105baa254475b35649e3dc1a227e6fe080e66ee254414670cf72ebf13971d1",
+    "source_rows": 35136,
+    "august_episodes": 18,
+    "june_controls": 30
+  },
+  "primary": {
+    "gamma_domain_per_K": [-0.006, -0.002],
+    "shared_profile_cap_W_m2": 60,
+    "unique_common_optimum_per_K": "-3/500",
+    "minimum_common_residual_W_m2_exact": "508194773356417843892707/22456017745043169803420",
+    "minimum_common_residual_W_m2_rounded": 22.630672,
+    "minimum_per_reading_band_widths_per_K_rounded_outward": {
+      "19": [0.002790470, 0.002790474],
+      "20": [0.001992500, 0.001992505],
+      "21": [0.001229812, 0.001229817]
+    },
+    "target_20_feasible_band_per_K_approximately": [-0.006, -0.004007496],
+    "strict_lower_width_exclusions": 3,
+    "constructive_upper_width_endpoints": 3,
+    "enclosures_within_1e_8_per_K": 3
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "focused_unit_tests_per_python": 4,
+    "focused_runtimes": ["3.11.16", "3.12.14"],
+    "independently_reconstructed_quadratic_extrema": 16,
+    "independently_checked_episode_fits": 192,
+    "isolated_read_only_stage": {
+      "files": 68,
+      "logical_bytes": 8106513,
+      "duplicated_accepted_payload_bytes": 0,
+      "method": "Same-volume temporary hard links with a write-denying Python audit hook",
+      "byte_identical_replay_python": "3.11.16",
+      "independent_audit_python": "3.12.14",
+      "denial_probes": 5,
+      "tamper_refusals": 5,
+      "storage_guard_free_GiB_rounded": 4.0,
+      "reserve_GiB": 30
+    },
+    "native_unit_tests": 20,
+    "native_reference_python": "3.11.8",
+    "native_synthetic_replay_rows": 254,
+    "native_independent_annual_integrals": 18,
+    "native_max_normalized_integration_error": 0.0,
+    "native_fnd01_envelopes": 17,
+    "native_cli_tables_figures_and_tamper": "PASS",
+    "native_gitless": {
+      "solar_head": "eebaac5c1755df886725ba93348b8f61a25c9d28",
+      "contracts_head": "0060f9af3a4158136b546f2b8ca195c49182d498",
+      "verified_git_blobs": 149,
+      "temporary_hard_links": 143,
+      "recreated_schema_symlinks": 1,
+      "head_document_bytes_materialized": 16100,
+      "network_and_stage_writes_denied": true,
+      "first_staging_attempt": "The blanket write guard blocked the native duplicate-JSON test from creating its temporary fixture directory. The repeat permitted writes only in a task-owned scratch directory and completed the verification."
+    },
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/pv-cyprus-gamma-band-v1/freeze.json": "a0cad46dd4b33205390df5046123a5319bfd32e2ea6a566a806335eb23f7187c",
+    "successors/pv-cyprus-gamma-band-v1/results/first-attempt.json": "b5ada67df0c65359a99a4087aae6c84bb7d2141230fbc3e7fcb70a4dc1f61bdf",
+    "successors/pv-cyprus-gamma-band-v1/results/study.json": "799846686b66248691698d7cbd03ef83e2cfcef189c1d92169c4822dcc5613cf",
+    "successors/pv-cyprus-gamma-band-v1/results/audit.json": "f3731f474d6876a033bec2fc7ef10bfde9c5f1fa66c8d0291d4c2c988e7d2866",
+    "successors/pv-cyprus-gamma-band-v1/results/export-manifest.json": "9019ecc966c878ad42eca4b4bc13173c6e58ac81abb274d48a3f8f09fff9aff9",
+    "docs/results/2026/11-27/pv-cyprus-gamma-band-findings.md": "479ab0c814b6b25cf2141988ca8746567ee7005b73ddfe4e8fa604a52bf8e08f"
+  },
+  "scope": "Exact model-conditional sensitivity on 48 reused episodes from one Cyprus installation. Measured temperature coefficients, irradiance calibration, clock semantics and attribution of the discrepancy remain open."
+}

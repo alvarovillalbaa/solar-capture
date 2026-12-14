@@ -1,0 +1,15 @@
+{
+  "study": "en01/pv-slew-directional-efficiency/1.0.1",
+  "first_failure_sha256": "4065c3979febd7cc09d56f8f677cf4c6aafc3b701abd5cc85c978f2de389aa14",
+  "deviation": "The first capture stopped at a zero-excess run before writing numerical results. Accept zero excess. Exact direct export has no efficiency requirement if its ramps pass. If direct export violates a retained ramp, half the largest violation is a positive lower bound on discharge and the cyclic threshold is exactly one. Run identities, arms, target, solver and width target stay fixed.",
+  "hardware_receipt_sha256": "ab7bbedb65089b5fdbbf8a3e0da29da0342fe60b96214598c43ef368d5d158ef",
+  "focus_runs": [["2023-06-22", 0], ["2023-07-02", 0], ["2023-07-08", 0], ["2023-08-30", 0]],
+  "arms": ["symmetric", "up_only", "down_only"],
+  "efficiency_checkpoints": ["81/100", "9/10", "19/20"],
+  "efficiency_width_target": "1/100000",
+  "proposal_archive_limit_bytes": 2097152,
+  "primary": "Enclose the smallest cyclic round-trip efficiency attaining the original clipped-energy target with both hardware limits redundant. Compare the symmetric ramp, retaining only the upward ramp, and retaining only the downward ramp at identical native-grid inputs and cap.",
+  "secondary": "For each ramp arm, classify all 100 runs at the inherited efficiencies by retaining the 96 original full recoveries at 81 percent and testing the four focus-run thresholds. Report the all-run maximum threshold bracket without assuming untreated runs attain below 81 percent.",
+  "certificate": "Minimize positive discharge at the exact export target using the inherited SciPy environment for proposals. Use directed rounding, one-sided ramp minorants, and a convex adjustment to attain the exact export sum. A constant export provides a fallback. Rational dual row and equality multipliers give a rigorous lower bound. Independently audit both bounds and reconstruct a cyclic stock path.",
+  "scope": "A sensitivity study of a cyclic unbounded-hardware buffer on sealed ten-second TalTech inverter means. The ramp limits and battery efficiency are modeled. No metered export, measured storage behavior, sub-bin dynamics, or operating limit is inferred."
+}

@@ -1,0 +1,15 @@
+{
+  "version": "en01/pvgis-weather-intake/1.0.2",
+  "parent_core_freeze_sha256": "e5e7d6540e9fde6869bf650b04d2fd569bfbb30020bfb65b92194efd209a9e9a",
+  "parent_acquisition_sha256": "ffbee7d5e272f926bad76e0780a2817dff4b5b31c45525ef815e271a92885fd1",
+  "parent_first_intake_sha256": "224a63f0b91d81c32b0e57f122f8b755320fad87d180d5cae096c5eb8ac8bb61",
+  "parent_outcome": "INCOMPLETE:all3site slots retained. Madrid curl transport returned6DNSfailure with no body. Hamburg/Athens raw bodies acquired completely,but the first intake rejected their absent metadata.variables.time field before reaching row validation.",
+  "observed_source_contract": "Both acquired PVGIS5.3ERA5 bodies declare hourly averages and include numeric weather units but omit a time-unit metadata variable. Official JRC hourly documentation specifies UTC. Int is serialized as numeric0.0 for all52560acquired hours,not JSONinteger0;the old strict integer-token gate would also refuse these integral numeric flags.",
+  "correction": "Versioned explicit source view:use the documented UTC convention only for pinned PVGIS5.3ERA5 hourly averages;retain a field declaring that UTC is documentation-derived,not echoed metadata. Accept Int only when a finite JSONnumeric token is exactly0or1,including integral decimal serialization;reject booleans,quoted numbers and fractional values. Never change raw bytes,dates,radiation,weather values or normalized flag meanings.",
+  "acquisition_recovery": "Register exactly one new Madrid GET through the direct managed curl command form that acquired Hamburg/Athens. This is a separately frozen recovery after the retained first transport failure,not an automatic retry or a relabeled first pass. Cumulative task GETattempts become4. Reuse the exact two prior raw sources without refetching or copying them.",
+  "old_sources_freezes_outcomes_or_raw_bytes_changed": false,
+  "radiation_units_time_windows_coordinates_years_or_numerical_gates_changed": false,
+  "new_primary_measurements": 0,
+  "independent_confirmation": false,
+  "new_untouched_empirical_holdout": false
+}

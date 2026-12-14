@@ -1,0 +1,13 @@
+{
+  "version": "en01/pv-shape/1.0.2",
+  "deviation": "Correct parent study status admission and its named CSV digest mapping. Earlier version 1.0.1 was frozen after its failing development receipt but never captured. The shape proof, arithmetic, source rows and thresholds are identical to 1.0.0.",
+  "question": "Which assumptions control the exact uniform error of steady backside temperature fits on the complete admitted July 2018 cohort?",
+  "registration": "Local freeze before the complete new shape scan. All source rows and constant Faiman outcomes were exposed.",
+  "cohort": {"source_rows": 3372, "eligible_rows": 3146, "refused_rows": 226},
+  "families": ["constant_coefficient", "arbitrary_wind_coefficient", "monotone_wind_coefficient", "arbitrary_static_rise", "irradiance_order_rise", "wind_order_rise", "joint_order_rise"],
+  "budgets_K": ["1", "3", "5", "10", "15", "20"],
+  "primary": "Enumerate exact positive-row pair obstructions in the seven shape classes. Combine them with dark and nonnegative floors. Retain a matching upper assignment for every source row. Check whether a positive constant closes the Faiman class bounds.",
+  "audit": "Reparse the raw source into exact Decimal-derived fractions, reconstruct the mask, test every row and every required order via independent prefix maxima, and validate each lower witness. Retain earlier finite bracket and failure outcomes.",
+  "units": {"irradiance": "conditional W/m2", "wind": "conditional m/s", "temperature": "conditional degC", "temperature_difference": "K", "inverse_response_coefficient": "m2 K/W"},
+  "limits": ["One exposed module-month, conditional source units and literal timestamps. No independent physical replication or new holdout.", "Backside measurement and ambient reference are used as supplied. No sensor, quality, clock, transience or active-cell attribution.", "Uniform sample compatibility. No physical parameter identification, electricity integration, native or consumer admission, operating authority or recovered-laptop merge."]
+}

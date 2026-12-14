@@ -1,0 +1,9 @@
+{
+  "version": "en01/two-node-pv/1.0.1",
+  "parent": "en01/two-node-pv/1.0.0",
+  "reason": "All288v1runs and balances completed,but7rear-temperature extrema refinements and2independent comparisons missed the unchanged1e-4K gate.",
+  "changed": ["All primary and independent steps divided by4", "Explicit150000/250000primary/reference CPU-step budgets", "Use source steady-branch card/forcing validation plus actual coupled transient step validation", "Two authored CPU-budget admission controls"],
+  "preserved": ["All32source inputs and96conductance variants", "All288scheduled runs", "Physical rates,RK4 state/energy formulas and independent Heun/quadrature formulas", "All temperature/energy/closure gates and sampled-extrema definitions", "First failed v1 source and outcomes"],
+  "resource_boundary": "The frozen scalar100000-step convenience cap would reject the115200-step corrected primary cases. This new version declares its own bounded coupled CPU cap;it is not a Storage Guard exception,source export or alteration of old validation code.",
+  "not_claimed": ["Independent confirmation", "Changed physical coefficients", "Measured validation", "Continuous extrema proof", "Qualified layer stack or sensor mapping", "Annual yield or operating authority"]
+}

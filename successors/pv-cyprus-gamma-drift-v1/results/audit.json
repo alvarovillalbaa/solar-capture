@@ -1,0 +1,18 @@
+{
+  "archived_episodes": 48,
+  "drift_enclosures": {
+    "20": [
+      "31/32000",
+      "169/163840"
+    ],
+    "21": [
+      "37/64000",
+      "53/81920"
+    ]
+  },
+  "independent_minimum_transfer_checks": 13824,
+  "literal_episode_witnesses": 96,
+  "status": "PASS",
+  "strict_lower_exclusions": 2,
+  "study_sha256": "361151b3182ff5c1d02218fc7d443e22e452982bc3e3cd5f8b12aaeb650f088f"
+}

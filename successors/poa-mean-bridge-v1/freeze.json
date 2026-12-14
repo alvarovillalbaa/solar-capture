@@ -1,0 +1,23 @@
+{
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "fbb77b53346e5f104b89cf50dc11a03811bcfb3748bc419f9ef11b252351d1a4",
+    "audit.py": "bdc46145915fd97b68e52a93ab06c365c8d8cf4a645b264b813bb8331b7dcf74",
+    "audit_math.py": "ab1b3a4b9cd028108cf4b411da046becd7515ed6d5e0f700b95f6a9c085a6b7d",
+    "inputs.json": "0324ff41d712693099018c54a59a8887131008fb32e901d564a36f6fefd94ac2",
+    "model.py": "c3258094ec53315ecca22bf3df23cd7fd268286b89434da3f43ded8fccea61ae",
+    "protocol.json": "066b6a11490760cefab9ede6a2d87e588dc0e703a7a95f39f528ef8413b284fc",
+    "record.py": "2a64053612e208afa0e5fb74462cdacc54c0b861a27c1d17af4c9c5569f38bb5",
+    "reference.md": "8e85cf44a4a6dd9694aa35f5da95725f79287fd7f7fb4341e82a0bf7bc1406f2",
+    "requests.json": "25056c20b0c1b770df1e943b2de8da3570c193f36b1a01089fa0dca9d22d8f82",
+    "source-binding.json": "ea1f3f5a1ca43147b4703158941281e12f13cf87cbd70f000fb9e103bbff98cd",
+    "source-review.json": "a9dd642e52a4764723405cd4288c6ac7a419c0d07edf15e7d5321162a845eb08",
+    "source.py": "28f866492fa0b3df1e4a6ff54a1124ca4eb7d6ed53eb6e4f73bf7c9401f66528",
+    "study.py": "83a1bf6ab859a6851fc55e746c5c5cfd11cfcd47a6b0829a0170029c7e5dcaf7",
+    "tests/test_bridge.py": "1e2338ac8253ec980a2ebc081bebb281fcaa65297be393821fbd6434dc973696",
+    "transfer.py": "29a82b0d3393f69b35b4fafcef0124d4037c56707e949c92831eab6555f4b8fa"
+  },
+  "local_freeze_before_first_tilted_source_GET_and_model_capture": true,
+  "recorded_at": "2026-11-19T04:53:45.717362+00:00",
+  "version": "en01/poa-mean-bridge/1.0.0"
+}

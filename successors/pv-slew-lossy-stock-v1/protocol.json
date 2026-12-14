@@ -1,0 +1,10 @@
+{
+  "study": "en01/pv-slew-lossy-stock/1.0.0",
+  "dispatch_receipt_sha256": "23afb20bc1e8cdcc40e3c169b98a4a0759590e0d8c50f56345bbe36932bf53ce",
+  "dispatch_export_sha256": "68bf5cde666c29fc2a947011812879c7e3383a652b8775497bb52ce72f9a37c6",
+  "charge_efficiency": "9/10",
+  "discharge_efficiency": "9/10",
+  "topology": "above_cap",
+  "charge_ratings": ["minimum", "midpoint", "inherited"],
+  "run_count": 100
+}

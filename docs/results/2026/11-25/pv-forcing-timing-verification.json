@@ -1,0 +1,46 @@
+{
+  "counts": {
+    "continuous_minima": 32,
+    "folds": 3,
+    "forecast_points": 17928,
+    "forecast_series": 24,
+    "literal_rows": 3372,
+    "refused_rows": 226,
+    "source_links": 3073,
+    "test_links": 2241,
+    "test_segments": 65
+  },
+  "electrical_yield_validated": false,
+  "files_sha256": {
+    "solar-capture/docs/results/2026/11-25/pv-forcing-timing-development.json": "ab9f60cc6d1fb771bf6fa6497996b65c2cf70f00e4f5344133bdbe1a598f301e",
+    "solar-capture/docs/results/2026/11-25/pv-forcing-timing-findings.md": "cd1b385f690e79421247d4c2d6d5baa6c4a88574ed8602d10370ad39607768ef",
+    "solar-capture/docs/results/2026/11-25/pv-forcing-timing-first.json": "82eb16abd6120003a7fc95d5ea7845ac14cb81d7be4d3ae2d54342bfc0db8f5d",
+    "solar-capture/docs/results/2026/11-25/pv-forcing-timing-native.json": "483e5ce58569f665f28b8ef25a6fab9b41568c6b9c07e289b7ae75ad601be892",
+    "solar-capture/docs/results/2026/11-25/pv-forcing-timing-python311.json": "c753dcf2a333b3dca00431e35d517b0c537e9076b963227ad1517fe95c51497a",
+    "solar-capture/docs/results/2026/11-25/pv-forcing-timing-python312.json": "88af8a96d06c6c029de74185b1c8c39b009d1eb6161a358b50402c532f45c8d7",
+    "solar-capture/docs/results/2026/11-25/pv-forcing-timing-workspace.json": "510cc045bfc7bfcb783ac856a95d00f1021ecae17b8f89a5d8a09d7b2e152eb9",
+    "solar-capture/successors/pv-forcing-timing-v1/README.md": "f62dee07ee34d65924e1df1f419f7d6a6d35c52ddc351fa6fbd70fb4ecd0ba96",
+    "solar-capture/successors/pv-forcing-timing-v1/freeze.json": "65d5f7732aaf4439ad8bc2d8da392caa22c86d191471c0e15e27ed46a0b3acc0",
+    "solar-capture/successors/pv-forcing-timing-v1/protocol.json": "67e48ef439ce76b17db2e1d47748f2a1058c6d3456a48d49bf3d95bf88aeb7ff",
+    "solar-capture/successors/pv-forcing-timing-v1/results/audit.json": "afffee419ce9ecf15ce02ac8dcd2d4f0b4d54d414588db057e756d99b5a98adc",
+    "solar-capture/successors/pv-forcing-timing-v1/results/first-attempt.json": "bf6972a6cac490aebbcf92353bbe769f9bc8fb64e73db9e69d0873020bfea43d",
+    "solar-capture/successors/pv-forcing-timing-v1/results/study.json": "9c5b5fd4e570cd7d2f22c377ac0c22ed77457ccb0d1469e5423edce3a30aacf1",
+    "solar-capture/successors/pv-forcing-timing-v1/run.py": "5eb4b037975e3eec8c79d71974135504d54a6a405cb8a78dd8b18ff2203ddafb",
+    "solar-capture/successors/pv-forcing-timing-v1/tests/test_timing.py": "a1bb0a37ebef3a457bc6a303e3088aba024e222367fdf3dff858ac1070bbf8fe",
+    "solar-capture/successors/pv-forcing-timing-v1/timing_audit.py": "9e5305c2b733d7374a3e79e91ec1f846824e478565fecdb21517175d1ccd50fa",
+    "solar-capture/successors/pv-forcing-timing-v1/timing_metrics.py": "22c3c4d929c917c15888f7d5b1014f53105e5e95d80c0574321d0fc83531d394",
+    "solar-capture/successors/pv-forcing-timing-v1/timing_source.py": "1c7134e72a4a01dea21c5429fe85a751e7c6161fe8ac88d6185a3c5388e333b1"
+  },
+  "freeze_sha256": "65d5f7732aaf4439ad8bc2d8da392caa22c86d191471c0e15e27ed46a0b3acc0",
+  "fresh_installation": false,
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "physical_clock_identified": false,
+  "physical_validation": false,
+  "preexisting_owner_files_preserved_except_readme": 920,
+  "scientific_sha256": {
+    "audit": "afffee419ce9ecf15ce02ac8dcd2d4f0b4d54d414588db057e756d99b5a98adc",
+    "study": "9c5b5fd4e570cd7d2f22c377ac0c22ed77457ccb0d1469e5423edce3a30aacf1"
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,18 @@
+{
+  "before_first_complete_new_classfit": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "audit.py": "c113a18fa2261c7bf1941f482454b597e259d46bc3d6f5533d1816fc86e707c2",
+    "model.md": "ab73058dfd6392403936e485a598b0bce35cd355cfd1cd53e9c00ea16df35de1",
+    "protocol.json": "c458eff4ec665544e312b2b31c3b6852129d358b77e6ecfd302076e711ddf4e8",
+    "record.py": "674e77a1a65c3aec6e02f81e03b4458ad664e01c42252efdc79f6aef22dffd4e",
+    "solver.py": "cb3b119e8060636473b2f5e618d730ca67107df6d55e2107a074a4c42555d9d0",
+    "source-binding.json": "8ab5d3120f623c56da886193375ee4c8ff7afaf0ba7f0cf6177434d63a7cd117",
+    "source-review.md": "ba44ddaf4f59901e51a5ac1ff971165406b25d291d9809de40b3dfd7c34af7b8",
+    "study.py": "792560eb96cb3ef20d9767645c8be72cc80b0634f68b0072d2e87b88aec5d0f9",
+    "tests/unit/test_classfit.py": "47c35ad497cf99f7c08edd9ab48b99154894d5ef88e9aeaf8ea524341f76ea6e"
+  },
+  "recorded_at": "2026-11-21T15:46:56.286742+00:00",
+  "source_outcomes_and_authored_controls_exposed": true,
+  "version": "en01/constant-faiman/1.0.0"
+}

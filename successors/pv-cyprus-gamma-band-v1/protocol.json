@@ -1,0 +1,14 @@
+{
+  "study": "en01/pv-cyprus-gamma-band/1.0.0",
+  "parent_receipt_sha256": "11105baa254475b35649e3dc1a227e6fe080e66ee254414670cf72ebf13971d1",
+  "opposing_pairs": [
+    [["2015-06-05T17:00:00", 7, 3], ["2015-08-15T17:00:00", 3, 7]],
+    [["2015-06-04T17:00:00", 6, 2], ["2015-08-15T17:00:00", 3, 7]]
+  ],
+  "registered_targets_W_m2": ["19", "20", "21"],
+  "band_width_tolerance_per_K": "1/100000000",
+  "maximum_constructive_expansions": 5,
+  "primary": "On the same 48 episodes and six-label 60 W/m2 common profile cap, certify the global best common coefficient, then enclose the minimum width of a freely placed coefficient interval admitting each target. Readings can select a coefficient independently inside the interval, shared by both electrical channels of that reading.",
+  "proof": "Use directed June and August inequalities in opposite directions between 16:30 and 17:00. Multiply by the positive return ratio, eliminate the 16:30 correction and clear denominators. At a fixed coefficient-band width each inequality margin is quadratic in the band start and linear in the remaining correction. Exact minima at both correction cap endpoints certify all band starts. Confirm each upper endpoint with the full all-episode fit at a band starting at the registered most-negative coefficient. Keep any unresolved width after the constructive search limit.",
+  "scope": "Post-outcome analysis. The first pair is the frozen endpoint optimum's active dual support. The second pair was identified in read-only wider-band reconnaissance before sealing this successor. Keep the same admissible power, light, temperature and gain ranges. The fitted coefficient bands are model compatibility sensitivities, not thermal calibration."
+}

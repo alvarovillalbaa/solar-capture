@@ -1,0 +1,30 @@
+{
+  "first_capture_attempts": 1,
+  "first_capture_exit_code": 0,
+  "first_result_sha256": "c0fa4965d69f9bc9001c7817dd36f618891c36955eb3f079a35c0c738ff2a1ea",
+  "first_status": "complete",
+  "fresh_installation": false,
+  "independent_exit_code_both": 0,
+  "independent_report_bytes_identical_python312_python311": true,
+  "independent_report_sha256": "000023e6a3b13af07943f81eeae5b1ac5dfc76d0b9c353fbe6043a0ddabc6c67",
+  "new_freeze_sha256": "22254d9218a48e325966efafc32912f717ae1f5394d3b3ec77c38e3de7f5b340",
+  "parent_acceptance": false,
+  "parent_first_result_sha256": "8be5d7cd7344ae7d339fee4699698600a9a7d6646629ed44994d759413f202b9",
+  "replays": [
+    {
+      "exact_result_bytes_match": true,
+      "exit_code": 0,
+      "python": "3.12.14",
+      "sha256": "c0fa4965d69f9bc9001c7817dd36f618891c36955eb3f079a35c0c738ff2a1ea"
+    },
+    {
+      "exact_result_bytes_match": true,
+      "exit_code": 0,
+      "python": "3.11.16",
+      "sha256": "c0fa4965d69f9bc9001c7817dd36f618891c36955eb3f079a35c0c738ff2a1ea"
+    }
+  ],
+  "replays_are_new_physical_campaigns": false,
+  "schema": "pv-event-replay-verification/1.0.0",
+  "source_export": "pending_storage_reserve"
+}

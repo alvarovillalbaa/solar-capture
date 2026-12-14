@@ -1,0 +1,15 @@
+{
+  "study": "en01/pv-slew-grid-stock/1.0.0",
+  "parent_receipt_sha256": "e649af3040c4105976e5435fd9f004071f0a646185c91e0b463895a814d4449c",
+  "consumer_receipt_sha256": "2ea5dba9a95c97da7a5fa0ecd697ee34da67cfe2e2ded6f67c572e217f78773c",
+  "headroom_anchor": ["2023-06-22", 0],
+  "capacity_quantum_Wh": "0.001",
+  "targets": [
+    {"rate_C": "2", "strings": 55, "grid_mV": 5, "extra_halfwidth_uV": 500},
+    {"rate_C": "1", "strings": 105, "grid_mV": 10, "extra_halfwidth_uV": 2500},
+    {"rate_C": "1", "strings": 105, "grid_mV": 5, "extra_halfwidth_uV": 5000}
+  ],
+  "primary": "Seek a common cyclic opening and a dispatch at or below the 55-string 2C supported stock for the 5 and 10 mV grids with a 0.5 mV common offset allowance. Try two smaller capacities from the same registered grid result. Keep the strongest exact sufficient witness and report the newly supported grid combinations.",
+  "construction": "Round the power-admissible stock lower bound downward to 1 mWh at each target. Subtract the retained June 22 headroom from trial capacity and round the common opening down to 1 mWh. Reuse prior paths wherever their exact stock cuts fit. Generate one split LP proposal for each failing path with the prior recorded solver and time budget. Preserve all attempted numerical outcomes. A failed trial supplies no new exclusion.",
+  "limits": "The fixed 100 archived TalTech runs, 1015 W AC converter, symmetric ramp, export cap, cyclic reserve, efficiency and 1 mWh per-run service tolerance remain in force. The dispatch sees the full archival path."
+}

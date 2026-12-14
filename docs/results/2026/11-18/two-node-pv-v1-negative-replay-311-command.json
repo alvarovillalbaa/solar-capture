@@ -1,0 +1,22 @@
+{
+  "command": [
+    "/opt/homebrew/bin/python3.11",
+    "-B",
+    "successors/two-node-pv-v1/study.py",
+    "replay",
+    "--freeze-sha256",
+    "a887c7b0c4a75dd007564cf8ffc011c2fc00509bf8a48761560863d9b455d62f",
+    "--study-sha256",
+    "c46d46474d4464d6db949e2f1292bac090f1a5ec8742346f7e56e17fadaf19dd",
+    "--audit-sha256",
+    "ecfe53d6336554ddfd79fcdd53c7495ee96926fa9f6c2759af65954f32300ac3"
+  ],
+  "elapsed_s": 34.67367816600017,
+  "exit_code": 1,
+  "expected_retained_failure_exit_code": 1,
+  "negative_result_replayed_exactly": true,
+  "stderr_path": "docs/results/2026/11-18/two-node-pv-v1-negative-replay-311.stderr.txt",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_path": "docs/results/2026/11-18/two-node-pv-v1-negative-replay-311.stdout.txt",
+  "stdout_sha256": "cd3554f929ad420bbcf304dbdc4293c711079ec8e8e07111f99cb417c0bf2e4b"
+}

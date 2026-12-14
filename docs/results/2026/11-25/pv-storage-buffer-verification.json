@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "version": "en01/pv-storage-buffer/1.0.0",
+  "freeze_sha256": "089b4dc6f87396ccf2129b8e9c712b5c7b03a9480fbca0bfe508e1addc3f2057",
+  "study_sha256": "61453a5d7c4f7bf8175604058a130d70d870d8ed4fbe84ecaad2c75d83d010ea",
+  "parent_owner_receipt_sha256": "fe2670351d939df312c7e0d69839d6bccbdc843d5c72921e77db200817f654f6",
+  "matched_source_tape_sha256": "d4e46c2e6b5ab6dc4aec6a7b0fc8d26356d51c3dafef5a3bb1a3ee0bdd7a5e43",
+  "byte_identical_replays": ["Python 3.11", "Python 3.12.14"],
+  "counts": {
+    "links": 2163,
+    "continuous_runs": 144,
+    "long_runs": 52,
+    "independently_checked_forecasts": 8652,
+    "independently_integrated_envelopes": 8652,
+    "binding_buffer_certificates": 1728,
+    "persistence_identities_checked_from_csv": 144
+  },
+  "native_unit_tests_passed": 20,
+  "focused_unit_tests_passed": 4,
+  "git_diff_check": "PASS",
+  "evidence_scope": "Exact conditional per-module DC energy buffers at sampled knots for recorded August 2018 support and declared continuous ramp sensitivities. No actual interval energy or battery qualification."
+}

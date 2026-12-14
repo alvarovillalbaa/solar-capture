@@ -1,0 +1,17 @@
+{
+  "version": "en01/pv-cyprus-dc/1.0.0",
+  "question": "Does the recursive temperature forecast ranking carry through to recorded DC power on the same Cyprus daylight links, and how large is the effect relative to the irradiance input?",
+  "registration": "The Cyprus thermal scores and aggregate electrical channel ranges and voltage-current ratios were exposed. Freeze the electrical map, train/test split and comparisons before scoring any DC forecast.",
+  "parent_receipt_sha256": "51b00e1d66c0e36c291c2aca29c40a1bdc1dddb63437b697f229b3f86539a4d6",
+  "calibration_month": "2015-06",
+  "test_months": ["2015-07", "2015-08"],
+  "minimum_origin_Gpoa_W_m2": 200,
+  "relative_temperature_coefficients_per_K": ["-0.0037", "-0.002", "-0.006", "0"],
+  "primary_temperature_coefficient_per_K": "-0.0037",
+  "source": "Bind and use the same publisher CSV. Read electrical channels Pdc, Vdc and Idc twice with independent decimal representations. Interpret label units as W, V and A. Report power/product discrepancies on the scored population without discarding high discrepancy records. Preserve the original thermal cohort and exact recursive and measured-origin thermal prediction scores.",
+  "electrical_calibration": "Give each power arm the same legacy PVWatts irradiance multiplier (G/1000 for G>125, 0.008 G^2/1000 otherwise). Multiply by 1+gamma*(T-25). For each frozen gamma, find the nonnegative scalar nameplate-equivalent number of watts by exact no-intercept least squares on June rows with G>=200 and observed Tmod and Pdc. The standard PVWatts coefficient is a numerical anchor. The two extra negative coefficients and gamma=0 are authored sensitivity cases. The scalar is a fit, not a rated specification.",
+  "evaluation": "Use July–August inherited daylight links. In all non-diagnostic forecasts use Gpoa at the origin; for fixed-irradiance diagnosis also score the same temperature arms with realized ending Gpoa. Compare frozen beginning- and ending-calibrated memory, ending-calibrated steady, Faiman, observed-origin temperature, fixed 25 C and archived ending temperature. Also record measured origin Pdc persistence. Give every matched arm the same cases. Evaluate recursive and fresh-measurement thermal forecasts on the same origins.",
+  "primary": "On recursive forecasts at the primary gamma, compare ending- versus beginning-calibrated memory DC MAE under origin and ending irradiance. Contrast the two effects with the corresponding temperature errors and with measured-origin DC persistence.",
+  "attribution": "For each primary recursive memory fit telescope the signed origin prediction error into replacing origin irradiance with ending irradiance, replacing the forecast temperature with ending temperature, and the remaining discrepancy at both ending observations. Check the exact identity per link and report component MAE and signed mean separately. Component absolute errors are not additive.",
+  "limits": "Point-label Pdc and an idealized map on one archived installation. Effective irradiance, operating-point saturation, sensor placement, exact time-window semantics, AC energy and inverter efficiency remain unknown. Realized ending fields are retrospective controls. No comparison establishes a change in actual electrical output or annual energy."
+}

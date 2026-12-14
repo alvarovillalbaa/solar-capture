@@ -1,0 +1,9 @@
+{
+  "native_envelopes": 17,
+  "native_freeze_and_source_package_hashes_checked": true,
+  "native_linked_result_bundles": 12,
+  "old_annual_trajectories_recomputed_this_turn": false,
+  "scope": "Read-only original freeze,source package and existing payload/bundle integrity;native unit execution recorded separately.",
+  "source_export_or_fresh_installation": false,
+  "status": "PASS"
+}

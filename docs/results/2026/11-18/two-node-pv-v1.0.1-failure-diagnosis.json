@@ -1,0 +1,119 @@
+{
+  "all288runs_and_balance_checks_completed": true,
+  "audit_sha256": "bea5ce32e10be51648271504b05eb443ed591d70b31f311765ba5c3169408066",
+  "failed_primary_refinements": [
+    {
+      "case_id": "split_sun-h10-skyambient-C4000",
+      "conductance_W_m2K": 500,
+      "maximum_energy_gross_normalized_difference": 1.9605078215471518e-08,
+      "maximum_temperature_difference_K": 0.00015261401773614125,
+      "status": "FAIL",
+      "step_s": 0.125
+    },
+    {
+      "case_id": "split_sun-h10-skyclear-C4000",
+      "conductance_W_m2K": 500,
+      "maximum_energy_gross_normalized_difference": 1.7307130863080747e-08,
+      "maximum_temperature_difference_K": 0.000175555755276946,
+      "status": "FAIL",
+      "step_s": 0.125
+    }
+  ],
+  "frozen_v1_0_1_files": {
+    "README.md": {
+      "bytes": 2289,
+      "mtime_ns": "1795011228882310851",
+      "sha256": "50bad85bc4c40af321258bec322cc30c1f3aa1b29884fd3bb93b9b060a2aef23"
+    },
+    "audit.py": {
+      "bytes": 7162,
+      "mtime_ns": "1795011228777622807",
+      "sha256": "82ac40dadc10793f38292af9ab48091504dd92f776463b3b3b304e9e5f7f0f5e"
+    },
+    "development.json": {
+      "bytes": 863,
+      "mtime_ns": "1795011307332700310",
+      "sha256": "4f8552c2ea2e2a2006fe53fea5692dad3b8a5a5035a050a31d21f315f7c00f5d"
+    },
+    "deviation.json": {
+      "bytes": 1267,
+      "mtime_ns": "1795011307310700338",
+      "sha256": "0ff1029e771b076372c649088458b19ab5030b89f07ce771d04ea7c8b93ab685"
+    },
+    "freeze.json": {
+      "bytes": 1133,
+      "mtime_ns": "1795011352511384911",
+      "sha256": "f4997cb222470b7d1497425b6d61fab245b452140f37c40b66af0c0d614aeddd"
+    },
+    "model.py": {
+      "bytes": 7948,
+      "mtime_ns": "1795011228732304709",
+      "sha256": "a5ca6be5172a1eb6a229e5bb10bbefa50716d4cc50fd61257d3dbd26c22ad05e"
+    },
+    "protocol.json": {
+      "bytes": 4774,
+      "mtime_ns": "1795011228924713105",
+      "sha256": "e87add0e39fa4ee5bdf018296caba4bc9779fd587b679c7d05f6b01aebfdd16b"
+    },
+    "reference.md": {
+      "bytes": 5191,
+      "mtime_ns": "1795011228903999869",
+      "sha256": "03fe38467df8fdfcb4448fcb5f541dd2e0b385f366e4607f2f7707de169da449"
+    },
+    "reference.py": {
+      "bytes": 5419,
+      "mtime_ns": "1795011228756676364",
+      "sha256": "56fe33c34373f02ed3ef49e5a7ac19837d40c7a45093965aa6979d988f57c1c1"
+    },
+    "results/first-audit-attempt.json": {
+      "bytes": 184,
+      "mtime_ns": "1795011480759119477",
+      "sha256": "a85cc313650bc07a431dc5bd1b16c060aab629cf1daa49c1c1516abcb4b2761c"
+    },
+    "results/first-capture-attempt.json": {
+      "bytes": 124,
+      "mtime_ns": "1795011352747460881",
+      "sha256": "5b59631975d5155a1204787acffb9a93c28360c5eedb29c086f9fc46c00b1bba"
+    },
+    "results/independent.json": {
+      "bytes": 26894,
+      "mtime_ns": "1795011539724244418",
+      "sha256": "bea5ce32e10be51648271504b05eb443ed591d70b31f311765ba5c3169408066"
+    },
+    "results/study.json": {
+      "bytes": 1482720,
+      "mtime_ns": "1795011480537342963",
+      "sha256": "cc4d853506ad456c8b13dd6c43a25ff5d7bc34e8bcce6306f43833534af61253"
+    },
+    "source-contract.json": {
+      "bytes": 6519,
+      "mtime_ns": "1795011351691129534",
+      "sha256": "d290aecd565ce7e70a3766d213b4b01a339abbe0feb7e56da63cc419d1c49a03"
+    },
+    "source-review.json": {
+      "bytes": 703,
+      "mtime_ns": "1795011228943793318",
+      "sha256": "8442c459f20554f1b2ecebf443a5e5d1d1d7225f3ba1f990eb748cdc3a0b9718"
+    },
+    "study.py": {
+      "bytes": 9352,
+      "mtime_ns": "1795011228799277908",
+      "sha256": "c02a57e249611b4f8d35f035dc3eedab23fa3af97caa36da4b948b040d19fcab"
+    },
+    "tests/unit/test_two_node.py": {
+      "bytes": 7591,
+      "mtime_ns": "1795011228861734447",
+      "sha256": "d32fb17701d1ee6b1b2f0f6a493c08148f3aca059663f692e30e1b46f95a399f"
+    },
+    "upstream.py": {
+      "bytes": 396,
+      "mtime_ns": "1795011228710672816",
+      "sha256": "d0b584fbfc5e50700df7b12509bf4631bc43daf9407913853b0af455bb06ebd0"
+    }
+  },
+  "independent96_cases_all_passed": true,
+  "maximum_0_0625_vs_0_03125_temperature_difference_K": 2.611996768564495e-05,
+  "registered_next_correction": "Halve primary steps to0.0625/0.03125/0.015625s,retain independentHeun0.015625s and every support/input. Explicit primary cap250000 steps for230400-step fine cases. No next corrected-source matrix computed.",
+  "status": "RETAINED_V1_0_1_NUMERICAL_FAILURE",
+  "study_sha256": "cc4d853506ad456c8b13dd6c43a25ff5d7bc34e8bcce6306f43833534af61253"
+}

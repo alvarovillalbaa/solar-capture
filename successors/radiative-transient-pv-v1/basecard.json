@@ -1,0 +1,16 @@
+{
+  "aperture_m2": 10,
+  "absorptance": 0.90,
+  "efficiency": 0.20,
+  "gamma_per_K": -0.004,
+  "wiring_efficiency": 0.98,
+  "inverter_efficiency": 0.96,
+  "inverter_W": 1600,
+  "fan_W": 0,
+  "tilt_deg": 30,
+  "emissivity_front": 0.84,
+  "emissivity_back": 0.90,
+  "heat_capacity_J_m2K": 4000,
+  "convection_W_m2K": 10,
+  "temperature_domain_K": [213.15, 393.15]
+}

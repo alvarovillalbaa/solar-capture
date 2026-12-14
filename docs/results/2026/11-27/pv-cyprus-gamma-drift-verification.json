@@ -1,0 +1,99 @@
+{
+  "study": "en01/pv-cyprus-gamma-drift/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "5514e4c370d735cbb8fcf16ad79960f08d9b5cde035c7e7f83392bc37b9cce5a",
+  "source": {
+    "dataset": "https://zenodo.org/records/15779578",
+    "doi": "10.5281/zenodo.15779578",
+    "parent_receipt": "docs/results/2026/11-27/pv-cyprus-gamma-band-verification.json",
+    "parent_receipt_sha256": "acce91be3ec6895256d0088366880c0bef455bcd0c04acb54255e876fca029a6",
+    "archived_episodes": 48,
+    "measurements_crossing_25_C_within_temperature_interval": 3
+  },
+  "primary": {
+    "excluded_and_feasible_drift_per_K_per_15_min_by_W_m2": {
+      "20": [
+        "31/32000",
+        "169/163840"
+      ],
+      "21": [
+        "37/64000",
+        "53/81920"
+      ]
+    },
+    "rounded_outward": {
+      "20": [
+        0.00096875,
+        0.001031495
+      ],
+      "21": [
+        0.000578125,
+        0.000646973
+      ]
+    },
+    "shared_irradiance_bias_cap_W_m2": 60,
+    "coefficient_domain_per_K": [
+      -0.006,
+      -0.002
+    ],
+    "step_resolution_per_K_per_15_min": 0.000015625,
+    "rate_enclosures_meeting_resolution": 0,
+    "zero_drift_excluded_in_both_cases": true
+  },
+  "checks": {
+    "focused_tests_per_runtime": 4,
+    "focused_runtimes": [
+      "3.11.16",
+      "3.12.14"
+    ],
+    "capture_python": "3.12.14",
+    "independent_minimum_transfer_checks": 13824,
+    "literal_episode_witnesses": 96,
+    "strict_lower_exclusions": 2,
+    "isolated_stage": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "file write",
+        "directory creation"
+      ],
+      "duplicated_payload_bytes": 0,
+      "file_count": 81,
+      "gitless": true,
+      "independent_audit": true,
+      "logical_bytes": 8166744,
+      "method": "Same-volume hard links under a write-denying Python audit hook",
+      "replay_runtime": "3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin",
+        "invented exclusion",
+        "impossible coefficient path"
+      ]
+    },
+    "native_unit_tests": 20,
+    "native_verifier_python": "3.14.7",
+    "native_synthetic_replays": 254,
+    "native_independent_annual_integrals": 18,
+    "native_fnd01_envelopes": 17,
+    "native_cli_figures_and_tamper": "PASS",
+    "fresh_installation": false,
+    "storage_guard_free_GiB_rounded": 3.8,
+    "storage_guard_reserve_GiB": 30,
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/pv-cyprus-gamma-drift-v1/freeze.json": "5514e4c370d735cbb8fcf16ad79960f08d9b5cde035c7e7f83392bc37b9cce5a",
+    "successors/pv-cyprus-gamma-drift-v1/results/first-attempt.json": "9676dac04b3100d3ea11ee2393f8bd5ef6d660ebb4fd765efb69cda5c6d1674b",
+    "successors/pv-cyprus-gamma-drift-v1/results/study.json": "361151b3182ff5c1d02218fc7d443e22e452982bc3e3cd5f8b12aaeb650f088f",
+    "successors/pv-cyprus-gamma-drift-v1/results/audit.json": "b8060cb3b053c4d66536cff38e617581af9eda16fdb9c4ac211089944d3ed9b2",
+    "successors/pv-cyprus-gamma-drift-v1/results/export-manifest.json": "fa97696315f640877e82dd4accea9786a844e9798348ec0f24875cffb10736b3",
+    "docs/results/2026/11-27/pv-cyprus-gamma-drift-findings.md": "42355879392968f92b89ad85057782a0d44d67b0605a504eff9d2c9462ecffcd"
+  },
+  "evidence_boundary": "Retrospective fit on the same archive. Both enclosures are wider than the numerical resolution. Physical coefficient drift, clock semantics, and instrument calibration need separate evidence."
+}

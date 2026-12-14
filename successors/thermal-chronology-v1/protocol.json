@@ -1,0 +1,31 @@
+{
+  "version": "en01/thermal-chronology/1.0.0",
+  "question": "Does the same-mean annual cooling-sign contrast survive finite heat capacity and chronological temperature continuity,and how does pulse order affect it?",
+  "registration": "Freeze before this full matrix. All78840source hours,nine site-years,two source cards and previous same-mean results are exposed. Reused weather and authored equipment,not independent confirmation.",
+  "heat_capacity_J_m2K": [400,4000,40000],
+  "capacity_lineage": "4000 is the authored radiative-transient-pv1.0.1 basecard value. 400 and40000 are authored multipliers0.1and10. No calibration,material identification or probability distribution.",
+  "optical_endpoints": [0,1],
+  "profiles": ["constant","early_high","late_high"],
+  "forcing": "Same L,H,Uand frozen cooled-clipping lower support as mean-ambiguity-v1. At each fixed optical endpoint mean,constant is one3600shold. Pulse is the SAME two-point mixture in both arms,ordered high-first or high-last. Positive-duration holds only,exact rational means and durations. Air/wind fixed per source hour. Not component-resolved weather or reconstructed subhourly data.",
+  "thermal": "One lumped temperature,C*T'=alpha*E-beta(E)*(1+25q-q*T)-h*(T-air). Potential DC is extracted even during AC clipping,as in source. No radiation is added to the source effective h. Cooling adds12W/m2K and15Wfan only during strictly positive E;both additions off at E0. This explicit illumination gate is a new transient extension and agrees with the old steady dark response.",
+  "chronology": "Carry three independent initial states(-60C,first ambient,120C)through every hold/hour/year of each full3-year site history. No daily/hourly/yearly reset,no site mixing,no cyclic-state assumption. Histories cover both initial endpoints and nominal air,with exact scalar monotonicity implying interval coverage for any admitted initial temperature. Initial states may differ between arms;gain outer ranges allow that. No steady periodic initialization.",
+  "solver": "Exact constant-coefficient RC formula with binary64exp/expm1and one analytic log crossing per monotone hold for clipped AC. Closed-form DC/convection and signed storage,all whole-aperture J. Compensated sums. Domain refuses nonpositive D,unsupported temperature or extraction;no physical-state clipping.",
+  "independent": "Separate numeric-lexeme source parsing and calendar/lineage checks,exact rational mean and clipping-support certificates. Independently written Decimal45closed-form state and clipping energy;separate Decimal accumulation across complete histories. No new primary model/source imports. Compare every month,year,total,all initial roles,ledger channel and temperature extent. I/O,source manifests,written equations and upstream parameters shared;not independent physics or formal proof.",
+  "independent_energy_absolute_tolerance_J": 1,
+  "independent_temperature_absolute_tolerance_K": 0.00000001,
+  "balance_relative_tolerance": 0.0000000001,
+  "balance_absolute_tolerance_J": 0.001,
+  "presentation_guard_Wh_per_arm": 0.01,
+  "presentation_guard_semantics": "Authored descriptive resolution after numerical agreement;not a rigorous transcendental error enclosure,confidence interval or physical uncertainty bound. Gain sign uses0.02Whguard in addition to the whole admitted initial-temperature range.",
+  "phase_wall_seconds": 1200,
+  "failure_policy": "Exclusive first outcomes and progress/failure record;keep all source histories and failed gates. No capacity/profile/tolerance changes after full outcomes without successor/deviation.",
+  "limits": [
+    "Conditional one-node RC sensitivity with authored thermal/electrical/cooling coefficients and reused hourly reanalysis resources. Not measured physical module/fan behavior,calibrated uncertainty or material improvement.",
+    "Three fixed profiles and two optical endpoints,not extrema over the previous entire moment class or the continuous optical interval. Pulse order matters after finite capacity;no arbitrary-signal envelope or controller optimum is claimed.",
+    "All3years run continuously. State-interval endpoints cover initial-temperature uncertainty within this linear model;they do not cover unknown physical parameters,forcing,geometry or model discrepancy.",
+    "Cooling and fan are gated by E>0 with instantaneous changes,zero dwell/startup cost and no actuator dynamics. Input pulses may be unrealizable. Potential DC extraction during inverter clipping is inherited.",
+    "Independent Decimal arithmetic checks shared analytic equations and source assumptions. Numerical agreement and descriptive guards are not certified mathematical or physical error bounds.",
+    "No new acquisition,measurement,protected holdout,physical validation,publication,hardware or operating authority. All earlier studies/failures preserved;source export/fresh installation remain storage-gated."
+  ],
+  "resource_scope": "Offline stdlib existing runtimes only;new evidence capped16MiB,no install,source copy,environment or database."
+}

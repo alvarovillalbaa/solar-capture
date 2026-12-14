@@ -1,0 +1,12 @@
+{
+  "empirical_validation": false,
+  "first_result_sha256": "8be5d7cd7344ae7d339fee4699698600a9a7d6646629ed44994d759413f202b9",
+  "model_imports_or_reruns": false,
+  "night_annotations_checked": 32,
+  "paired_contrasts": 160,
+  "primary_numerical_gate_failure_overridden": false,
+  "registered_history_pairs_equal_incident_J": 9600000,
+  "schema": "pv-radiative-data-only-contrast-audit/1.0.0",
+  "status": "PASS_DATA_ARITHMETIC_ONLY",
+  "subtraction_fields_checked": 4000
+}

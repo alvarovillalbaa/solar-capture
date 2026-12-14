@@ -1,0 +1,9 @@
+{
+  "version": "en01/two-node-pv/1.0.2",
+  "parent": "en01/two-node-pv/1.0.1",
+  "reason": "The parent passes all96independent controls but retains2primary0.125srear-extrema refinement failures. Its0.0625scomparison already stays below2.612e-5K.",
+  "changed": ["Halve primary steps to0.0625/0.03125/0.015625s", "Explicit250000primary CPU-step cap for230400-step fine cases", "Authored admission control targets the new fine step"],
+  "preserved": ["Independent0.015625sHeun reference and250000-step cap", "All32source inputs,96variants and288runs", "Physical equations and RK4/Heun energy methods", "Every numerical tolerance and sampled-extrema metric", "All first failures in1.0.0 and1.0.1"],
+  "resource_boundary": "A declared bounded CPU-budget update,not a storage-reserve exception,source export,dependency change or rewrite of earlier support gates.",
+  "independent_confirmation_or_physical_validation": false
+}

@@ -1,0 +1,14 @@
+{
+  "study": "en01/pv-cyprus-shared-gamma/1.0.0",
+  "profile_freeze_sha256": "15d7143c5d6eab3ee31b77ada94cb25bc570326fdcf789b756885b904bdfbfee",
+  "profile_study_sha256": "f44c47badd22794ddb1e323b4bc670373c05ce9e48610b0c71635891d96ada48",
+  "gamma_range_per_K": ["-0.006", "-0.002"],
+  "bias_cap_W_m2": "60",
+  "target_residual_W_m2": "20",
+  "maximum_residual_bracket_width_W_m2": "1/20",
+  "maximum_bisections": 32,
+  "maximum_depth": 6,
+  "question": "Does the joint all-label correction still fit within a 20 W/m2 residual when every reading shares one freely selected coefficient?",
+  "computation": "Reuse all 48 episodes and the six-label cap-60 problem. Evaluate both endpoint coefficients and the midpoint as feasible points. For each gamma interval, allow independent interval-valued coefficients per reading to get a lower bound on the required residual for every one-coefficient fit in that interval. Split the leaf contributing the lowest bound, fit the centers of both children, and keep the full closed cover. Stop at bracket width 0.05 W/m2 or when the registered depth or split budget is exhausted.",
+  "scope": "Post-outcome refinement of the prior samplewise-coefficient compatibility. Every optical and power uncertainty is inherited. The common coefficient and clock profile are fitted jointly on the same retrospective episodes, and are not calibration results."
+}

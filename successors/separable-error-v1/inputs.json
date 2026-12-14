@@ -1,0 +1,16 @@
+{
+  "relative_allowances": ["0","1/200","1/100","7/250"],
+  "initial_upper_allowance": "1/2",
+  "bisection_steps": 60,
+  "maximum_bracket_width": "1/1152921504606846976",
+  "reference_irradiance_W_m2": "1000",
+  "reference_temperature_C": "25",
+  "source_module_labels": 20,
+  "published_rows": 360,
+  "unambiguous_note_technologies": ["Multi-crystalline silicon","Single-crystalline silicon"],
+  "authored_counterexample_power": [["1","2","1/2"],["1/2","1","2"],["2","1/2","1"]],
+  "counterexample_test_allowance": "1/2",
+  "counterexample_exact_minimum": "3/5",
+  "source_calibration_coefficients_used": false,
+  "all_source_points_previously_exposed": true
+}

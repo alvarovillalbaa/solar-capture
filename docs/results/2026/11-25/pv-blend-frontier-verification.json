@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "folds": 3,
+    "literal_rows": 3372,
+    "refused_rows": 226,
+    "source_links": 3073,
+    "test_links": 2241,
+    "test_segments": 65
+  },
+  "files_sha256": {
+    "solar-capture/docs/results/2026/11-25/pv-blend-frontier-development.json": "78a9632f8b7573471f247f0f703c0f8634dcdaf52325057fbda1b1e0b05d9f75",
+    "solar-capture/docs/results/2026/11-25/pv-blend-frontier-findings.md": "967af4ac0089f14872f7802ddf004154b0512cc9067defedc8f88f9d4ea25a5c",
+    "solar-capture/docs/results/2026/11-25/pv-blend-frontier-first.json": "79301c84c4a8961ecbea79c6e8f5be627b5e3a2cf755849cf5edfac1140d2d5c",
+    "solar-capture/docs/results/2026/11-25/pv-blend-frontier-native.json": "fb5b298ba0ee5f5d23bb20ba3d909a7a044bc57373138bd51a84803022139fd5",
+    "solar-capture/docs/results/2026/11-25/pv-blend-frontier-python311.json": "c459da030572fbdae56208d9ca954ec46a2361bc2afce765e4e728347b9a3140",
+    "solar-capture/docs/results/2026/11-25/pv-blend-frontier-python312.json": "f73355df34b5094df38dbf32350598d3cab4b715b4356ccd1644de1e7b4769d2",
+    "solar-capture/docs/results/2026/11-25/pv-blend-frontier-workspace.json": "bbae280eee05fd202bd4b98829b0d5665c2c32f6a83eb274c0f7976e8121ab81",
+    "solar-capture/successors/pv-blend-frontier-v1/README.md": "8be9e0e20780340e43568a30348b734f2c9365ddc6f03e6fb5a5989e62b1bd51",
+    "solar-capture/successors/pv-blend-frontier-v1/blend_audit.py": "3f1e6aa9990bb20870dd9b91d40b99d34fd53ed15a84f408f5071bf42ee8f6ed",
+    "solar-capture/successors/pv-blend-frontier-v1/blend_source.py": "cefc5b85ac9f12d302320f4f309cdbc6b5abe17443af79c5717e997692583918",
+    "solar-capture/successors/pv-blend-frontier-v1/freeze.json": "6a567e908fb2b6b57913f28e82ed6b6f212298d1f3ecfae7c0694efeb6c505b2",
+    "solar-capture/successors/pv-blend-frontier-v1/frontier.py": "d8a133d1d666a293e0157629f79bb80df051e08d9962bd0b1536e0ab40859022",
+    "solar-capture/successors/pv-blend-frontier-v1/protocol.json": "e326abddbcf2b3b3424b23e001eddd43204b1e956d589cea0fbf52589bfd044f",
+    "solar-capture/successors/pv-blend-frontier-v1/results/audit.json": "f28223f4f399ef5822653b9c63a45eb52ef0f393ab00597fbf8d4cc40adac83a",
+    "solar-capture/successors/pv-blend-frontier-v1/results/first-attempt.json": "b46dadce4cda24302abcdfa7ec6eca6f69b70aed69ca9fd3988bef74c3570f61",
+    "solar-capture/successors/pv-blend-frontier-v1/results/study.json": "47ee40ff00603cc5c7798124c0cd55f958a510b30b0fc4d4d5e3370f6e19ccc0",
+    "solar-capture/successors/pv-blend-frontier-v1/run.py": "7a8b822e61d657b6929a67e3d668efb9ab9c9e5927d7d1d5f0d5c466fd69c9d9",
+    "solar-capture/successors/pv-blend-frontier-v1/tests/test_blend.py": "884b2eebeb11ee08b43ea561b66500156572ab5f9028fc5af6c00a8ad3d9f2ac"
+  },
+  "freeze_sha256": "6a567e908fb2b6b57913f28e82ed6b6f212298d1f3ecfae7c0694efeb6c505b2",
+  "fresh_installation": false,
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "physical_clock_alignment_identified": false,
+  "physical_validation": false,
+  "preexisting_owner_files_preserved_except_readme": 901,
+  "scientific_sha256": {
+    "audit": "f28223f4f399ef5822653b9c63a45eb52ef0f393ab00597fbf8d4cc40adac83a",
+    "study": "47ee40ff00603cc5c7798124c0cd55f958a510b30b0fc4d4d5e3370f6e19ccc0"
+  },
+  "status": "PASS"
+}

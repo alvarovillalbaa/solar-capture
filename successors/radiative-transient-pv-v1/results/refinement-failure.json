@@ -1,0 +1,35 @@
+{
+  "ambient_K": 293.15,
+  "arm": "transient_radiative",
+  "case_id": "split_sun-h30-skyclear-C4000",
+  "clipping_coarse_and_reference_J": [
+    0.0,
+    0.0
+  ],
+  "coarse_J": 15793719.313456766,
+  "coarse_step_s": 5,
+  "diagnosis": "The monotone thermal trajectory crosses ambient; abs(convection) in throughput has a quadrature kink. Physical energy channels and temperature agree more closely. This diagnosis does not erase the registered failed check.",
+  "difference_J": -26.651548705995083,
+  "failed_channel": "thermal_throughput_J",
+  "gross_normalizer_J": 15793745.965005472,
+  "inferred_integrated_absolute_convection_difference_J": -26.652172388741747,
+  "largest_other_energy_channel_normalized_difference": 3.934208296031467e-11,
+  "model_imports_or_reruns": false,
+  "net_AC_difference_J": 2.186163328588009e-06,
+  "next_method": "A new source/study version may split quadrature at convection-zero and clipping events, retaining this first version unchanged.",
+  "normalized_difference": 1.6874748248482322e-06,
+  "reference_J": 15793745.965005472,
+  "reference_step_s": 1.25,
+  "registered_support": 1e-06,
+  "result_sha256": "8be5d7cd7344ae7d339fee4699698600a9a7d6646629ed44994d759413f202b9",
+  "segment_index": 1,
+  "segment_reference_temperatures_K": [
+    290.9708127124042,
+    304.88625887322155
+  ],
+  "status": "RETAINED_PRIMARY_REFINEMENT_FAILURE",
+  "time_interval_s": [
+    600,
+    1200
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "study": "en01/pv-lab-daily-energy/1.0.0",
+  "calendar_verification_sha256": "e7330c60bb69881b8910b09618818ab81f6dc6f31d5c5bee46b9df83c41b24d1",
+  "reading_spacing_s": 300,
+  "integrated_absolute_error_units_per_Wh": 100000000,
+  "calibration_modes": ["point_power", "daily_energy"],
+  "cohorts": ["all", "rectangular", "triangle_added", "mixed_support"],
+  "expected_source_rows": 6998,
+  "expected_fit_roles": 30,
+  "expected_evaluation_roles_per_fit": 32
+}

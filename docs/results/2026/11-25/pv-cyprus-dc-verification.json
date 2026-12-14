@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "version": "en01/pv-cyprus-dc/1.0.0",
+  "freeze_sha256": "6780d784edb139aab3165248db01395f1214ea6b6e8bbc7519c5bfdbad9eb4a6",
+  "study_sha256": "8e182e1d19af7ac7d62206cca4bdeb11b8d75c88c43c1132ad63fb5ffc835dd9",
+  "source": {
+    "doi": "10.5281/zenodo.15779578",
+    "inherited_licence": "CC BY 4.0",
+    "parent_owner_receipt_sha256": "51b00e1d66c0e36c291c2aca29c40a1bdc1dddb63437b697f229b3f86539a4d6"
+  },
+  "artifacts_sha256": {
+    "successors/pv-cyprus-dc-v1/freeze.json": "6780d784edb139aab3165248db01395f1214ea6b6e8bbc7519c5bfdbad9eb4a6",
+    "successors/pv-cyprus-dc-v1/results/first-attempt.json": "0134cafa595bdc43e36245b25e857aaebaf07f33342352ae2089ec90d69ff7b8",
+    "successors/pv-cyprus-dc-v1/results/study.json": "8e182e1d19af7ac7d62206cca4bdeb11b8d75c88c43c1132ad63fb5ffc835dd9",
+    "docs/results/2026/11-25/pv-cyprus-dc-findings.md": "5fb21eef839363831660763079923208611cf0ae2850268bc38d4b862438993c"
+  },
+  "counts": {
+    "electrical_source_rows_decoded_twice": 35136,
+    "calibration_rows": 1228,
+    "matched_evaluation_links": 2552,
+    "power_arm_link_cases": 326656,
+    "baseline_persistence_links": 2552,
+    "signed_attribution_identities": 5104,
+    "matches_voltage_times_current_within_either_5W_or_5_percent": 2552
+  },
+  "checks": {
+    "independent_calibration_and_control_audit": {
+      "independent_Decimal_fits": 4,
+      "independent_control_residuals": 66352,
+      "absolute_summary_tolerance_W": 1e-8,
+      "independent_evaluation_roster": 2552
+    },
+    "inherited_exact_thermal_score_modes": 2,
+    "focused_unit_tests_per_python": 3,
+    "owner_unit_tests": 20,
+    "owner_core_replayed_rows": 254,
+    "owner_independent_annual_integrals": 18,
+    "owner_fnd01_envelopes": 17,
+    "workspace_unit_tests": 18,
+    "owner_git_diff_check": "PASS",
+    "isolated_successor_replay": {
+      "files": 59,
+      "bytes": 8631440,
+      "capture_python": "3.12",
+      "replay_python": "3.11.16",
+      "network_probes_denied": 2,
+      "byte_identical": true
+    },
+    "rejected": [
+      "wrong freeze pin",
+      "repeat capture"
+    ]
+  },
+  "scope": "Retrospective point-label DC comparison on measured Cyprus rows with frozen thermal forecasts and June-specific power scale. Time-window and sensor semantics remain inferred. No annual or AC energy yield, actuation or hardware validation."
+}

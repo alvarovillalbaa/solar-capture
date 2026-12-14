@@ -1,0 +1,14 @@
+{
+  "before_first_calculation": true,
+  "files_sha256": {
+    "README.md": "b953ceb3e57b3007a9771d229d7ec2792fcbb2aef9bd36cb1c42aa20d46a3cff",
+    "acquisition.json": "e98afc58ff1482030c5aef56fab6682b2af1162015acb2b635b2ec1b753e93f4",
+    "independent.py": "5e80cfee3b10be384b6cec57db3108f7106da6f0aa2f11e793411ea0244cdfa1",
+    "protocol.json": "84994ee508378fdeb9d1e91e27a5f724134c8579740dbe80cefee5cc209b99a3",
+    "raw/2018_08.csv": "7d60fef02c0ee3bc79fc45a8dccadf651410a40e5c69b5c376e9f322dd2c7078",
+    "run.py": "edce06f5a8fc6c6c44ad44add84973e67a1f0c7ded926791060b01f04e36a404",
+    "tests/test_admission.py": "7316f8c16dd00d01d5ab308a83a6effd255ff2fd2620c7e7797d7c6f4e6fd9e2"
+  },
+  "recorded_at": "2026-11-25T03:51:13.733578+00:00",
+  "version": "en01/pv-august-holdout/1.0.0"
+}

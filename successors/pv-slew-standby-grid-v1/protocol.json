@@ -1,0 +1,10 @@
+{
+  "study": "en01/pv-slew-standby-grid/1.0.0",
+  "grid_dispatch_receipt_sha256": "a17644454d6ecfc1df41a5ad7ddfb1c24a1566ff9dc79f9e8a9d3a7038440702",
+  "interval_s": 10,
+  "draw_W": ["0", "0.001", "0.01", "0.1", "1"],
+  "standby_boundary": "Auxiliary load subtracts a constant AC-deliverable energy amount from the store every ten-second interval of each run. Its connection is on the stock side. The AC converter ratings and both efficiencies are unchanged.",
+  "primary": "At the exact prior capacity and the certified work lower bound for each of the six newly feasible Hakadi cutoff settings, find the largest constant standby draw under the fixed verified exports and one common cyclic reserve. Report attaining openings and tight bounds.",
+  "secondary": "At the registered draws compute exact stock capacity if the paths can restore stock. Bound standby under even retuned dispatch by keeping the export energy floor, converter-limited ramp envelope, and charge/discharge law while relaxing finite stock and joint ramp coupling within that envelope.",
+  "controls": "Rebuild 100 witnessed paths, recover the original storage bracket endpoint at zero standby, check a tight necessary cut and independently close all paths at each admitted draw, and use a separable supporting-price bound for the retuning relaxation."
+}

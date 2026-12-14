@@ -1,0 +1,12 @@
+{
+  "schema_version": "two-node-pv-correction-development/1.0.1",
+  "development_evidence": "The first exposed v1 numerical failure and authored T2 controls inform this successor.",
+  "authored_controls_per_runtime": 20,
+  "new_corrected_source_matrix_executed_before_freeze": false,
+  "parameter_or_gate_changes": false,
+  "source_case_or_conductance_selection_changes": false,
+  "primary_physics_RK4_energy_code_unchanged": true,
+  "independent_ODE_Heun_quadrature_code_unchanged": true,
+  "new_control_scope": "Metadata-only admission for115200-step fine cases and refusal above the explicit primary/reference CPU caps. No corrected source outcomes are development fixtures.",
+  "resource_policy": "Constant-memory primary,blockwise reference,three pure compute workers;no dependency installation,large build,source-export copy or storage-reserve override."
+}

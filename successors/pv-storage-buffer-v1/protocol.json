@@ -1,0 +1,21 @@
+{
+  "version": "en01/pv-storage-buffer/1.0.0",
+  "question": "How do four matched rolling PV forecasts change the energy buffer needed to honor their generation schedules, and what does admitting unknown power between sweeps do to those buffer requirements?",
+  "registration": "The August 2018 data and electrical forecast scores are exposed. Freeze the schedule, trace coverage, ramp assumptions and buffer comparison before evaluating the new energy scores.",
+  "parent_owner_receipt_sha256": "fe2670351d939df312c7e0d69839d6bccbdc843d5c72921e77db200817f654f6",
+  "source_month": "2018-08",
+  "expected_scored_links": 2163,
+  "seconds_per_link": 300,
+  "electrical_query": "origin/right_memory",
+  "arms": ["fixed_coefficient", "interpolated_watts", "interpolated_power_per_irradiance", "persistence"],
+  "ramp_floor_W_per_s": "1/60",
+  "ramp_factors": [1, 2],
+  "long_run_minimum_seconds": 3600,
+  "admission": "Keep the parent matrix-admitted links for energy and storage scoring. Bind the full earlier ledger and retain disposition counts. Recompute the three primary forecasts with origin irradiance and the frozen ending-calibrated memory driven by beginning weather. Reproduce the parent power MAE. Persistence predicts the next knot from the origin Pm. Form maximal contiguous runs of scored edges with a shared observation and a verified five-minute cadence. An excluded row or link breaks the run. Use literal labels from the original CSV.",
+  "schedule": "At each origin, use the same measured starting Pm and the selected forecast of ending Pm. Plan trapezoidal energy across the five-minute interval in Wh. The reference is the trapezoid between the two observed Pm points. Coefficients are unchanged and the schedule conditions on origin measurements being available.",
+  "uncertainty": "For each continuous run first compute the maximum absolute observed secant rate across its links, with a floor of 1 W per minute. Use that rate and twice that rate as separate retrospective assumptions. Admit any nonnegative power path with this Lipschitz bound and the exact measured endpoints, with no nameplate cap. Compute sharp interval-energy minima and maxima. Combine feasible paths across adjacent intervals at their shared measured endpoint.",
+  "storage": "Buffer PV minus scheduled DC energy at the observed knots. Assume a lossless ideal store with freely chosen stock at each run start, unlimited power, no spillage, and free terminal stock. For sample-linear generation find the exact capacity and initial stock. For each ramp case find the smallest capacity and one common initial stock that covers all its continuous paths at the knots. Allow neither stock carry nor an energy estimate across a support gap. An actual trajectory with one stock path is distinct from the robust all-path requirement.",
+  "scores": "Report point-power MAE, scheduled minus sample-linear total Wh, mean absolute run energy error, mean and maximum required buffer and paired smaller/equal/larger runs against the fixed coefficient. Summarize all runs and the prespecified one-hour-or-longer subset. Preserve the two ramp scenarios, all run criteria and the exact witnesses.",
+  "audit": "Independently decode the CSV and workbook, reproduce all link forecasts, integrate both piecewise-affine ramp envelopes by line intersections, and replay the all-low and all-high stocks to verify feasibility and binding endpoints for every scenario and arm.",
+  "limits": "The observations are maximum-power points on I-V sweeps, with original source timing semantics. Both energy references are modeled. The ramp rates are sensitivities derived from observed secants, with unknown between-sweep behavior. The buffer is a per-module DC energy diagnostic over supported runs, with no power-limited operation, real energy delivery, AC yield or technology sizing claim."
+}

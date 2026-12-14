@@ -1,0 +1,10 @@
+{
+  "study": "en01/pv-hakadi-charge-join/1.0.0",
+  "dispatch_receipt_sha256": "028491aa4c3f5e4d9cfc0c1044e8ef296be449afec0b61d626b30cdf14efd57a",
+  "charge_receipt_sha256": "09cec4a212f4f084cd7915cce4a1001687b4b26130bacd5855eef1c6cb06c8bd",
+  "charge_efficiency": "9/10",
+  "previous_string_counts": [55,56,105,106],
+  "primary": "Compute the exact minimum common AC charge power to close all fixed TalTech export paths with unlimited storage. Compare it with the most generous observed Hakadi 10-second charge envelopes and instantaneous upper bounds. Separately compute a necessary AC charge limit for any retuned schedule by relaxing storage capacity and joint ramp coupling under its pointwise converter-limited ramp envelope.",
+  "controls": "Verify the minimum cycle rates in literal stock and export units. Check each inverse by its attaining clipped sum and exact one-sided slope. Use only two verified EN-02 JSON artifacts. Keep the 1,015 W discharge rating, export energy floors, conversion and no standby assumptions.",
+  "scope": "An asynchronous pair upper bound permits each cell its own best observation. It can exclude a rating under the observed envelopes but passing the bound does not establish a feasible series-charge trajectory or an installed battery size."
+}

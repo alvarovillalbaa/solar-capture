@@ -1,0 +1,79 @@
+{
+  "binding_scope": "Immutable predecessor equations,inputs,first corrected outcomes and local scope documents;no copied input payloads",
+  "files": {
+    "docs/references/model.md": {
+      "bytes": 4410,
+      "sha256": "8d0c7754e4f6c6d512301dc07af2bb3c184bb01c6723c3497ff46428f3463751"
+    },
+    "docs/sources/EN-01-solar-capture.md": {
+      "bytes": 13262,
+      "sha256": "5cdb5cff1e897d005913a30e69f56964b0a1253f1da96ca7c107e2dbc2b980cb"
+    },
+    "protocols/study.json": {
+      "bytes": 1755,
+      "sha256": "e0e981235934b08b656d986d99548c7855bc666fe0a665064e7c0e1e03c8f134"
+    },
+    "successors/radiative-transient-pv-v1.0.1/README.md": {
+      "bytes": 2351,
+      "sha256": "98b3a5a54fccf1ef1e85b44637b7c24c7b9e9a983f346aaaa9d31103d38eb7b6"
+    },
+    "successors/radiative-transient-pv-v1.0.1/basecard.json": {
+      "bytes": 364,
+      "sha256": "17b25275970856989d08542f056fc62d3c206e870b5bc7ec5e149fc91a117eed"
+    },
+    "successors/radiative-transient-pv-v1.0.1/deviation.md": {
+      "bytes": 3034,
+      "sha256": "5906839c7479c0a54869cac40340e7c3ee0b82235d1f7ffcf8098a01a6de98ae"
+    },
+    "successors/radiative-transient-pv-v1.0.1/freeze.json": {
+      "bytes": 2207,
+      "sha256": "22254d9218a48e325966efafc32912f717ae1f5394d3b3ec77c38e3de7f5b340"
+    },
+    "successors/radiative-transient-pv-v1.0.1/independent_check.py": {
+      "bytes": 36348,
+      "sha256": "adf1ff084fce020dc6f6da437663e643219f59833b53bf21dcb55bce3e1d1683"
+    },
+    "successors/radiative-transient-pv-v1.0.1/matrix.json": {
+      "bytes": 38505,
+      "sha256": "48222399b54a065c2804b15f37fdb677b613e7d1ab815095037344d17995f598"
+    },
+    "successors/radiative-transient-pv-v1.0.1/protocol.json": {
+      "bytes": 6064,
+      "sha256": "ab5a7f01dd46b452960d171cecc43b040f41fa58369bc90eef48c6730a577993"
+    },
+    "successors/radiative-transient-pv-v1.0.1/pv_thermal.py": {
+      "bytes": 17566,
+      "sha256": "0a1fdfa1af2380b7dd3f824d8a462b46a897544522db099e7b15388cc3c4731b"
+    },
+    "successors/radiative-transient-pv-v1.0.1/reference.md": {
+      "bytes": 7192,
+      "sha256": "eba915d7027c1c627965d02897062bec454c2deb76d18387abbebb37e8daddb7"
+    },
+    "successors/radiative-transient-pv-v1.0.1/results/contract-validation.json": {
+      "bytes": 492,
+      "sha256": "be94b8e9af56b0312adef1c37c78fefce43f8a1db8736eb8011457164941b43a"
+    },
+    "successors/radiative-transient-pv-v1.0.1/results/correction-comparison.json": {
+      "bytes": 2079,
+      "sha256": "22f37e89a1ea410227e07aa50bea4abf2febf8857d4507e467e8c757c68fd849"
+    },
+    "successors/radiative-transient-pv-v1.0.1/results/independent.json": {
+      "bytes": 49756,
+      "sha256": "000023e6a3b13af07943f81eeae5b1ac5dfc76d0b9c353fbe6043a0ddabc6c67"
+    },
+    "successors/radiative-transient-pv-v1.0.1/results/study.json": {
+      "bytes": 1737725,
+      "sha256": "c0fa4965d69f9bc9001c7817dd36f618891c36955eb3f079a35c0c738ff2a1ea"
+    },
+    "successors/radiative-transient-pv-v1.0.1/study.py": {
+      "bytes": 18996,
+      "sha256": "b2380bdb92b00a60502f95cc4ae35a31b9f844c0433946fc22921e5727df057f"
+    },
+    "successors/radiative-transient-pv-v1.0.1/tests/test_pv_thermal.py": {
+      "bytes": 18796,
+      "sha256": "72b421076b787d262e3c50e8ccd27ee58942ee53f53d20e4737131679f280e2b"
+    }
+  },
+  "owner": "solar-capture",
+  "version": "en01/two-node-pv-source/1.0.0"
+}

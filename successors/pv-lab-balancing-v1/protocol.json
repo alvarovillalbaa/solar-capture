@@ -1,0 +1,11 @@
+{
+  "study": "en01/pv-lab-balancing/1.0.0",
+  "parent_verification_sha256": "0dd20664f3f449a9cbbd018477d9eea9f167844094becd3df705e6ce8060a667",
+  "total_drift_units_per_Wh": 1000000,
+  "scenarios": {
+    "raw_ideal": {"reference_shift": "zero", "charge_efficiency": "1", "discharge_efficiency": "1"},
+    "energy_matched_ideal": {"reference_shift": "block_mean", "charge_efficiency": "1", "discharge_efficiency": "1"},
+    "energy_matched_lossy": {"reference_shift": "block_mean", "charge_efficiency": "19/20", "discharge_efficiency": "19/20"}
+  },
+  "scope": "All August common-support spans and both full-calendar July calibrations. Separate contiguous blocks within each printed date. Residual sign is measured minus scheduled power."
+}
