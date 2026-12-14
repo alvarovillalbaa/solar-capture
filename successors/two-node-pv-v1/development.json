@@ -1,0 +1,13 @@
+{
+  "schema_version": "two-node-pv-development/1.0.0",
+  "data_tier": "Authored T2 conservation,analytic two-capacity decay,linear heating and independent equation controls",
+  "authored_controls_per_runtime": 18,
+  "python312_controls": "18PASS",
+  "python311_controls": "18PASS",
+  "new_source_two_node_matrix_executed": false,
+  "prefreeze_setup_failure": "Source-contract generation used a duplicated owner-relative path from the owner working directory;seal refused the absent contract before writing a freeze or first result. Corrected the launcher path;no scientific input or support changed.",
+  "implementation_review": "Before capture,added the absolute electrical slope to the sufficient coupled step bound,reference endpoint/domain admission,independent node-storage predicates,producer's actual explicit PASS status and claim-header gates. Independent per-case exceptions are retained. No source-derived support tuning.",
+  "parameter_selection": "Fixed capacity fraction1/4 and conductances20/100/500W/m2K are authored mechanism supports,not fits. Steps were chosen from the declared coupled rate bound before source outcome computation.",
+  "physical_or_held_out_validation": false,
+  "new_dependencies_or_environments": 0
+}

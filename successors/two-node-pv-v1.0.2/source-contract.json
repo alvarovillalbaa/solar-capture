@@ -1,0 +1,231 @@
+{
+  "binding_scope": "All original source inputs and complete1.0.0/1.0.1failed closures;registered numerical correction with unchanged physical parameters",
+  "files": {
+    "docs/references/model.md": {
+      "bytes": 4410,
+      "sha256": "8d0c7754e4f6c6d512301dc07af2bb3c184bb01c6723c3497ff46428f3463751"
+    },
+    "docs/results/2026/11-18/two-node-pv-v1-failure-diagnosis.json": {
+      "bytes": 10367,
+      "sha256": "672d9e54abadb45d77f37b30d6010dda8939ca3bb91d2b8e47bde20dacb4d00e"
+    },
+    "docs/results/2026/11-18/two-node-pv-v1.0.1-failure-diagnosis.json": {
+      "bytes": 4480,
+      "sha256": "d4288445a8ce8e49b9cc8b4fc74f706db4019f38ef0785acdfd72c6fcb0a1916"
+    },
+    "docs/sources/EN-01-solar-capture.md": {
+      "bytes": 13262,
+      "sha256": "5cdb5cff1e897d005913a30e69f56964b0a1253f1da96ca7c107e2dbc2b980cb"
+    },
+    "protocols/study.json": {
+      "bytes": 1755,
+      "sha256": "e0e981235934b08b656d986d99548c7855bc666fe0a665064e7c0e1e03c8f134"
+    },
+    "successors/radiative-transient-pv-v1.0.1/README.md": {
+      "bytes": 2351,
+      "sha256": "98b3a5a54fccf1ef1e85b44637b7c24c7b9e9a983f346aaaa9d31103d38eb7b6"
+    },
+    "successors/radiative-transient-pv-v1.0.1/basecard.json": {
+      "bytes": 364,
+      "sha256": "17b25275970856989d08542f056fc62d3c206e870b5bc7ec5e149fc91a117eed"
+    },
+    "successors/radiative-transient-pv-v1.0.1/deviation.md": {
+      "bytes": 3034,
+      "sha256": "5906839c7479c0a54869cac40340e7c3ee0b82235d1f7ffcf8098a01a6de98ae"
+    },
+    "successors/radiative-transient-pv-v1.0.1/freeze.json": {
+      "bytes": 2207,
+      "sha256": "22254d9218a48e325966efafc32912f717ae1f5394d3b3ec77c38e3de7f5b340"
+    },
+    "successors/radiative-transient-pv-v1.0.1/independent_check.py": {
+      "bytes": 36348,
+      "sha256": "adf1ff084fce020dc6f6da437663e643219f59833b53bf21dcb55bce3e1d1683"
+    },
+    "successors/radiative-transient-pv-v1.0.1/matrix.json": {
+      "bytes": 38505,
+      "sha256": "48222399b54a065c2804b15f37fdb677b613e7d1ab815095037344d17995f598"
+    },
+    "successors/radiative-transient-pv-v1.0.1/protocol.json": {
+      "bytes": 6064,
+      "sha256": "ab5a7f01dd46b452960d171cecc43b040f41fa58369bc90eef48c6730a577993"
+    },
+    "successors/radiative-transient-pv-v1.0.1/pv_thermal.py": {
+      "bytes": 17566,
+      "sha256": "0a1fdfa1af2380b7dd3f824d8a462b46a897544522db099e7b15388cc3c4731b"
+    },
+    "successors/radiative-transient-pv-v1.0.1/reference.md": {
+      "bytes": 7192,
+      "sha256": "eba915d7027c1c627965d02897062bec454c2deb76d18387abbebb37e8daddb7"
+    },
+    "successors/radiative-transient-pv-v1.0.1/results/contract-validation.json": {
+      "bytes": 492,
+      "sha256": "be94b8e9af56b0312adef1c37c78fefce43f8a1db8736eb8011457164941b43a"
+    },
+    "successors/radiative-transient-pv-v1.0.1/results/correction-comparison.json": {
+      "bytes": 2079,
+      "sha256": "22f37e89a1ea410227e07aa50bea4abf2febf8857d4507e467e8c757c68fd849"
+    },
+    "successors/radiative-transient-pv-v1.0.1/results/independent.json": {
+      "bytes": 49756,
+      "sha256": "000023e6a3b13af07943f81eeae5b1ac5dfc76d0b9c353fbe6043a0ddabc6c67"
+    },
+    "successors/radiative-transient-pv-v1.0.1/results/study.json": {
+      "bytes": 1737725,
+      "sha256": "c0fa4965d69f9bc9001c7817dd36f618891c36955eb3f079a35c0c738ff2a1ea"
+    },
+    "successors/radiative-transient-pv-v1.0.1/study.py": {
+      "bytes": 18996,
+      "sha256": "b2380bdb92b00a60502f95cc4ae35a31b9f844c0433946fc22921e5727df057f"
+    },
+    "successors/radiative-transient-pv-v1.0.1/tests/test_pv_thermal.py": {
+      "bytes": 18796,
+      "sha256": "72b421076b787d262e3c50e8ccd27ee58942ee53f53d20e4737131679f280e2b"
+    },
+    "successors/two-node-pv-v1.0.1/README.md": {
+      "bytes": 2289,
+      "sha256": "50bad85bc4c40af321258bec322cc30c1f3aa1b29884fd3bb93b9b060a2aef23"
+    },
+    "successors/two-node-pv-v1.0.1/audit.py": {
+      "bytes": 7162,
+      "sha256": "82ac40dadc10793f38292af9ab48091504dd92f776463b3b3b304e9e5f7f0f5e"
+    },
+    "successors/two-node-pv-v1.0.1/development.json": {
+      "bytes": 863,
+      "sha256": "4f8552c2ea2e2a2006fe53fea5692dad3b8a5a5035a050a31d21f315f7c00f5d"
+    },
+    "successors/two-node-pv-v1.0.1/deviation.json": {
+      "bytes": 1267,
+      "sha256": "0ff1029e771b076372c649088458b19ab5030b89f07ce771d04ea7c8b93ab685"
+    },
+    "successors/two-node-pv-v1.0.1/freeze.json": {
+      "bytes": 1133,
+      "sha256": "f4997cb222470b7d1497425b6d61fab245b452140f37c40b66af0c0d614aeddd"
+    },
+    "successors/two-node-pv-v1.0.1/model.py": {
+      "bytes": 7948,
+      "sha256": "a5ca6be5172a1eb6a229e5bb10bbefa50716d4cc50fd61257d3dbd26c22ad05e"
+    },
+    "successors/two-node-pv-v1.0.1/protocol.json": {
+      "bytes": 4774,
+      "sha256": "e87add0e39fa4ee5bdf018296caba4bc9779fd587b679c7d05f6b01aebfdd16b"
+    },
+    "successors/two-node-pv-v1.0.1/reference.md": {
+      "bytes": 5191,
+      "sha256": "03fe38467df8fdfcb4448fcb5f541dd2e0b385f366e4607f2f7707de169da449"
+    },
+    "successors/two-node-pv-v1.0.1/reference.py": {
+      "bytes": 5419,
+      "sha256": "56fe33c34373f02ed3ef49e5a7ac19837d40c7a45093965aa6979d988f57c1c1"
+    },
+    "successors/two-node-pv-v1.0.1/results/first-audit-attempt.json": {
+      "bytes": 184,
+      "sha256": "a85cc313650bc07a431dc5bd1b16c060aab629cf1daa49c1c1516abcb4b2761c"
+    },
+    "successors/two-node-pv-v1.0.1/results/first-capture-attempt.json": {
+      "bytes": 124,
+      "sha256": "5b59631975d5155a1204787acffb9a93c28360c5eedb29c086f9fc46c00b1bba"
+    },
+    "successors/two-node-pv-v1.0.1/results/independent.json": {
+      "bytes": 26894,
+      "sha256": "bea5ce32e10be51648271504b05eb443ed591d70b31f311765ba5c3169408066"
+    },
+    "successors/two-node-pv-v1.0.1/results/study.json": {
+      "bytes": 1482720,
+      "sha256": "cc4d853506ad456c8b13dd6c43a25ff5d7bc34e8bcce6306f43833534af61253"
+    },
+    "successors/two-node-pv-v1.0.1/source-contract.json": {
+      "bytes": 6519,
+      "sha256": "d290aecd565ce7e70a3766d213b4b01a339abbe0feb7e56da63cc419d1c49a03"
+    },
+    "successors/two-node-pv-v1.0.1/source-review.json": {
+      "bytes": 703,
+      "sha256": "8442c459f20554f1b2ecebf443a5e5d1d1d7225f3ba1f990eb748cdc3a0b9718"
+    },
+    "successors/two-node-pv-v1.0.1/study.py": {
+      "bytes": 9352,
+      "sha256": "c02a57e249611b4f8d35f035dc3eedab23fa3af97caa36da4b948b040d19fcab"
+    },
+    "successors/two-node-pv-v1.0.1/tests/unit/test_two_node.py": {
+      "bytes": 7591,
+      "sha256": "d32fb17701d1ee6b1b2f0f6a493c08148f3aca059663f692e30e1b46f95a399f"
+    },
+    "successors/two-node-pv-v1.0.1/upstream.py": {
+      "bytes": 396,
+      "sha256": "d0b584fbfc5e50700df7b12509bf4631bc43daf9407913853b0af455bb06ebd0"
+    },
+    "successors/two-node-pv-v1/README.md": {
+      "bytes": 1841,
+      "sha256": "42f15339596ec7b7dda242aded9605cbea3e78ea125fb45a46634c26c2dcf2e5"
+    },
+    "successors/two-node-pv-v1/audit.py": {
+      "bytes": 7161,
+      "sha256": "1df22e71a1971e2291fe7b2c2022161c18c70b5412fd2ed5b0db38073a65cd40"
+    },
+    "successors/two-node-pv-v1/development.json": {
+      "bytes": 1240,
+      "sha256": "9e69661670de9e56876074f05a764fee5caacd0f3483de9dbf8d592f5b730210"
+    },
+    "successors/two-node-pv-v1/deviation.json": {
+      "bytes": 887,
+      "sha256": "c19748ad3dec2a04eee1880b604947a7cc2e20f60f3a68ece979bf6793146e82"
+    },
+    "successors/two-node-pv-v1/freeze.json": {
+      "bytes": 1133,
+      "sha256": "a887c7b0c4a75dd007564cf8ffc011c2fc00509bf8a48761560863d9b455d62f"
+    },
+    "successors/two-node-pv-v1/model.py": {
+      "bytes": 7755,
+      "sha256": "162738313bc4c1961b3155d1aaec5f362d64602f1bd4bec2cd16aabd7cbcfad5"
+    },
+    "successors/two-node-pv-v1/protocol.json": {
+      "bytes": 4165,
+      "sha256": "70909065a8ddd5af8e25bd32455e5ebf5056335d0979886d8d4518a407288006"
+    },
+    "successors/two-node-pv-v1/reference.md": {
+      "bytes": 4373,
+      "sha256": "dffc0e6a7b49aed62119fb4820d4e7baafa6b718c67b23d99b55007e98605494"
+    },
+    "successors/two-node-pv-v1/reference.py": {
+      "bytes": 5192,
+      "sha256": "c1c5248b056ddbbe6bcb7a0d7e18f73ea761f260e9d117833b2d9aa71330471e"
+    },
+    "successors/two-node-pv-v1/results/first-audit-attempt.json": {
+      "bytes": 184,
+      "sha256": "96e0dbfe81dda82da7fcd47df119a934fd8b2f05ad41fbcc541e5bab259d0eb6"
+    },
+    "successors/two-node-pv-v1/results/first-capture-attempt.json": {
+      "bytes": 124,
+      "sha256": "f29a80c501ba27a49eab158b054857967a82c0cc921098bc532c3f03be1da9f3"
+    },
+    "successors/two-node-pv-v1/results/independent.json": {
+      "bytes": 26904,
+      "sha256": "ecfe53d6336554ddfd79fcdd53c7495ee96926fa9f6c2759af65954f32300ac3"
+    },
+    "successors/two-node-pv-v1/results/study.json": {
+      "bytes": 1481305,
+      "sha256": "c46d46474d4464d6db949e2f1292bac090f1a5ec8742346f7e56e17fadaf19dd"
+    },
+    "successors/two-node-pv-v1/source-contract.json": {
+      "bytes": 3365,
+      "sha256": "2af8abebdb5ae2eddc17bcdbf6ea7ae45439088bd88996b29081c1035b4d0314"
+    },
+    "successors/two-node-pv-v1/source-review.json": {
+      "bytes": 702,
+      "sha256": "26e89960acab621f9f578aed2c0974b7d9a1e6e66ae774e2cb861fc246c8b996"
+    },
+    "successors/two-node-pv-v1/study.py": {
+      "bytes": 9351,
+      "sha256": "18d9766091a8150db851a5ff55a47236f736525272862730f9244784b49b6ec1"
+    },
+    "successors/two-node-pv-v1/tests/unit/test_two_node.py": {
+      "bytes": 7050,
+      "sha256": "5a70d060ad2206b60624babe6434db69c9c5371080342a1b1b11af54d6ab6722"
+    },
+    "successors/two-node-pv-v1/upstream.py": {
+      "bytes": 395,
+      "sha256": "35557b640bd2ffa977fb66071145fe846e038fb6daa5a67a73ce9f2f2cf7031d"
+    }
+  },
+  "owner": "solar-capture",
+  "version": "en01/two-node-pv-source/1.0.2"
+}

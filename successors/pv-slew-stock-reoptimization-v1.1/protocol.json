@@ -1,0 +1,14 @@
+{
+  "study": "en01/pv-slew-stock-reoptimization/1.1.0",
+  "deviation": "The third joint proposal exhausted its solver budget. Preserve all first attempts. Verify its first two certificates and use separate proposals at fixed common openings to improve the sufficient bound.",
+  "prior_files_sha256": {
+    "freeze.json": "4d42230321540020364cdc4216dd167a8efdfe4c1754bbca7c2e2c79ab44b810",
+    "results/first-attempt.json": "ec2d2d4194135eea5d8aa5bd9ca1487c8673491c8b76910709727dabe918cb74",
+    "results/proposal-round-1.json.gz": "83acaab8b7972f32a4f2dcba2f38ba9227928553f9b5143c6c81ff5563e58b02",
+    "results/proposal-round-2.json.gz": "700b9e431074117ee2898156f5dbf5da394bfa07c47b6fe57019b7907879a4eb",
+    "results/proposal-round-3.json.gz": "2764b14671dd25515002f2929d0ee2e4072b83a2bec038ec3ee3e0fa4351c22f"
+  },
+  "capacity_and_opening_Wh": [["80", "44.1"], ["70", "35"]],
+  "proposal_seconds_per_run": 12,
+  "proposal_method": "highs-ipm"
+}

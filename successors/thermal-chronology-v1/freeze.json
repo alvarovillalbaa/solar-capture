@@ -1,0 +1,18 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "d103f105fdf485a756ee7c85bbc5bbffd7e645672f726e25fa66b1e73139ebb3",
+    "audit.py": "d109582744605e7860f0ba4deb727c9e874fb8b0611b7eaeaa47c44a4bd1ac4a",
+    "chron_audit.py": "5b9da066bde286c8456d791f0fef91428d51f959d19b0aa70ee6b3a56181a7fe",
+    "chron_model.py": "3a30f30c24f30d9db91d4c9e018188f503049adbb99a880a52fbcb69ba51b49a",
+    "chron_records.py": "0e8d6ad73e2f34dabace1fd3d67583ddefd4ae0bf925b81a267fdfe7d632ace2",
+    "protocol.json": "a96d4ee047bc141cbb62a4850d31b01a9cd03a91989a8af8502792c7a6a5eca1",
+    "reference.md": "b79ed07809de869f537373fb62c6764f1998e97575e6574935aa014a53f3df57",
+    "source-binding.json": "1fa0a0712a5ef6a7d19be3d5af214b4e1b8552101dad5a836fb555371d59afca",
+    "study.py": "1a908ca35b507bcbe3d56a89213c3f21ac5b09cf3f8685e00c08a73773ad87f2",
+    "tests/unit/test_chronology.py": "870501da5bb555825607ae0f28e4af7bed92c1212a8573ad4cff38da6222506b"
+  },
+  "recorded_at": "2026-11-20T08:14:31.335923+00:00",
+  "version": "en01/thermal-chronology/1.0.0"
+}

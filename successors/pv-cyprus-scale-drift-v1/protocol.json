@@ -1,0 +1,15 @@
+{
+  "study": "en01/pv-cyprus-scale-drift/1.0.0",
+  "residual_receipt_sha256": "7a3bc5700f5253e28ccd4c6a2abee1ea833d7bcb4337a805e8a486077e6f6929",
+  "thermal_receipt_sha256": "51b00e1d66c0e36c291c2aca29c40a1bdc1dddb63437b697f229b3f86539a4d6",
+  "dc_protocol_sha256": "3009aab5dc75bc31f1f62b2a9209162fa9106753fa32328d4adf88bd35a0d129",
+  "sensitivity_halfwidths": {"power_W": "10", "poa_W_m2": "20", "temperature_K": "1"},
+  "drift_arms": {"shared": "0", "quarter": "1/4", "half": "1/2", "independent": "1"},
+  "critical_drift_ticks_per_unit": 64,
+  "temperature_coefficient_interval_per_K": ["-0.006", "-0.002"],
+  "relative_change_threshold": "1/20",
+  "measured_irradiance_ramp_W_m2": "100",
+  "channels": ["Pdc", "Vdc_times_Idc"],
+  "primary": "Count substantial changes in the effective DC scale that survive independent bounded reading offsets on consecutive July-August links, using the earlier DC temperature coefficient. Score directions and both electrical channels. Keep support refusals in the denominator.",
+  "secondary": "Check common-temperature-coefficient uncertainty on individual links. On printed days, let each reading take any independent allowed reading offsets and any allowed temperature coefficient and find the least effective-scale spread consistent with all supported nodes. This daily relaxation gives a lower bound for a common coefficient."
+}

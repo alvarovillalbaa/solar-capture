@@ -1,0 +1,1561 @@
+{
+  "basecard_sha256": "17b25275970856989d08542f056fc62d3c206e870b5bc7ec5e149fc91a117eed",
+  "cases": [
+    {
+      "C_A_J_m2_K": 4000,
+      "card": {
+        "absorptance": 0.9,
+        "aperture_m2": 10,
+        "convection_W_m2K": 10,
+        "efficiency": 0.2,
+        "emissivity_back": 0.9,
+        "emissivity_front": 0.84,
+        "fan_W": 0,
+        "gamma_per_K": -0.004,
+        "heat_capacity_J_m2K": 4000,
+        "inverter_W": 1600,
+        "inverter_efficiency": 0.96,
+        "temperature_domain_K": [
+          213.15,
+          393.15
+        ],
+        "tilt_deg": 30,
+        "wiring_efficiency": 0.98
+      },
+      "case_id": "night-h10-skyambient-C4000",
+      "forcing": {
+        "initial_temperature_K": 293.15,
+        "rows": [
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 3600,
+            "ground_K": 293.15,
+            "sky_K": 293.15
+          }
+        ]
+      },
+      "h_W_m2_K": 10,
+      "profile_id": "night",
+      "sky_offset_K": 0
+    },
+    {
+      "C_A_J_m2_K": 12000,
+      "card": {
+        "absorptance": 0.9,
+        "aperture_m2": 10,
+        "convection_W_m2K": 10,
+        "efficiency": 0.2,
+        "emissivity_back": 0.9,
+        "emissivity_front": 0.84,
+        "fan_W": 0,
+        "gamma_per_K": -0.004,
+        "heat_capacity_J_m2K": 12000,
+        "inverter_W": 1600,
+        "inverter_efficiency": 0.96,
+        "temperature_domain_K": [
+          213.15,
+          393.15
+        ],
+        "tilt_deg": 30,
+        "wiring_efficiency": 0.98
+      },
+      "case_id": "night-h10-skyambient-C12000",
+      "forcing": {
+        "initial_temperature_K": 293.15,
+        "rows": [
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 3600,
+            "ground_K": 293.15,
+            "sky_K": 293.15
+          }
+        ]
+      },
+      "h_W_m2_K": 10,
+      "profile_id": "night",
+      "sky_offset_K": 0
+    },
+    {
+      "C_A_J_m2_K": 4000,
+      "card": {
+        "absorptance": 0.9,
+        "aperture_m2": 10,
+        "convection_W_m2K": 10,
+        "efficiency": 0.2,
+        "emissivity_back": 0.9,
+        "emissivity_front": 0.84,
+        "fan_W": 0,
+        "gamma_per_K": -0.004,
+        "heat_capacity_J_m2K": 4000,
+        "inverter_W": 1600,
+        "inverter_efficiency": 0.96,
+        "temperature_domain_K": [
+          213.15,
+          393.15
+        ],
+        "tilt_deg": 30,
+        "wiring_efficiency": 0.98
+      },
+      "case_id": "night-h10-skyclear-C4000",
+      "forcing": {
+        "initial_temperature_K": 293.15,
+        "rows": [
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 3600,
+            "ground_K": 293.15,
+            "sky_K": 273.15
+          }
+        ]
+      },
+      "h_W_m2_K": 10,
+      "profile_id": "night",
+      "sky_offset_K": -20
+    },
+    {
+      "C_A_J_m2_K": 12000,
+      "card": {
+        "absorptance": 0.9,
+        "aperture_m2": 10,
+        "convection_W_m2K": 10,
+        "efficiency": 0.2,
+        "emissivity_back": 0.9,
+        "emissivity_front": 0.84,
+        "fan_W": 0,
+        "gamma_per_K": -0.004,
+        "heat_capacity_J_m2K": 12000,
+        "inverter_W": 1600,
+        "inverter_efficiency": 0.96,
+        "temperature_domain_K": [
+          213.15,
+          393.15
+        ],
+        "tilt_deg": 30,
+        "wiring_efficiency": 0.98
+      },
+      "case_id": "night-h10-skyclear-C12000",
+      "forcing": {
+        "initial_temperature_K": 293.15,
+        "rows": [
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 3600,
+            "ground_K": 293.15,
+            "sky_K": 273.15
+          }
+        ]
+      },
+      "h_W_m2_K": 10,
+      "profile_id": "night",
+      "sky_offset_K": -20
+    },
+    {
+      "C_A_J_m2_K": 4000,
+      "card": {
+        "absorptance": 0.9,
+        "aperture_m2": 10,
+        "convection_W_m2K": 30,
+        "efficiency": 0.2,
+        "emissivity_back": 0.9,
+        "emissivity_front": 0.84,
+        "fan_W": 0,
+        "gamma_per_K": -0.004,
+        "heat_capacity_J_m2K": 4000,
+        "inverter_W": 1600,
+        "inverter_efficiency": 0.96,
+        "temperature_domain_K": [
+          213.15,
+          393.15
+        ],
+        "tilt_deg": 30,
+        "wiring_efficiency": 0.98
+      },
+      "case_id": "night-h30-skyambient-C4000",
+      "forcing": {
+        "initial_temperature_K": 293.15,
+        "rows": [
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 3600,
+            "ground_K": 293.15,
+            "sky_K": 293.15
+          }
+        ]
+      },
+      "h_W_m2_K": 30,
+      "profile_id": "night",
+      "sky_offset_K": 0
+    },
+    {
+      "C_A_J_m2_K": 12000,
+      "card": {
+        "absorptance": 0.9,
+        "aperture_m2": 10,
+        "convection_W_m2K": 30,
+        "efficiency": 0.2,
+        "emissivity_back": 0.9,
+        "emissivity_front": 0.84,
+        "fan_W": 0,
+        "gamma_per_K": -0.004,
+        "heat_capacity_J_m2K": 12000,
+        "inverter_W": 1600,
+        "inverter_efficiency": 0.96,
+        "temperature_domain_K": [
+          213.15,
+          393.15
+        ],
+        "tilt_deg": 30,
+        "wiring_efficiency": 0.98
+      },
+      "case_id": "night-h30-skyambient-C12000",
+      "forcing": {
+        "initial_temperature_K": 293.15,
+        "rows": [
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 3600,
+            "ground_K": 293.15,
+            "sky_K": 293.15
+          }
+        ]
+      },
+      "h_W_m2_K": 30,
+      "profile_id": "night",
+      "sky_offset_K": 0
+    },
+    {
+      "C_A_J_m2_K": 4000,
+      "card": {
+        "absorptance": 0.9,
+        "aperture_m2": 10,
+        "convection_W_m2K": 30,
+        "efficiency": 0.2,
+        "emissivity_back": 0.9,
+        "emissivity_front": 0.84,
+        "fan_W": 0,
+        "gamma_per_K": -0.004,
+        "heat_capacity_J_m2K": 4000,
+        "inverter_W": 1600,
+        "inverter_efficiency": 0.96,
+        "temperature_domain_K": [
+          213.15,
+          393.15
+        ],
+        "tilt_deg": 30,
+        "wiring_efficiency": 0.98
+      },
+      "case_id": "night-h30-skyclear-C4000",
+      "forcing": {
+        "initial_temperature_K": 293.15,
+        "rows": [
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 3600,
+            "ground_K": 293.15,
+            "sky_K": 273.15
+          }
+        ]
+      },
+      "h_W_m2_K": 30,
+      "profile_id": "night",
+      "sky_offset_K": -20
+    },
+    {
+      "C_A_J_m2_K": 12000,
+      "card": {
+        "absorptance": 0.9,
+        "aperture_m2": 10,
+        "convection_W_m2K": 30,
+        "efficiency": 0.2,
+        "emissivity_back": 0.9,
+        "emissivity_front": 0.84,
+        "fan_W": 0,
+        "gamma_per_K": -0.004,
+        "heat_capacity_J_m2K": 12000,
+        "inverter_W": 1600,
+        "inverter_efficiency": 0.96,
+        "temperature_domain_K": [
+          213.15,
+          393.15
+        ],
+        "tilt_deg": 30,
+        "wiring_efficiency": 0.98
+      },
+      "case_id": "night-h30-skyclear-C12000",
+      "forcing": {
+        "initial_temperature_K": 293.15,
+        "rows": [
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 3600,
+            "ground_K": 293.15,
+            "sky_K": 273.15
+          }
+        ]
+      },
+      "h_W_m2_K": 30,
+      "profile_id": "night",
+      "sky_offset_K": -20
+    },
+    {
+      "C_A_J_m2_K": 4000,
+      "card": {
+        "absorptance": 0.9,
+        "aperture_m2": 10,
+        "convection_W_m2K": 10,
+        "efficiency": 0.2,
+        "emissivity_back": 0.9,
+        "emissivity_front": 0.84,
+        "fan_W": 0,
+        "gamma_per_K": -0.004,
+        "heat_capacity_J_m2K": 4000,
+        "inverter_W": 1600,
+        "inverter_efficiency": 0.96,
+        "temperature_domain_K": [
+          213.15,
+          393.15
+        ],
+        "tilt_deg": 30,
+        "wiring_efficiency": 0.98
+      },
+      "case_id": "constant_sun-h10-skyambient-C4000",
+      "forcing": {
+        "initial_temperature_K": 293.15,
+        "rows": [
+          {
+            "G_W_m2": 800,
+            "air_K": 293.15,
+            "duration_s": 3600,
+            "ground_K": 293.15,
+            "sky_K": 293.15
+          }
+        ]
+      },
+      "h_W_m2_K": 10,
+      "profile_id": "constant_sun",
+      "sky_offset_K": 0
+    },
+    {
+      "C_A_J_m2_K": 12000,
+      "card": {
+        "absorptance": 0.9,
+        "aperture_m2": 10,
+        "convection_W_m2K": 10,
+        "efficiency": 0.2,
+        "emissivity_back": 0.9,
+        "emissivity_front": 0.84,
+        "fan_W": 0,
+        "gamma_per_K": -0.004,
+        "heat_capacity_J_m2K": 12000,
+        "inverter_W": 1600,
+        "inverter_efficiency": 0.96,
+        "temperature_domain_K": [
+          213.15,
+          393.15
+        ],
+        "tilt_deg": 30,
+        "wiring_efficiency": 0.98
+      },
+      "case_id": "constant_sun-h10-skyambient-C12000",
+      "forcing": {
+        "initial_temperature_K": 293.15,
+        "rows": [
+          {
+            "G_W_m2": 800,
+            "air_K": 293.15,
+            "duration_s": 3600,
+            "ground_K": 293.15,
+            "sky_K": 293.15
+          }
+        ]
+      },
+      "h_W_m2_K": 10,
+      "profile_id": "constant_sun",
+      "sky_offset_K": 0
+    },
+    {
+      "C_A_J_m2_K": 4000,
+      "card": {
+        "absorptance": 0.9,
+        "aperture_m2": 10,
+        "convection_W_m2K": 10,
+        "efficiency": 0.2,
+        "emissivity_back": 0.9,
+        "emissivity_front": 0.84,
+        "fan_W": 0,
+        "gamma_per_K": -0.004,
+        "heat_capacity_J_m2K": 4000,
+        "inverter_W": 1600,
+        "inverter_efficiency": 0.96,
+        "temperature_domain_K": [
+          213.15,
+          393.15
+        ],
+        "tilt_deg": 30,
+        "wiring_efficiency": 0.98
+      },
+      "case_id": "constant_sun-h10-skyclear-C4000",
+      "forcing": {
+        "initial_temperature_K": 293.15,
+        "rows": [
+          {
+            "G_W_m2": 800,
+            "air_K": 293.15,
+            "duration_s": 3600,
+            "ground_K": 293.15,
+            "sky_K": 273.15
+          }
+        ]
+      },
+      "h_W_m2_K": 10,
+      "profile_id": "constant_sun",
+      "sky_offset_K": -20
+    },
+    {
+      "C_A_J_m2_K": 12000,
+      "card": {
+        "absorptance": 0.9,
+        "aperture_m2": 10,
+        "convection_W_m2K": 10,
+        "efficiency": 0.2,
+        "emissivity_back": 0.9,
+        "emissivity_front": 0.84,
+        "fan_W": 0,
+        "gamma_per_K": -0.004,
+        "heat_capacity_J_m2K": 12000,
+        "inverter_W": 1600,
+        "inverter_efficiency": 0.96,
+        "temperature_domain_K": [
+          213.15,
+          393.15
+        ],
+        "tilt_deg": 30,
+        "wiring_efficiency": 0.98
+      },
+      "case_id": "constant_sun-h10-skyclear-C12000",
+      "forcing": {
+        "initial_temperature_K": 293.15,
+        "rows": [
+          {
+            "G_W_m2": 800,
+            "air_K": 293.15,
+            "duration_s": 3600,
+            "ground_K": 293.15,
+            "sky_K": 273.15
+          }
+        ]
+      },
+      "h_W_m2_K": 10,
+      "profile_id": "constant_sun",
+      "sky_offset_K": -20
+    },
+    {
+      "C_A_J_m2_K": 4000,
+      "card": {
+        "absorptance": 0.9,
+        "aperture_m2": 10,
+        "convection_W_m2K": 30,
+        "efficiency": 0.2,
+        "emissivity_back": 0.9,
+        "emissivity_front": 0.84,
+        "fan_W": 0,
+        "gamma_per_K": -0.004,
+        "heat_capacity_J_m2K": 4000,
+        "inverter_W": 1600,
+        "inverter_efficiency": 0.96,
+        "temperature_domain_K": [
+          213.15,
+          393.15
+        ],
+        "tilt_deg": 30,
+        "wiring_efficiency": 0.98
+      },
+      "case_id": "constant_sun-h30-skyambient-C4000",
+      "forcing": {
+        "initial_temperature_K": 293.15,
+        "rows": [
+          {
+            "G_W_m2": 800,
+            "air_K": 293.15,
+            "duration_s": 3600,
+            "ground_K": 293.15,
+            "sky_K": 293.15
+          }
+        ]
+      },
+      "h_W_m2_K": 30,
+      "profile_id": "constant_sun",
+      "sky_offset_K": 0
+    },
+    {
+      "C_A_J_m2_K": 12000,
+      "card": {
+        "absorptance": 0.9,
+        "aperture_m2": 10,
+        "convection_W_m2K": 30,
+        "efficiency": 0.2,
+        "emissivity_back": 0.9,
+        "emissivity_front": 0.84,
+        "fan_W": 0,
+        "gamma_per_K": -0.004,
+        "heat_capacity_J_m2K": 12000,
+        "inverter_W": 1600,
+        "inverter_efficiency": 0.96,
+        "temperature_domain_K": [
+          213.15,
+          393.15
+        ],
+        "tilt_deg": 30,
+        "wiring_efficiency": 0.98
+      },
+      "case_id": "constant_sun-h30-skyambient-C12000",
+      "forcing": {
+        "initial_temperature_K": 293.15,
+        "rows": [
+          {
+            "G_W_m2": 800,
+            "air_K": 293.15,
+            "duration_s": 3600,
+            "ground_K": 293.15,
+            "sky_K": 293.15
+          }
+        ]
+      },
+      "h_W_m2_K": 30,
+      "profile_id": "constant_sun",
+      "sky_offset_K": 0
+    },
+    {
+      "C_A_J_m2_K": 4000,
+      "card": {
+        "absorptance": 0.9,
+        "aperture_m2": 10,
+        "convection_W_m2K": 30,
+        "efficiency": 0.2,
+        "emissivity_back": 0.9,
+        "emissivity_front": 0.84,
+        "fan_W": 0,
+        "gamma_per_K": -0.004,
+        "heat_capacity_J_m2K": 4000,
+        "inverter_W": 1600,
+        "inverter_efficiency": 0.96,
+        "temperature_domain_K": [
+          213.15,
+          393.15
+        ],
+        "tilt_deg": 30,
+        "wiring_efficiency": 0.98
+      },
+      "case_id": "constant_sun-h30-skyclear-C4000",
+      "forcing": {
+        "initial_temperature_K": 293.15,
+        "rows": [
+          {
+            "G_W_m2": 800,
+            "air_K": 293.15,
+            "duration_s": 3600,
+            "ground_K": 293.15,
+            "sky_K": 273.15
+          }
+        ]
+      },
+      "h_W_m2_K": 30,
+      "profile_id": "constant_sun",
+      "sky_offset_K": -20
+    },
+    {
+      "C_A_J_m2_K": 12000,
+      "card": {
+        "absorptance": 0.9,
+        "aperture_m2": 10,
+        "convection_W_m2K": 30,
+        "efficiency": 0.2,
+        "emissivity_back": 0.9,
+        "emissivity_front": 0.84,
+        "fan_W": 0,
+        "gamma_per_K": -0.004,
+        "heat_capacity_J_m2K": 12000,
+        "inverter_W": 1600,
+        "inverter_efficiency": 0.96,
+        "temperature_domain_K": [
+          213.15,
+          393.15
+        ],
+        "tilt_deg": 30,
+        "wiring_efficiency": 0.98
+      },
+      "case_id": "constant_sun-h30-skyclear-C12000",
+      "forcing": {
+        "initial_temperature_K": 293.15,
+        "rows": [
+          {
+            "G_W_m2": 800,
+            "air_K": 293.15,
+            "duration_s": 3600,
+            "ground_K": 293.15,
+            "sky_K": 273.15
+          }
+        ]
+      },
+      "h_W_m2_K": 30,
+      "profile_id": "constant_sun",
+      "sky_offset_K": -20
+    },
+    {
+      "C_A_J_m2_K": 4000,
+      "card": {
+        "absorptance": 0.9,
+        "aperture_m2": 10,
+        "convection_W_m2K": 10,
+        "efficiency": 0.2,
+        "emissivity_back": 0.9,
+        "emissivity_front": 0.84,
+        "fan_W": 0,
+        "gamma_per_K": -0.004,
+        "heat_capacity_J_m2K": 4000,
+        "inverter_W": 1600,
+        "inverter_efficiency": 0.96,
+        "temperature_domain_K": [
+          213.15,
+          393.15
+        ],
+        "tilt_deg": 30,
+        "wiring_efficiency": 0.98
+      },
+      "case_id": "grouped_sun-h10-skyambient-C4000",
+      "forcing": {
+        "initial_temperature_K": 293.15,
+        "rows": [
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 600,
+            "ground_K": 293.15,
+            "sky_K": 293.15
+          },
+          {
+            "G_W_m2": 800,
+            "air_K": 293.15,
+            "duration_s": 1200,
+            "ground_K": 293.15,
+            "sky_K": 293.15
+          },
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 1800,
+            "ground_K": 293.15,
+            "sky_K": 293.15
+          }
+        ]
+      },
+      "h_W_m2_K": 10,
+      "profile_id": "grouped_sun",
+      "sky_offset_K": 0
+    },
+    {
+      "C_A_J_m2_K": 12000,
+      "card": {
+        "absorptance": 0.9,
+        "aperture_m2": 10,
+        "convection_W_m2K": 10,
+        "efficiency": 0.2,
+        "emissivity_back": 0.9,
+        "emissivity_front": 0.84,
+        "fan_W": 0,
+        "gamma_per_K": -0.004,
+        "heat_capacity_J_m2K": 12000,
+        "inverter_W": 1600,
+        "inverter_efficiency": 0.96,
+        "temperature_domain_K": [
+          213.15,
+          393.15
+        ],
+        "tilt_deg": 30,
+        "wiring_efficiency": 0.98
+      },
+      "case_id": "grouped_sun-h10-skyambient-C12000",
+      "forcing": {
+        "initial_temperature_K": 293.15,
+        "rows": [
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 600,
+            "ground_K": 293.15,
+            "sky_K": 293.15
+          },
+          {
+            "G_W_m2": 800,
+            "air_K": 293.15,
+            "duration_s": 1200,
+            "ground_K": 293.15,
+            "sky_K": 293.15
+          },
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 1800,
+            "ground_K": 293.15,
+            "sky_K": 293.15
+          }
+        ]
+      },
+      "h_W_m2_K": 10,
+      "profile_id": "grouped_sun",
+      "sky_offset_K": 0
+    },
+    {
+      "C_A_J_m2_K": 4000,
+      "card": {
+        "absorptance": 0.9,
+        "aperture_m2": 10,
+        "convection_W_m2K": 10,
+        "efficiency": 0.2,
+        "emissivity_back": 0.9,
+        "emissivity_front": 0.84,
+        "fan_W": 0,
+        "gamma_per_K": -0.004,
+        "heat_capacity_J_m2K": 4000,
+        "inverter_W": 1600,
+        "inverter_efficiency": 0.96,
+        "temperature_domain_K": [
+          213.15,
+          393.15
+        ],
+        "tilt_deg": 30,
+        "wiring_efficiency": 0.98
+      },
+      "case_id": "grouped_sun-h10-skyclear-C4000",
+      "forcing": {
+        "initial_temperature_K": 293.15,
+        "rows": [
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 600,
+            "ground_K": 293.15,
+            "sky_K": 273.15
+          },
+          {
+            "G_W_m2": 800,
+            "air_K": 293.15,
+            "duration_s": 1200,
+            "ground_K": 293.15,
+            "sky_K": 273.15
+          },
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 1800,
+            "ground_K": 293.15,
+            "sky_K": 273.15
+          }
+        ]
+      },
+      "h_W_m2_K": 10,
+      "profile_id": "grouped_sun",
+      "sky_offset_K": -20
+    },
+    {
+      "C_A_J_m2_K": 12000,
+      "card": {
+        "absorptance": 0.9,
+        "aperture_m2": 10,
+        "convection_W_m2K": 10,
+        "efficiency": 0.2,
+        "emissivity_back": 0.9,
+        "emissivity_front": 0.84,
+        "fan_W": 0,
+        "gamma_per_K": -0.004,
+        "heat_capacity_J_m2K": 12000,
+        "inverter_W": 1600,
+        "inverter_efficiency": 0.96,
+        "temperature_domain_K": [
+          213.15,
+          393.15
+        ],
+        "tilt_deg": 30,
+        "wiring_efficiency": 0.98
+      },
+      "case_id": "grouped_sun-h10-skyclear-C12000",
+      "forcing": {
+        "initial_temperature_K": 293.15,
+        "rows": [
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 600,
+            "ground_K": 293.15,
+            "sky_K": 273.15
+          },
+          {
+            "G_W_m2": 800,
+            "air_K": 293.15,
+            "duration_s": 1200,
+            "ground_K": 293.15,
+            "sky_K": 273.15
+          },
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 1800,
+            "ground_K": 293.15,
+            "sky_K": 273.15
+          }
+        ]
+      },
+      "h_W_m2_K": 10,
+      "profile_id": "grouped_sun",
+      "sky_offset_K": -20
+    },
+    {
+      "C_A_J_m2_K": 4000,
+      "card": {
+        "absorptance": 0.9,
+        "aperture_m2": 10,
+        "convection_W_m2K": 30,
+        "efficiency": 0.2,
+        "emissivity_back": 0.9,
+        "emissivity_front": 0.84,
+        "fan_W": 0,
+        "gamma_per_K": -0.004,
+        "heat_capacity_J_m2K": 4000,
+        "inverter_W": 1600,
+        "inverter_efficiency": 0.96,
+        "temperature_domain_K": [
+          213.15,
+          393.15
+        ],
+        "tilt_deg": 30,
+        "wiring_efficiency": 0.98
+      },
+      "case_id": "grouped_sun-h30-skyambient-C4000",
+      "forcing": {
+        "initial_temperature_K": 293.15,
+        "rows": [
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 600,
+            "ground_K": 293.15,
+            "sky_K": 293.15
+          },
+          {
+            "G_W_m2": 800,
+            "air_K": 293.15,
+            "duration_s": 1200,
+            "ground_K": 293.15,
+            "sky_K": 293.15
+          },
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 1800,
+            "ground_K": 293.15,
+            "sky_K": 293.15
+          }
+        ]
+      },
+      "h_W_m2_K": 30,
+      "profile_id": "grouped_sun",
+      "sky_offset_K": 0
+    },
+    {
+      "C_A_J_m2_K": 12000,
+      "card": {
+        "absorptance": 0.9,
+        "aperture_m2": 10,
+        "convection_W_m2K": 30,
+        "efficiency": 0.2,
+        "emissivity_back": 0.9,
+        "emissivity_front": 0.84,
+        "fan_W": 0,
+        "gamma_per_K": -0.004,
+        "heat_capacity_J_m2K": 12000,
+        "inverter_W": 1600,
+        "inverter_efficiency": 0.96,
+        "temperature_domain_K": [
+          213.15,
+          393.15
+        ],
+        "tilt_deg": 30,
+        "wiring_efficiency": 0.98
+      },
+      "case_id": "grouped_sun-h30-skyambient-C12000",
+      "forcing": {
+        "initial_temperature_K": 293.15,
+        "rows": [
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 600,
+            "ground_K": 293.15,
+            "sky_K": 293.15
+          },
+          {
+            "G_W_m2": 800,
+            "air_K": 293.15,
+            "duration_s": 1200,
+            "ground_K": 293.15,
+            "sky_K": 293.15
+          },
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 1800,
+            "ground_K": 293.15,
+            "sky_K": 293.15
+          }
+        ]
+      },
+      "h_W_m2_K": 30,
+      "profile_id": "grouped_sun",
+      "sky_offset_K": 0
+    },
+    {
+      "C_A_J_m2_K": 4000,
+      "card": {
+        "absorptance": 0.9,
+        "aperture_m2": 10,
+        "convection_W_m2K": 30,
+        "efficiency": 0.2,
+        "emissivity_back": 0.9,
+        "emissivity_front": 0.84,
+        "fan_W": 0,
+        "gamma_per_K": -0.004,
+        "heat_capacity_J_m2K": 4000,
+        "inverter_W": 1600,
+        "inverter_efficiency": 0.96,
+        "temperature_domain_K": [
+          213.15,
+          393.15
+        ],
+        "tilt_deg": 30,
+        "wiring_efficiency": 0.98
+      },
+      "case_id": "grouped_sun-h30-skyclear-C4000",
+      "forcing": {
+        "initial_temperature_K": 293.15,
+        "rows": [
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 600,
+            "ground_K": 293.15,
+            "sky_K": 273.15
+          },
+          {
+            "G_W_m2": 800,
+            "air_K": 293.15,
+            "duration_s": 1200,
+            "ground_K": 293.15,
+            "sky_K": 273.15
+          },
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 1800,
+            "ground_K": 293.15,
+            "sky_K": 273.15
+          }
+        ]
+      },
+      "h_W_m2_K": 30,
+      "profile_id": "grouped_sun",
+      "sky_offset_K": -20
+    },
+    {
+      "C_A_J_m2_K": 12000,
+      "card": {
+        "absorptance": 0.9,
+        "aperture_m2": 10,
+        "convection_W_m2K": 30,
+        "efficiency": 0.2,
+        "emissivity_back": 0.9,
+        "emissivity_front": 0.84,
+        "fan_W": 0,
+        "gamma_per_K": -0.004,
+        "heat_capacity_J_m2K": 12000,
+        "inverter_W": 1600,
+        "inverter_efficiency": 0.96,
+        "temperature_domain_K": [
+          213.15,
+          393.15
+        ],
+        "tilt_deg": 30,
+        "wiring_efficiency": 0.98
+      },
+      "case_id": "grouped_sun-h30-skyclear-C12000",
+      "forcing": {
+        "initial_temperature_K": 293.15,
+        "rows": [
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 600,
+            "ground_K": 293.15,
+            "sky_K": 273.15
+          },
+          {
+            "G_W_m2": 800,
+            "air_K": 293.15,
+            "duration_s": 1200,
+            "ground_K": 293.15,
+            "sky_K": 273.15
+          },
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 1800,
+            "ground_K": 293.15,
+            "sky_K": 273.15
+          }
+        ]
+      },
+      "h_W_m2_K": 30,
+      "profile_id": "grouped_sun",
+      "sky_offset_K": -20
+    },
+    {
+      "C_A_J_m2_K": 4000,
+      "card": {
+        "absorptance": 0.9,
+        "aperture_m2": 10,
+        "convection_W_m2K": 10,
+        "efficiency": 0.2,
+        "emissivity_back": 0.9,
+        "emissivity_front": 0.84,
+        "fan_W": 0,
+        "gamma_per_K": -0.004,
+        "heat_capacity_J_m2K": 4000,
+        "inverter_W": 1600,
+        "inverter_efficiency": 0.96,
+        "temperature_domain_K": [
+          213.15,
+          393.15
+        ],
+        "tilt_deg": 30,
+        "wiring_efficiency": 0.98
+      },
+      "case_id": "split_sun-h10-skyambient-C4000",
+      "forcing": {
+        "initial_temperature_K": 293.15,
+        "rows": [
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 600,
+            "ground_K": 293.15,
+            "sky_K": 293.15
+          },
+          {
+            "G_W_m2": 800,
+            "air_K": 293.15,
+            "duration_s": 600,
+            "ground_K": 293.15,
+            "sky_K": 293.15
+          },
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 600,
+            "ground_K": 293.15,
+            "sky_K": 293.15
+          },
+          {
+            "G_W_m2": 800,
+            "air_K": 293.15,
+            "duration_s": 600,
+            "ground_K": 293.15,
+            "sky_K": 293.15
+          },
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 1200,
+            "ground_K": 293.15,
+            "sky_K": 293.15
+          }
+        ]
+      },
+      "h_W_m2_K": 10,
+      "profile_id": "split_sun",
+      "sky_offset_K": 0
+    },
+    {
+      "C_A_J_m2_K": 12000,
+      "card": {
+        "absorptance": 0.9,
+        "aperture_m2": 10,
+        "convection_W_m2K": 10,
+        "efficiency": 0.2,
+        "emissivity_back": 0.9,
+        "emissivity_front": 0.84,
+        "fan_W": 0,
+        "gamma_per_K": -0.004,
+        "heat_capacity_J_m2K": 12000,
+        "inverter_W": 1600,
+        "inverter_efficiency": 0.96,
+        "temperature_domain_K": [
+          213.15,
+          393.15
+        ],
+        "tilt_deg": 30,
+        "wiring_efficiency": 0.98
+      },
+      "case_id": "split_sun-h10-skyambient-C12000",
+      "forcing": {
+        "initial_temperature_K": 293.15,
+        "rows": [
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 600,
+            "ground_K": 293.15,
+            "sky_K": 293.15
+          },
+          {
+            "G_W_m2": 800,
+            "air_K": 293.15,
+            "duration_s": 600,
+            "ground_K": 293.15,
+            "sky_K": 293.15
+          },
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 600,
+            "ground_K": 293.15,
+            "sky_K": 293.15
+          },
+          {
+            "G_W_m2": 800,
+            "air_K": 293.15,
+            "duration_s": 600,
+            "ground_K": 293.15,
+            "sky_K": 293.15
+          },
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 1200,
+            "ground_K": 293.15,
+            "sky_K": 293.15
+          }
+        ]
+      },
+      "h_W_m2_K": 10,
+      "profile_id": "split_sun",
+      "sky_offset_K": 0
+    },
+    {
+      "C_A_J_m2_K": 4000,
+      "card": {
+        "absorptance": 0.9,
+        "aperture_m2": 10,
+        "convection_W_m2K": 10,
+        "efficiency": 0.2,
+        "emissivity_back": 0.9,
+        "emissivity_front": 0.84,
+        "fan_W": 0,
+        "gamma_per_K": -0.004,
+        "heat_capacity_J_m2K": 4000,
+        "inverter_W": 1600,
+        "inverter_efficiency": 0.96,
+        "temperature_domain_K": [
+          213.15,
+          393.15
+        ],
+        "tilt_deg": 30,
+        "wiring_efficiency": 0.98
+      },
+      "case_id": "split_sun-h10-skyclear-C4000",
+      "forcing": {
+        "initial_temperature_K": 293.15,
+        "rows": [
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 600,
+            "ground_K": 293.15,
+            "sky_K": 273.15
+          },
+          {
+            "G_W_m2": 800,
+            "air_K": 293.15,
+            "duration_s": 600,
+            "ground_K": 293.15,
+            "sky_K": 273.15
+          },
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 600,
+            "ground_K": 293.15,
+            "sky_K": 273.15
+          },
+          {
+            "G_W_m2": 800,
+            "air_K": 293.15,
+            "duration_s": 600,
+            "ground_K": 293.15,
+            "sky_K": 273.15
+          },
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 1200,
+            "ground_K": 293.15,
+            "sky_K": 273.15
+          }
+        ]
+      },
+      "h_W_m2_K": 10,
+      "profile_id": "split_sun",
+      "sky_offset_K": -20
+    },
+    {
+      "C_A_J_m2_K": 12000,
+      "card": {
+        "absorptance": 0.9,
+        "aperture_m2": 10,
+        "convection_W_m2K": 10,
+        "efficiency": 0.2,
+        "emissivity_back": 0.9,
+        "emissivity_front": 0.84,
+        "fan_W": 0,
+        "gamma_per_K": -0.004,
+        "heat_capacity_J_m2K": 12000,
+        "inverter_W": 1600,
+        "inverter_efficiency": 0.96,
+        "temperature_domain_K": [
+          213.15,
+          393.15
+        ],
+        "tilt_deg": 30,
+        "wiring_efficiency": 0.98
+      },
+      "case_id": "split_sun-h10-skyclear-C12000",
+      "forcing": {
+        "initial_temperature_K": 293.15,
+        "rows": [
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 600,
+            "ground_K": 293.15,
+            "sky_K": 273.15
+          },
+          {
+            "G_W_m2": 800,
+            "air_K": 293.15,
+            "duration_s": 600,
+            "ground_K": 293.15,
+            "sky_K": 273.15
+          },
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 600,
+            "ground_K": 293.15,
+            "sky_K": 273.15
+          },
+          {
+            "G_W_m2": 800,
+            "air_K": 293.15,
+            "duration_s": 600,
+            "ground_K": 293.15,
+            "sky_K": 273.15
+          },
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 1200,
+            "ground_K": 293.15,
+            "sky_K": 273.15
+          }
+        ]
+      },
+      "h_W_m2_K": 10,
+      "profile_id": "split_sun",
+      "sky_offset_K": -20
+    },
+    {
+      "C_A_J_m2_K": 4000,
+      "card": {
+        "absorptance": 0.9,
+        "aperture_m2": 10,
+        "convection_W_m2K": 30,
+        "efficiency": 0.2,
+        "emissivity_back": 0.9,
+        "emissivity_front": 0.84,
+        "fan_W": 0,
+        "gamma_per_K": -0.004,
+        "heat_capacity_J_m2K": 4000,
+        "inverter_W": 1600,
+        "inverter_efficiency": 0.96,
+        "temperature_domain_K": [
+          213.15,
+          393.15
+        ],
+        "tilt_deg": 30,
+        "wiring_efficiency": 0.98
+      },
+      "case_id": "split_sun-h30-skyambient-C4000",
+      "forcing": {
+        "initial_temperature_K": 293.15,
+        "rows": [
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 600,
+            "ground_K": 293.15,
+            "sky_K": 293.15
+          },
+          {
+            "G_W_m2": 800,
+            "air_K": 293.15,
+            "duration_s": 600,
+            "ground_K": 293.15,
+            "sky_K": 293.15
+          },
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 600,
+            "ground_K": 293.15,
+            "sky_K": 293.15
+          },
+          {
+            "G_W_m2": 800,
+            "air_K": 293.15,
+            "duration_s": 600,
+            "ground_K": 293.15,
+            "sky_K": 293.15
+          },
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 1200,
+            "ground_K": 293.15,
+            "sky_K": 293.15
+          }
+        ]
+      },
+      "h_W_m2_K": 30,
+      "profile_id": "split_sun",
+      "sky_offset_K": 0
+    },
+    {
+      "C_A_J_m2_K": 12000,
+      "card": {
+        "absorptance": 0.9,
+        "aperture_m2": 10,
+        "convection_W_m2K": 30,
+        "efficiency": 0.2,
+        "emissivity_back": 0.9,
+        "emissivity_front": 0.84,
+        "fan_W": 0,
+        "gamma_per_K": -0.004,
+        "heat_capacity_J_m2K": 12000,
+        "inverter_W": 1600,
+        "inverter_efficiency": 0.96,
+        "temperature_domain_K": [
+          213.15,
+          393.15
+        ],
+        "tilt_deg": 30,
+        "wiring_efficiency": 0.98
+      },
+      "case_id": "split_sun-h30-skyambient-C12000",
+      "forcing": {
+        "initial_temperature_K": 293.15,
+        "rows": [
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 600,
+            "ground_K": 293.15,
+            "sky_K": 293.15
+          },
+          {
+            "G_W_m2": 800,
+            "air_K": 293.15,
+            "duration_s": 600,
+            "ground_K": 293.15,
+            "sky_K": 293.15
+          },
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 600,
+            "ground_K": 293.15,
+            "sky_K": 293.15
+          },
+          {
+            "G_W_m2": 800,
+            "air_K": 293.15,
+            "duration_s": 600,
+            "ground_K": 293.15,
+            "sky_K": 293.15
+          },
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 1200,
+            "ground_K": 293.15,
+            "sky_K": 293.15
+          }
+        ]
+      },
+      "h_W_m2_K": 30,
+      "profile_id": "split_sun",
+      "sky_offset_K": 0
+    },
+    {
+      "C_A_J_m2_K": 4000,
+      "card": {
+        "absorptance": 0.9,
+        "aperture_m2": 10,
+        "convection_W_m2K": 30,
+        "efficiency": 0.2,
+        "emissivity_back": 0.9,
+        "emissivity_front": 0.84,
+        "fan_W": 0,
+        "gamma_per_K": -0.004,
+        "heat_capacity_J_m2K": 4000,
+        "inverter_W": 1600,
+        "inverter_efficiency": 0.96,
+        "temperature_domain_K": [
+          213.15,
+          393.15
+        ],
+        "tilt_deg": 30,
+        "wiring_efficiency": 0.98
+      },
+      "case_id": "split_sun-h30-skyclear-C4000",
+      "forcing": {
+        "initial_temperature_K": 293.15,
+        "rows": [
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 600,
+            "ground_K": 293.15,
+            "sky_K": 273.15
+          },
+          {
+            "G_W_m2": 800,
+            "air_K": 293.15,
+            "duration_s": 600,
+            "ground_K": 293.15,
+            "sky_K": 273.15
+          },
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 600,
+            "ground_K": 293.15,
+            "sky_K": 273.15
+          },
+          {
+            "G_W_m2": 800,
+            "air_K": 293.15,
+            "duration_s": 600,
+            "ground_K": 293.15,
+            "sky_K": 273.15
+          },
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 1200,
+            "ground_K": 293.15,
+            "sky_K": 273.15
+          }
+        ]
+      },
+      "h_W_m2_K": 30,
+      "profile_id": "split_sun",
+      "sky_offset_K": -20
+    },
+    {
+      "C_A_J_m2_K": 12000,
+      "card": {
+        "absorptance": 0.9,
+        "aperture_m2": 10,
+        "convection_W_m2K": 30,
+        "efficiency": 0.2,
+        "emissivity_back": 0.9,
+        "emissivity_front": 0.84,
+        "fan_W": 0,
+        "gamma_per_K": -0.004,
+        "heat_capacity_J_m2K": 12000,
+        "inverter_W": 1600,
+        "inverter_efficiency": 0.96,
+        "temperature_domain_K": [
+          213.15,
+          393.15
+        ],
+        "tilt_deg": 30,
+        "wiring_efficiency": 0.98
+      },
+      "case_id": "split_sun-h30-skyclear-C12000",
+      "forcing": {
+        "initial_temperature_K": 293.15,
+        "rows": [
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 600,
+            "ground_K": 293.15,
+            "sky_K": 273.15
+          },
+          {
+            "G_W_m2": 800,
+            "air_K": 293.15,
+            "duration_s": 600,
+            "ground_K": 293.15,
+            "sky_K": 273.15
+          },
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 600,
+            "ground_K": 293.15,
+            "sky_K": 273.15
+          },
+          {
+            "G_W_m2": 800,
+            "air_K": 293.15,
+            "duration_s": 600,
+            "ground_K": 293.15,
+            "sky_K": 273.15
+          },
+          {
+            "G_W_m2": 0,
+            "air_K": 293.15,
+            "duration_s": 1200,
+            "ground_K": 293.15,
+            "sky_K": 273.15
+          }
+        ]
+      },
+      "h_W_m2_K": 30,
+      "profile_id": "split_sun",
+      "sky_offset_K": -20
+    }
+  ],
+  "evidence_class": "authored_software_sensitivity",
+  "forcing_semantics": "Exact held values for this mathematical experiment; invented, not measurement precision or authentic weather.",
+  "independent_physical_units": 0,
+  "study_id": "EN01-radiative-transient-pv-v1"
+}

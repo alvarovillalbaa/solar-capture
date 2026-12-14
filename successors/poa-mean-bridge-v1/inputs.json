@@ -1,0 +1,12 @@
+{
+  "design_ids": ["baseline", "tilt30-opt0-cool1"],
+  "beam_response_interval_exact": ["0", "1"],
+  "availability": true,
+  "additional_shading_exact": "0",
+  "soiling_exact": "0",
+  "output_fixed_scale": 1000000,
+  "clipping_root_fraction_bits": 24,
+  "mean_forcing_rule": "Hold every reported hourly POAcomponent,air temperature and10mwind mean constant during its explicit UTC hour. Solve the source steady heat/electrical balance under that reconstruction. This does not identify subhourly covariance,dynamic temperature or actual mean electrical power.",
+  "optical_rule": "Treat the as-exported POAcomponents as incident within this declared reconstruction. E=lambda*beam+diffuse_factor*(sky_diffuse+ground_reflected),lambda in[0,1]. Lambda is a relaxed unknown hourly beam IAM,shared by both arms. No second transposition,albedo factor,DNI,azimuth synthesis or midpoint IAM. No shading/soiling loss,all-hour availability are authored assumptions.",
+  "parameter_meaning": "Use exact decimal interpretations of the frozen original design JSONnumeric literals,not a claim of byte identity with binary64native traces. All equipment/optical/cooling coefficients remain invented and uncalibrated."
+}

@@ -1,0 +1,10 @@
+{
+  "study": "en01/pv-hakadi-charge-threshold/1.0.0",
+  "count_receipt_sha256": "8e6b66a95b6b43b68269263887ffd80d6fb15a744c216020b905601dfe747d73",
+  "maximum_dual_probes": 128,
+  "milliwatt_subdivisions": 1000,
+  "primary": "At the existing 79-string first feasible count, determine the minimum AC charge ceiling at the same measured TalTech export floors, discharge rating and conversion efficiencies. The critical June 22 profile may change while the other 99 are retained. First isolate the threshold to 1 mW and test the exact chord intersection. If the intersection is above the floor, isolate to 1 microwatt, test that intersection and retain the enclosing partial result if equality remains unproved.",
+  "stock": "Recompute cyclic operation for all 100 runs at the resulting witness ceiling. Compare the common required capacity against both 54.302 Wh and each inherited 79-string cutoff work certificate. Compute the terminal power per identical string and the permitted uniform reduction relative to the archived ten-second charge envelope. A concurrent loss of one string is a comparison with the prior verified count exclusion.",
+  "controls": "Check the primal and dual optima independently, prove the exact-root exclusion using a higher strict attainer and joint concavity, and close every stock ledger from both ends of the common opening interval.",
+  "scope": "Retrospective perfect-preview dispatch of the pinned TalTech generation series and two-cell Hakadi charge envelope. Current synchronization, state-dependent power availability, measurement uncertainty and pack qualification remain outside the model."
+}

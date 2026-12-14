@@ -1,0 +1,9 @@
+{
+  "study": "en01/pv-hakadi-charge-stock-cut/1.0.0",
+  "threshold_freeze_sha256": "ad19f0329a37029fac4f5f8cb39114e369fdaab34aaae84652a7acfd69c5825e",
+  "threshold_study_sha256": "09c16c426cb8dd8beb5358b28ce6c8ccfb53214faebd98f9f92d87656446ed6b",
+  "fixed_run": ["2023-08-29", 0],
+  "native_intervals": [4637, 4808],
+  "primary": "Post-outcome follow-up to the exact cyclic charger threshold. Invert the clipped recharge on the identified August 29 interval to bound the minimum charge rating at the exact capacity previously reported as 54.302 Wh. The interval uses zero-based ten-second bins with an exclusive stop. Keep the 99 frozen profiles including August 29. Retune only the June 22 profile if necessary. Check whether this necessary bound suffices at the retained capacity.",
+  "scope": "A finite-stock certificate conditional on the retained August 29 export path. Reoptimization of that path and simultaneous reoptimization of all 100 runs are outside this comparison."
+}

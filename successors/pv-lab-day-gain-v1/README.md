@@ -1,0 +1,12 @@
+# Date-correlated reference gain and the August photovoltaic rankings
+
+This retrospective sensitivity analysis uses the same measured module, matched August support and frozen July gains as the [daily energy study](../pv-lab-daily-energy-v1/README.md). Each selected August date can have one unknown multiplicative gain on its reference DC readings. No dates are dropped. A drift held constant through a date scales its matched daily energy by the same factor. The bounds apply to calibration drift relative to July. If the same positive factor scaled both months and the July scalar gains were refitted, each gain and score would scale by that factor and the ordering would be preserved.
+
+For a nominal winner and one rival, compare their summed absolute errors on the identical observations. The daily reduction in the difference between rival and winner is piecewise linear in gain error. The breakpoints are where a reference reading crosses a prediction. At any proposed halfwidth, a daily optimum occurs at one end of the allowable error interval or at a breakpoint. With at most `k` affected dates, use the `k` largest positive daily reductions. An additional arm applies one common August gain to all scored dates.
+
+The smallest halfwidth making a rival tie the nominal winner is certified with exact rational arithmetic. Bracket the first tie between consecutive breakpoints in the folded gain coordinate. Inside that interval each daily reduction is a maximum of affine functions. The sum of the largest allowed reductions is the maximum of finitely many affine sums. Intersect the active affine sum with the nominal score margin and repeat until the residual is exactly zero. Where no tie occurs through the registered cap, retain that exclusion. A separate reader reconstructs the measured rows and July gains. It independently checks the witness errors, the maximum reduction and a positive left derivative at every reported first tie.
+
+The source is one measured module at one site in two months. The gain errors are hypothetical bounded perturbations. Input sensor drift, an instrument error distribution, energy outside matched spans and seasonal transfer remain outside the experiment. A floating-point technical diagnostic exercised the same data before sealing. [IEA PVPS Task 13 measurements](https://pvpmc.sandia.gov/datasets/iea-pvps-task-13-module-validation-dataset/)
+
+[Findings](../../docs/results/2026/12-04/pv-lab-day-gain-findings.md) ·
+[Verification](../../docs/results/2026/12-04/pv-lab-day-gain-verification.json)

@@ -1,0 +1,18 @@
+{
+  "study": "en01/pv-export-cap-bias/1.0.0",
+  "question": "How does averaging measured inverter output before imposing an export ceiling change the energy estimate, and at which ceiling is the absolute bias greatest?",
+  "registration": "Use the already exposed ten-second Tallinn power projection. Freeze the matched cohort, averaging intervals, cap comparisons, peak definition and independent audit before running the clipping study.",
+  "dataset_doi": "10.48726/6hayh-x0h25",
+  "ramp_receipt_sha256": "da1e2e10c971ec4420f467e78cf49dcbf5683f54554b174af3a9bc279bdce296",
+  "projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+  "source_months": ["2023-06", "2023-07", "2023-08"],
+  "native_seconds": 10,
+  "aggregate_seconds": [60, 300, 900],
+  "registered_caps_W": [420, 1050, 2100, 3150, 4200],
+  "primary_cap_W": 2100,
+  "input_rule": "Preserve the source-clock labels, nonnegative aggregate clipping and complete 300 s blocks from the ten-second ramp parent. Require three successive admitted 300 s blocks aligned on a quarter-hour, including the parent right-hand observation, and use only this common support for all resolutions. Exclude incomplete quarter-hours and the final quarter-hour of each source date. Retain all admitted days and preserve null power as missing. The native cohort uses energy from the 90 non-overlapping ten-second means per quarter-hour.",
+  "estimand": "For a flat hypothetical limit C>=0, compute produced energy clipped to C at ten-second resolution and after averaging in the declared groups. The positive difference is optimistic energy bias. Preserve energy through exact integer sums. Use one cumulative curve per resolution and month, accompanied by the pooled summer series. Compare every resolution on each exact knot in the union and use linear interpolation between them. At all caps the bias is ordered 0<=one-minute<=five-minute<=fifteen-minute by concavity on the common nested support.",
+  "primary": "Report the three pooled biases and volume of ten-second capped export at the 2,100 W cap. Also give the maximum absolute cumulative bias and the smallest cap attaining it for each resolution over all real caps, without ranking by a fitted threshold. Report how much of the fifteen-minute bias is added at each successive averaging step.",
+  "audit": "Independently parse the retained CSV and build directly admitted quarter-hour blocks using 91 required observed tags. Reconstruct the native and averaged power histograms. Compute clipping at each knot by prefix-weighted sums of observations at or below the cap plus the cap times the remaining count. Compare every exact curve digest, fixed-cap energy, global maximizer and support count.",
+  "limits": "Retrospective same-site summer generation replay. Hypothetical clipping of recorded AC output with all generated power available for export and no storage or load. The ten-second reference already averages native measurements. Power and controls inside a ten-second bin, on other sites or in other seasons remain unobserved."
+}

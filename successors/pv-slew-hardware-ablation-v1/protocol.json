@@ -1,0 +1,13 @@
+{
+  "study": "en01/pv-slew-hardware-ablation/1.0.0",
+  "free_dispatch_receipt_sha256": "23afb20bc1e8cdcc40e3c169b98a4a0759590e0d8c50f56345bbe36932bf53ce",
+  "efficiencies": ["81/100", "9/10", "19/20"],
+  "expected_exclusions": {"81/100": 4, "9/10": 4, "19/20": 3},
+  "arms": ["converter_relaxed", "stock_relaxed", "both_relaxed"],
+  "seasonal_width_target_Wh": "1/100",
+  "proposal_archive_limit_bytes": 4194304,
+  "primary": "For every inherited positive above-cap loss, isolate the effect of converter rating and stock bounds. Reoptimize all 11 affected run-efficiency pairs in all three relaxed hardware arms. Keep every other run at its proven zero-loss target by monotone reuse.",
+  "allowances": "Removing the converter cap uses max(generation, export cap), which never restricts charge or discharge. Removing finite stock uses opening and closing stock equal to the sum of generation and capacity twice that sum, enough for every cyclic dispatch. All quantities are on the inherited native grid.",
+  "solver": "Use the inherited existing SciPy and NumPy proposal environment, scales, margin order and time budgets. Adjudicate and audit with exact rational arithmetic. For stock relaxations, also normalize archived or newly proposed row weights to a constant cyclic stock multiplier before taking the better valid certificate.",
+  "limits": "Modeled storage dispatch of measured inverter bin means on the 100 admitted runs. Compare with the capped generation energy target. Preserve conversion efficiency, the export cap, ramp and cyclic reserve. No measured store, metered export or dispatch across missing bins."
+}

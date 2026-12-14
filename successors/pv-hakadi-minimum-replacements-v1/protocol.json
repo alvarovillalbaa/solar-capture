@@ -1,0 +1,8 @@
+{
+  "study": "en01/pv-hakadi-minimum-replacements/1.0.0",
+  "august_receipt_sha256": "cf1a8fe9b58c70c827b0f2b7e4e35fbd54ed8309688d884666144a9eb59ee7d4",
+  "variants": ["all_bins", "violating_intervals", "violating_unclipped_bins", "discharge_bins"],
+  "primary": "At the exact cyclic charger threshold and exact earlier capacity reported as 54.302 Wh, determine which original profiles provably must be replaced. Test whether replacing only those profiles suffices, so that the minimum number of replacements is attained.",
+  "method": "The original June 22 profile must change if its signed cycle is negative. Every archived drawdown exceeding capacity forces a distinct additional replacement. For each of those runs, reconstruct the maximal stock-equivalent reference and form four reduced-export ramp envelopes, using zero ceilings on all bins, the union of violating intervals, the non-charge-clipped bins in that union, or all discharging bins. Interpolate each envelope with its reference to preserve the service floor whenever possible. Select minimum drawdown over the four options in registered order. Keep the existing June 22 optimum.",
+  "scope": "Perfect-preview dispatch of the same 100 runs; replacement count is relative to the archived original export paths prior to retuning. Capacity and rating use the fixed 79-string evidence envelope. No inference about synchronized series charging or real operating availability."
+}

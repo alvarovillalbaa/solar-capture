@@ -1,0 +1,8 @@
+{
+  "study": "en01/pv-lab-day-gain/1.0.0",
+  "daily_energy_receipt_sha256": "0dd20664f3f449a9cbbd018477d9eea9f167844094becd3df705e6ce8060a667",
+  "drift_halfwidth_cap": "1",
+  "date_budgets": {"one_date": 1, "three_dates": 3, "seven_dates": 7, "independent_dates": "all"},
+  "modes": ["instantaneous_point_gain", "daily_energy_point_gain", "daily_energy_energy_gain"],
+  "scope": "August reference power, or matched daily energy derived from it, can be multiplied by one plus a fractional gain error. A date shares one error across all its readings. The drift is relative to the unchanged July calibration. Irradiance, temperature, support, calendars and model predictions stay fixed."
+}

@@ -1,0 +1,24 @@
+{
+  "version": "en01/pv-power-attribution/1.0.0",
+  "question": "How much of the August DC maximum-power error changes when only the archived temperature estimate changes, and how does it compare with the change from observed ending irradiance?",
+  "registration": "Use the exposed August measurement archive and fixed July-calibrated thermal predictions. Freeze before extracting August Pm for this comparison. The lab power map is independent of outdoor score fitting.",
+  "source_files_sha256": {
+    "successors/pv-august-holdout-v1/freeze.json": "6fab4f4b7fa8e0aa7f04502883ba6468a23f218d29e4c32987aab8474d0173e8",
+    "successors/pv-august-holdout-v1/results/study.json": "68fe91ceb85af23e57d4e15b313cd90d6a5793299e691e1e1feb4379abf4b6b2",
+    "successors/pv-august-holdout-v1/results/audit.json": "5e3ea652f49cf4bf5d3cbd344030e97e34c63deeca10608d4113d2c1eebad816",
+    "docs/results/2026/11-25/pv-august-holdout-verification.json": "d2d76029f9dfc09297ea15f54f73e4a3661f46f41c13f5843c9001c4a4acc4c8",
+    "successors/measured-module-intake-v1/raw/IEC61853_1-2.xlsx": "22a6ae417ebda8738be107013aa0859fbda7f34d0e77ad9373a60d1a58c0780d",
+    "successors/pv-memory-transfer-v1/protocol.json": "ee17fc6939a972573c6cc1d6c414805971cfb901052a460017057cbb064c0801"
+  },
+  "raw_power_field": "Pm",
+  "workbook_sheet": "xl/worksheets/sheet1.xml",
+  "workbook_irradiance_rows": [9, 10, 11, 12, 13, 14, 15],
+  "temperature_support_degC": [15, 75],
+  "reference_temperature_degC": 25,
+  "thermal_cases": ["left_memory", "right_memory"],
+  "calendar_blocks": [[1, 7], [8, 14], [15, 21], [22, 31]],
+  "admission": "Use the inherited true-adjacent August links and apply a matched complete-case mask to all arms. Both Pm endpoints must be present and nonnegative. Both irradiances must lie within the exact 25 C workbook knot range. The measured ending backside temperature and both archived thermal predictions must lie in the authored 15 to 75 C screening range. Retain every link and refusal reason.",
+  "power_model": "Use exact piecewise-linear interpolation of the complete 25 C irradiance column (C9:C15, irradiances A9:A15). Multiply by 1 + (K9/100)*(T-25) using the published relative Pmax percent-per-degree coefficient. Apply it uniformly across the registered irradiance range as a hypothesis. Use backside temperature as the argument. Compare origin and realized ending irradiance crossed with both archived temperature forecasts, fixed 25 C, and observed ending backside temperature. Score origin Pm persistence separately.",
+  "scoring": "Start at the midpoint of the four exact directed ticks in each archived thermal prediction. Score pointwise watts against ending Pm. Report MAE, maximum absolute error and mean signed error for each matched arm, and paired thermal-model comparisons. Compare both memory models at fixed irradiance. Use ending-irradiance and ending-temperature controls to telescope origin forecasts into irradiance substitution, temperature substitution and remaining measurement/map discrepancy. Component absolute magnitudes do not add to the absolute total when signs differ.",
+  "limits": "I-V maximum DC point power and conditional measurement conventions for one instrumented module on exposed records. Realized ending irradiance and temperature are diagnostic inputs. Sensor averaging, active-cell temperature, optical attribution, site transfer, interval energy, inverter AC and annual yield remain separate."
+}

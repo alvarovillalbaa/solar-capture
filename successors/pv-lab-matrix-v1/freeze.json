@@ -1,0 +1,13 @@
+{
+  "before_first_calculation": true,
+  "files_sha256": {
+    "README.md": "d0de0c4f4462cc4f47585750873bb664e0cc58d88973d971d3e71c24bff7a3d7",
+    "independent.py": "314b98981814ae8eaac046437022f4f6e48a8a35763e47ec7f8ecee493ccc291",
+    "matrix.py": "76fa4be1ad2574341dd7af492d0826d9f010b5fab59382b5853c104328dafeb9",
+    "protocol.json": "c7c3a76b54409e25f5ce5d0c7fb46be1d4ce5fd2419ec8d69fcf7dc5ca37c9ef",
+    "run.py": "09e6f4cd024e517b3492eedb810fd57f6c1600cbdc2e6a9a3bc148df2dba2cdc",
+    "tests/test_matrix.py": "8c10ff079954c9d038d7d6fbb305447b2fc4d85b28f016396ced1da829a3c999"
+  },
+  "recorded_at": "2026-11-25T05:27:05.261088+00:00",
+  "version": "en01/pv-lab-matrix/1.0.0"
+}

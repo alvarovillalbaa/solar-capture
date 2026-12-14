@@ -1,0 +1,16 @@
+{
+  "study": "en01/pv-cyprus-clock-profile/1.0.0",
+  "irradiance_bias_receipt_sha256": "ed39c48737e9fe6725c2dacbc594f0bbb0db41929a1a59a80f930eb67d1a1e66",
+  "clock_labels": ["16:15", "16:30", "16:45", "17:00", "17:15", "17:30"],
+  "common_clock_bias_caps_W_m2": ["0", "20", "40", "60"],
+  "supports": {"pulse": [3], "post_and_issue": [3,4,5], "all_labels": [0,1,2,3,4,5]},
+  "fit_cohorts": ["august", "joint"],
+  "thermal_arms": ["fixed", "samplewise"],
+  "residual_reference_W_m2": "20",
+  "constructive_residual_ceiling_W_m2": "140",
+  "maximum_constraint_rounds": 256,
+  "question": "At fixed printed labels, does a bounded additive irradiance correction shared across days suffice for all selected August episodes within the original residual allowance? How does the result change when June controls must also fit?",
+  "primary": "Use the samplewise thermal relaxation, a shared bias magnitude not exceeding 60 W/m2 and per-label residuals not exceeding 20 W/m2 for comparison. For each cap and support, minimize the common residual halfwidth exactly. Fit August alone and test the selected bias unchanged on June, both at the fitted residual and at the original 20 W/m2. Separately fit all admitted episodes jointly to bound the price of adding the June controls.",
+  "selection": "A correction is shared at each one of the six named labels for every fit episode. It can have either sign within the cap, and is zero outside a support. Select the exact primal optimum returned by an ordered rational simplex with first improving column and deterministic ratio ties. Report that one profile's transfer, not extremal transfer across the set of optimal profiles. A cap of zero is represented by one shared zero-profile case.",
+  "evidence": "Retain the producer episode roster, observed temperature and two DC boxes, ±5% effective-scale constraints, and positive irradiance floor. Store exact primal and dual LP certificates. This is an inverse sensitivity on one exposed 2015 archive, with no measured calibration, certified sensor error, clock correction or statement of physical cause."
+}

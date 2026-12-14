@@ -1,0 +1,13 @@
+{
+  "study": "en01/pv-slew-capped-dispatch/1.0.0",
+  "above_cap_receipt_sha256": "23afb20bc1e8cdcc40e3c169b98a4a0759590e0d8c50f56345bbe36932bf53ce",
+  "above_cap_freeze_sha256": "01c89643ebe13359fd6594203fb69a4b4a5c176e6f35bc046376770c3913b120",
+  "above_cap_study_sha256": "c6c9e1e6d9f1155c071f331be8e8150866eb6987c370af370cc93d82dbfd77a1",
+  "efficiencies": ["81/100", "9/10", "19/20"],
+  "arm": "capped",
+  "expected_nonfull_runs_by_efficiency": {"81/100": 96, "9/10": 96, "19/20": 96},
+  "seasonal_width_target_Wh": "1/100",
+  "maximum_proposal_workers": 6,
+  "proposal_archive_limit_bytes": 8388608,
+  "registration": "The schedule family expands after the above-cap and capped-only studies. Source, parameters, earlier decisions and first outcomes carry forward. A throughput and arithmetic probe on the first capped case preceded this freeze."
+}

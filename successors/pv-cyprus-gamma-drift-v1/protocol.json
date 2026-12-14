@@ -1,0 +1,8 @@
+{
+  "study": "en01/pv-cyprus-gamma-drift/1.0.0",
+  "parent_receipt_sha256": "acce91be3ec6895256d0088366880c0bef455bcd0c04acb54255e876fca029a6",
+  "residual_targets_W_m2": ["20", "21"],
+  "rate_resolution_per_K_per_15_min": "1/64000",
+  "maximum_constructive_probes": 6,
+  "scope": "Post-outcome extension of the Cyprus coefficient-band experiment on all 48 six-sample episodes. Add a bound on absolute change of the thermal coefficient between consecutive 15-minute readings. The initial coefficient can vary across episodes. Preserve the full coefficient support, shared six-label irradiance correction, thermal and power boxes, and effective gain limits. Choose the first exact feasible coefficient path found at the relaxed profile. Unresolved gaps are retained."
+}

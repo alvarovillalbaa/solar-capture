@@ -1,0 +1,15 @@
+{
+  "reviewed_at": "2026-11-19",
+  "sources": [
+    {"url": "https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis/using-pvgis-5/pvgis-5-tools/hourly-radiation_en", "scope": "Official definitions of direct,diffuse and reflected in-plane components,UTC and weather fields."},
+    {"url": "https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis/general-information/data-sources-calculation-methods_en", "scope": "Resource/reanalysis context and separate PVpower correction chain. No measurement or optical-calibration coefficient imported."},
+    {"url": "https://pvpmc.sandia.gov/modeling-guide/1-weather-design-inputs/plane-of-array-poa-irradiance/", "scope": "POAcomponent definition and warning against duplicating reflective corrections in already-corrected sensor products."},
+    {"url": "https://pvpmc.sandia.gov/modeling-guide/2-dc-module-iv/point-value-models/pvwatts/", "scope": "Direct open timed out;the primary-domain indexed page content exposed the legacy125W/m2and0.008two-branch expressions. Reuse only as context for the already frozen source model,not a claim of current PVWatts implementation."}
+  ],
+  "rights_source": "https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis/general-information/usage-conditions-data-protection_en",
+  "rights_basis": "Existing bound publisher-specific PVGIS permission and acknowledgment retained. No SPDX or public-domain status inferred.",
+  "acknowledgment": "Photovoltaic Geographic Information System (PVGIS) of the European Commission Joint Research Centre",
+  "resource_convention": "As-exported components are treated as incident POAfor the declared mean-forcing reconstruction;no independent module-matched optical calibration is claimed.",
+  "new_primary_measurements": 0,
+  "physical_validation": false
+}

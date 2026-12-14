@@ -1,0 +1,10 @@
+{
+  "study": "en01/pv-lab-ranking-uncertainty/1.0.0",
+  "parent_receipt_sha256": "b65b2e46551430cdee20ff179aa0f4392c203b3b4d8f867df461d6326ea783d6",
+  "irradiance_breaks_W_m2": [400, 800],
+  "back_temperature_breaks_C": [50],
+  "question": "Do the three July-calibrated PV power maps have the same ordering across August regimes, and what is the least uniform bound on August reference-power error that can erase each pairwise MAE difference?",
+  "cohorts": "All August scored rows, the original rectangular and triangle-added groups, and the six crossed POA irradiance and back-temperature bins with lower-inclusive boundaries. Preserve the full published row disposition and every empty bin.",
+  "perturbations": "Hold July calibration, exact source rows and August map predictions fixed. Compare independent additive errors per August reference reading with one common additive shift over the entire scored cohort. Find the first attainable tie for every unordered pair of models. Report both signs of common shift. Use an algebraic perturbation of the comparison reference without clipping; it is not an instrument specification or a physical change to the module.",
+  "controls": "Reproduce the two parent August cohort MAEs exactly. An independent reader extracts the laboratory matrix, recalculates both August map geometry and July gain conditions, checks every source row, and proves the tie boundaries using sorted absolute-distance sums. Retain all parent exclusions and report when no finite shift ties a pair."
+}

@@ -1,0 +1,18 @@
+{
+  "study": "en01/pv-slew-causal-persistence/1.0.0",
+  "parent_receipt_sha256": "b9af98cc9db3938921690bcff3e76ae3b9cb01ca51080488dd567c81c2832df7",
+  "cap_W": 2100,
+  "slew_W_per_min": 420,
+  "native_seconds": 10,
+  "calibration_month": "2023-06",
+  "evaluation_months": ["2023-07", "2023-08"],
+  "calibration_ranks_per_mille": [950, 990, 999, 1000],
+  "support": "Keep all admitted ten-second bins and gaps of the pinned finite-preview archive. Split by full calendar month. Tune on June only. July and August are disjoint temporal evaluation blocks from the same previously studied site and archive.",
+  "information": "The last completed same-run availability bin is the only generation observation supplied at a decision. Start every run at zero export. No predictive weather, storage, local load, gap bridging, or knowledge of the current mean or run end is used by the dispatcher.",
+  "labels": "Use either current capped availability (one_step) or the full downward cone on actual capped availability (descent), namely the largest current level from which a future ramp-feasible descent can exist. The descent label is computed retrospectively for calibration and scoring only.",
+  "fit": "For each label pool June nonnegative persistence residuals max(0, last completed capped mean minus label) at decisions with positive last completed availability. Register the integer nearest-rank margins at 95%, 99%, 99.9% and the sample maximum. Include unadjusted persistence and a zero-export control.",
+  "dispatch": "At each subsequent decision the target is last completed availability minus the fixed margin, floored at zero. Request the closest feasible value to that target in the permitted ramp interval from last realized export. Realized export is the lesser of requested export and the current available mean. Any excess downward drop caused by this clipping is an explicit violation.",
+  "primary": "Report export against the symmetric perfect-preview energy plus realized downward-ramp violation counts and severity, monthly and pooled for July and August. Give calibration target misses and evaluation misses against both labels on the same positive-history denominator. Preserve all policy arms and per-run ledgers. Never count realized export from a violating path as ramp-feasible yield.",
+  "audit": "Decode source timestamps separately, independently build retrospective cones by affine suffix minima, reconstruct margins by empirical CDF counts, and replay targets, requests and realized export with interval projection in reverse order. Verify all recorded path digests and every run's cap-only and symmetric perfect-preview energy against the predecessor.",
+  "limits": "Empirical ranks are in-sample descriptive thresholds. Adjacent bins are dependent and the evaluation months share one site and one summer. Clipping is an offline diagnosis of unavailable generation rather than measured controller behavior. No operational guarantee or forecast transfer claim follows."
+}

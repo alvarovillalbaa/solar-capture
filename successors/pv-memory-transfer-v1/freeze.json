@@ -1,0 +1,29 @@
+{
+  "before_first_complete_matrix": true,
+  "files_sha256": {
+    "README.md": "99e1836d99eb2142a790b07aa43926e1e36106d04707acc430a20c643956628c",
+    "forecast.py": "b7e9c0278baad7f4709c9a51655960561d470f4a4d8768b240363331ec11114c",
+    "protocol.json": "ee17fc6939a972573c6cc1d6c414805971cfb901052a460017057cbb064c0801",
+    "reference.md": "d6f28122de9f28f72ab32d7152df58ac354e7e37743f07eff7c8a647cf864071",
+    "run.py": "e1e16f2a51581a28b513330aaa487f207d54ef3658a74a657db6c309421d4985",
+    "scoring.py": "89baac5db51f5e1f7365560a32342eec56e57f65493c6e90689dcad058ba229a",
+    "source.py": "34f464660879af7e2e8aa10c0d718cd527d4a38242b55a0aae968b853555847a",
+    "tests/test_transfer.py": "1a4b167953dafac92cbd762c4f5f9a94070d695f2c616509511ffc3b6dbf869e",
+    "verify.py": "c20b0af24db59baa66148dc0ec369ae459f6a2185f698d96baa5c0b7ed2087fa"
+  },
+  "recorded_at": "2026-11-24T22:12:08.959215+00:00",
+  "source_and_parent_exposed": true,
+  "source_files_sha256": {
+    "successors/constant-faiman-v1/record.py": "674e77a1a65c3aec6e02f81e03b4458ad664e01c42252efdc79f6aef22dffd4e",
+    "successors/constant-faiman-v1/results/rows.csv": "ca106d9fa77824d696464f7004b4010bba15b516e24f6e45c2f7de2beaee8676",
+    "successors/measured-module-intake-v1/raw/2018_07.csv": "40d84aaea31995b619dcd86fdd2a42d5ae0c35e75b53fe4bad3cd5369f858a4b",
+    "successors/pv-memory-v1/audit.py": "1c28e022b27be2bd1e9230bee063f2144f666b69031ccbfc25508b4f424df786",
+    "successors/pv-memory-v1/protocol.json": "b7310ddb0ac9d408137e0d7ddc8bb288eb0ee97ed0079269886299531a146d7f",
+    "successors/pv-memory-v1/record.py": "ebc16165504a33b75a4361fed426eeca17cde580281e303f1005014bd27e5ba3",
+    "successors/pv-memory-v1/results/audit.json": "f7c6a64694bb6626d21994bc03fb2c448a1979017885c671745fa8c128b8486b",
+    "successors/pv-memory-v1/results/study.json": "6c7c569139eed1bdbd7e9eec66c6921c8d4ea8408cf385949a1d9c3c81117493",
+    "successors/pv-memory-v1/solver.py": "be6c7cd5153e2412332634862cf5aa25d3cf1a1fb1f476ea2fc77e8f8420f609",
+    "successors/pv-shape-v1.0.2/record.py": "ba5e5658ffb5e9e410294641c1356f0de4088a61e83b9baf5ee597d3a3507928"
+  },
+  "version": "en01/pv-memory-transfer/1.0.0"
+}

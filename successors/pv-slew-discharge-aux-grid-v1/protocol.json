@@ -1,0 +1,6 @@
+{
+  "study": "en01/pv-slew-discharge-aux-grid/1.0.0",
+  "prior_receipt_sha256": "b6ac143a5bdf4a2b183bbde28804ed060cc4d9ce6a45c01eb69e49789774da2b",
+  "primary": "At the original 54.302 Wh witness and at each of the six newly qualified Hakadi cutoff settings, find the exact largest discharge-only auxiliary power that preserves the archived export schedules and admits one common cyclic opening.",
+  "method": "Keep the original discharge mask. Express each stock cut as an affine function of draw using the count of discharging bins in its interval. Start at the verified exact fixed-cycle upper bound. Verify feasibility at the attained limit and retain a tight cut excluding every greater draw."
+}
