@@ -1,0 +1,98 @@
+{
+  "study": "en01/optical-thermal-yield/1.0.0",
+  "files": [
+    "prepare.py",
+    "weather.csv.gz"
+  ],
+  "question": "At fixed horizontal aperture, does the optical design absorbing most sunlight also maximize annual net AC? Can the development winner clear a 3% gain on every transfer site-year?",
+  "source": "PVGIS-ERA5 5.3, pre-existing archive en01/pvgis-weather-intake/1.0.2. No new observations. Preserve 78,840 UTC hours, horizontal plane only.",
+  "sha256": {
+    "athens": "4cf6bfb4ef9677792f9e2b2cbbc90fcbfaf7855b84fe51c6f450308fbd773dd1",
+    "hamburg": "728d1b9bbe77d6e7da1eefb5d0f76c9470b0e475e730b673a60995173d572c67",
+    "madrid": "f2b6b0220074324e0b9773a7f212dac786ea86df3cee2a7a72d7dde9cf3da814"
+  },
+  "development": [
+    "madrid-2021",
+    "madrid-2022",
+    "hamburg-2021",
+    "hamburg-2022"
+  ],
+  "design_order": [
+    "beam_angular_loss_coefficient",
+    "diffuse_capture",
+    "shortwave_absorptance",
+    "rated_DC_fraction",
+    "additional_cooling_W_m2K",
+    "fan_W_m2"
+  ],
+  "designs": {
+    "glass": [
+      0.06,
+      0.92,
+      0.9,
+      0.2,
+      0,
+      0
+    ],
+    "dark": [
+      0.06,
+      0.92,
+      0.98,
+      0.2,
+      0,
+      0
+    ],
+    "antireflective": [
+      0.025,
+      0.97,
+      0.94,
+      0.208,
+      0,
+      0
+    ],
+    "selective": [
+      0.025,
+      0.97,
+      0.78,
+      0.208,
+      0,
+      0
+    ],
+    "cooled": [
+      0.025,
+      0.97,
+      0.94,
+      0.208,
+      9,
+      1.5
+    ],
+    "passive_cooling": [
+      0.06,
+      0.92,
+      0.9,
+      0.2,
+      9,
+      0
+    ]
+  },
+  "states": {
+    "nominal": [
+      0.98,
+      0.16
+    ],
+    "dirty_clipped": [
+      0.9,
+      0.125
+    ],
+    "clean_open": [
+      1,
+      0.22
+    ]
+  },
+  "state_order": [
+    "available_fraction_after_soiling_and_shading",
+    "AC_cap_kW_per_m2"
+  ],
+  "primary": "Select highest mean development nominal annual AC kWh per square metre. Test all five remaining years, then stress soiling and inverter capacity. Report clipping, temperature, cooling, DC and absorbed energy for every arm.",
+  "limitations": "All design properties are hypothetical. Prior exposure of weather disallows claims of fresh empirical validation."
+}

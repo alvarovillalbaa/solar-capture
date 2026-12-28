@@ -1,0 +1,1128 @@
+[
+  {
+    "source": "docs/results/2026/11-17/radiative-pv-event-baseline.json",
+    "original_sha256": "3a79952f89a289fb31c07e63fa877926c9d43a18511b871c18e5226d96d0b324",
+    "content": {
+      "classification": "Pre-correction preservation and original native unit verification; no new matrix execution",
+      "installs_or_exports": false,
+      "new_matrix_executions": 0,
+      "original_native_units": {
+        "command": [
+          "{python312}",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests/unit",
+          "-v"
+        ],
+        "cwd": "solar-capture",
+        "elapsed_s": 0.29256400000303984,
+        "environment": {
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "PYTHONPATH": "src"
+        },
+        "exit_code": 0,
+        "started_at_utc": "2026-11-17T03:15:00.686687+00:00",
+        "stderr": "test_cell_out_of_domain_is_retained_failure (test_comparison.ComparisonTests.test_cell_out_of_domain_is_retained_failure) ... ok\ntest_identical_arm_has_exact_null_interval (test_comparison.ComparisonTests.test_identical_arm_has_exact_null_interval) ... ok\ntest_one_missing_pair_blocks_primary_effect (test_comparison.ComparisonTests.test_one_missing_pair_blocks_primary_effect) ... ok\ntest_site_bootstrap_does_not_invent_replication (test_comparison.ComparisonTests.test_site_bootstrap_does_not_invent_replication) ... ok\ntest_absorption_increase_can_reduce_electrical_output (test_model.ModelTests.test_absorption_increase_can_reduce_electrical_output) ... ok\ntest_annual_and_leap_day_coverage (test_model.ModelTests.test_annual_and_leap_day_coverage) ... ok\ntest_clipping_and_fan_are_separate (test_model.ModelTests.test_clipping_and_fan_are_separate) ... ok\ntest_comparison_retains_constraints_and_missing (test_model.ModelTests.test_comparison_retains_constraints_and_missing) ... ok\ntest_diffuse_ground_view_factors (test_model.ModelTests.test_diffuse_ground_view_factors) ... ok\ntest_duplicate_json_and_cli_invalid_exit (test_model.ModelTests.test_duplicate_json_and_cli_invalid_exit) ... ok\ntest_duplicate_units_fail_before_pseudoreplication (test_model.ModelTests.test_duplicate_units_fail_before_pseudoreplication) ... ok\ntest_hand_coupled_balance (test_model.ModelTests.test_hand_coupled_balance) ... ok\ntest_missing_not_zero_or_annualized (test_model.ModelTests.test_missing_not_zero_or_annualized) ... ok\ntest_optical_domain_and_nominal_closure (test_model.ModelTests.test_optical_domain_and_nominal_closure) ... ok\ntest_pure_deterministic (test_model.ModelTests.test_pure_deterministic) ... ok\ntest_pvwatts_independent_branch_reference (test_model.ModelTests.test_pvwatts_independent_branch_reference) ... ok\ntest_transposition_independent_geometry (test_model.ModelTests.test_transposition_independent_geometry) ... ok\ntest_unavailable_not_unknown (test_model.ModelTests.test_unavailable_not_unknown) ... ok\ntest_unit_timezone_overlap_and_bad_numeric_rejected (test_model.ModelTests.test_unit_timezone_overlap_and_bad_numeric_rejected) ... ok\ntest_zero_irradiance_no_free_heat_or_power (test_model.ModelTests.test_zero_irradiance_no_free_heat_or_power) ... ok\n\n----------------------------------------------------------------------\nRan 20 tests in 0.074s\n\nOK\n",
+        "stdout": ""
+      },
+      "prior_v1_first_result": {
+        "overall_registered_numerical_acceptance": false,
+        "path": "solar-capture/successors/radiative-transient-pv-v1/results/study.json",
+        "retained_refinement_failures": 1,
+        "sha256": "8be5d7cd7344ae7d339fee4699698600a9a7d6646629ed44994d759413f202b9"
+      },
+      "recorded_at_utc": "2026-11-17T03:15:00.979198+00:00",
+      "reused_full_native_baseline": {
+        "current_original_frozen_file_count": 12,
+        "current_original_frozen_mismatches": [],
+        "historical_claims": {
+          "CLI": "PASS",
+          "annual_traces_independently_integrated": 18,
+          "counts": {
+            "cold-windy": {
+              "failed": 0,
+              "incomplete": 0,
+              "infeasible": 0,
+              "valid": 10
+            },
+            "cool-clean": {
+              "failed": 0,
+              "incomplete": 0,
+              "infeasible": 0,
+              "valid": 10
+            },
+            "high-albedo": {
+              "failed": 0,
+              "incomplete": 0,
+              "infeasible": 0,
+              "valid": 10
+            },
+            "holdout": {
+              "failed": 0,
+              "incomplete": 0,
+              "infeasible": 0,
+              "valid": 60
+            },
+            "hot-lossy": {
+              "failed": 0,
+              "incomplete": 0,
+              "infeasible": 0,
+              "valid": 10
+            },
+            "hot-still": {
+              "failed": 0,
+              "incomplete": 0,
+              "infeasible": 0,
+              "valid": 10
+            },
+            "irradiance-extreme": {
+              "failed": 0,
+              "incomplete": 0,
+              "infeasible": 0,
+              "valid": 10
+            },
+            "low-albedo": {
+              "failed": 0,
+              "incomplete": 0,
+              "infeasible": 0,
+              "valid": 10
+            },
+            "missing-week": {
+              "failed": 0,
+              "incomplete": 10,
+              "infeasible": 0,
+              "valid": 0
+            },
+            "optical-only": {
+              "failed": 0,
+              "incomplete": 0,
+              "infeasible": 0,
+              "valid": 10
+            },
+            "outage": {
+              "failed": 0,
+              "incomplete": 0,
+              "infeasible": 0,
+              "valid": 10
+            },
+            "pilot": {
+              "failed": 0,
+              "incomplete": 36,
+              "infeasible": 0,
+              "valid": 0
+            },
+            "search": {
+              "failed": 0,
+              "incomplete": 0,
+              "infeasible": 0,
+              "valid": 48
+            },
+            "soiled-shaded": {
+              "failed": 0,
+              "incomplete": 0,
+              "infeasible": 0,
+              "valid": 10
+            }
+          },
+          "empirical_validation": false,
+          "fnd01_envelopes": 17,
+          "fresh_installation": false,
+          "human_review": false,
+          "max_normalized_integration_discrepancy": 0.0,
+          "provider_calls": 0,
+          "python": "3.12.14",
+          "scheduled_rows_replayed": 254,
+          "spend_EUR": 0,
+          "status": "PASS",
+          "table_and_figure": "PASS",
+          "tamper_rejection": "PASS",
+          "unit_tests": 20
+        },
+        "legacy_bindings_after": {
+          "configs/designs.json": {
+            "bytes": 7535,
+            "mtime_ns": 1793477547882275969,
+            "sha256": "a88d103352f2b881f08156957dc58e4a9c2a16ab12ab33142accee7749ce1629"
+          },
+          "data/manifests/weather.json": {
+            "bytes": 840,
+            "mtime_ns": 1793477547882490972,
+            "sha256": "3041b7b65674561fa515670b34b0c5a5c3cffad582a6d5fac614a490f3bc02ac"
+          },
+          "docs/sources/package-provenance.json": {
+            "bytes": 1083,
+            "mtime_ns": 1793477286354194825,
+            "sha256": "9dd39dd09ec5d409c1c8770d55c48b29e13ccc521670e045a99e1978ed0aebd0"
+          },
+          "environment.json": {
+            "bytes": 294,
+            "mtime_ns": 1793477286247066653,
+            "sha256": "6bee51a1ed4e0eb9264b2ac9721bb661382ebc9cd2a3c09aa763da23bf6337cf"
+          },
+          "protocols/freeze.json": {
+            "bytes": 1376,
+            "mtime_ns": 1793477580125109317,
+            "sha256": "1f6c80751f293f97078aace790087df7a402fb9fbc5daea798fef7b331849d8a"
+          },
+          "protocols/study.json": {
+            "bytes": 1755,
+            "mtime_ns": 1793477547882398595,
+            "sha256": "e0e981235934b08b656d986d99548c7855bc666fe0a665064e7c0e1e03c8f134"
+          },
+          "results/contracts/baseline-result.json": {
+            "bytes": 1115,
+            "mtime_ns": 1793477840349805947,
+            "sha256": "0903c71c3432951fbace99dca567ea87c5952e97533a168008e02b6028070134"
+          },
+          "results/contracts/dataset.json": {
+            "bytes": 1659,
+            "mtime_ns": 1793477840349539443,
+            "sha256": "d4213acfdebb7d877c66017edfb1936f4123d19634e7fe2a006a68b8f039fbb1"
+          },
+          "results/contracts/experiment.json": {
+            "bytes": 6777,
+            "mtime_ns": 1793477840349713321,
+            "sha256": "1509d3f3cddab454c7113ebdcec4c085335a28fa374e39ca4c66ee315f15ef70"
+          },
+          "results/contracts/study-artifact.json": {
+            "bytes": 887,
+            "mtime_ns": 1793477840349123646,
+            "sha256": "26c01e12f33c7b8cf2a695088cf954bb7f49972a09c169daed75162cbd9fb015"
+          },
+          "results/contracts/tilt15-opt0-cool0-result.json": {
+            "bytes": 1179,
+            "mtime_ns": 1793477840349895573,
+            "sha256": "6188390c7c5df469e8d9ad89e711bef3c047be56db9cbb0bdf7b3af102dcdee0"
+          },
+          "results/contracts/tilt15-opt0-cool1-result.json": {
+            "bytes": 1180,
+            "mtime_ns": 1793477840350012241,
+            "sha256": "56cf9e845c76509ccfb445fe1c700d7f2178761565fabd32d17e9b3e88f0b6ab"
+          },
+          "results/contracts/tilt15-opt1-cool0-result.json": {
+            "bytes": 1177,
+            "mtime_ns": 1793477840350205202,
+            "sha256": "977923aa9c83c80b934ac08a093866fbd49341e6fc95ebbe701d6e86faf18fe6"
+          },
+          "results/contracts/tilt15-opt1-cool1-result.json": {
+            "bytes": 1177,
+            "mtime_ns": 1793477840350293328,
+            "sha256": "d116b73c6530f5def443798396b7fb4f94a2a30e3288dc3c54988cb9a1795576"
+          },
+          "results/contracts/tilt30-opt0-cool1-result.json": {
+            "bytes": 1179,
+            "mtime_ns": 1793477840350447206,
+            "sha256": "36511cb34256e47fbc5e23966e80493f690424fb23265159c5962b48c53f5eef"
+          },
+          "results/contracts/tilt30-opt1-cool0-result.json": {
+            "bytes": 1175,
+            "mtime_ns": 1793477840350603916,
+            "sha256": "597505059924c8450471b5555caff0d90876934a6daa1054e967fd6dfd53c5e8"
+          },
+          "results/contracts/tilt30-opt1-cool1-result.json": {
+            "bytes": 1175,
+            "mtime_ns": 1793477840350748501,
+            "sha256": "ad3407a8176297fd8263fc812bab2e1e7e7ac1e47fe055c91c5ead592b5a124b"
+          },
+          "results/contracts/tilt45-opt0-cool0-result.json": {
+            "bytes": 1178,
+            "mtime_ns": 1793477840350869045,
+            "sha256": "3932cc56f40ae89aeb5f1c0ae15fad2c049a634c53c8385db5ba6cff1ba3be6c"
+          },
+          "results/contracts/tilt45-opt0-cool1-result.json": {
+            "bytes": 1179,
+            "mtime_ns": 1793477840350958546,
+            "sha256": "295c575db697279fcb72bc41f4550b0a20acf9425c4634dffede0ef27ec9c1db"
+          },
+          "results/contracts/tilt45-opt1-cool0-result.json": {
+            "bytes": 1176,
+            "mtime_ns": 1793477840351043672,
+            "sha256": "37658fe73cc04e47ac4ae0cb4d6ad3e3d9ec5f0706625c7583eb54f9627aac45"
+          },
+          "results/contracts/tilt45-opt1-cool1-result.json": {
+            "bytes": 1175,
+            "mtime_ns": 1793477840351133298,
+            "sha256": "f64d02f4b60e68ee2cbc3a31676e561625b6a51f5f9660e36b627f452cb5635e"
+          },
+          "results/contracts/trace-artifact.json": {
+            "bytes": 860,
+            "mtime_ns": 1793477840349362858,
+            "sha256": "557d21c7e192d5853dc8603c134671aab54dd66a6fe41ddac97f259c9977ba3d"
+          },
+          "results/contracts/weather-artifact.json": {
+            "bytes": 904,
+            "mtime_ns": 1793477840349011853,
+            "sha256": "15eacc9a72297082e65b1a28a3601bc964d270b2ad365ef41f9173408fe04f4b"
+          },
+          "results/contracts/weather-index.json": {
+            "bytes": 1824,
+            "mtime_ns": 1793477840348893143,
+            "sha256": "f813aeed77918007f0c9319f452ea4de3c91adc957359224a54fa179b4db155b"
+          },
+          "results/main/study.json": {
+            "bytes": 228773,
+            "mtime_ns": 1793477615269749433,
+            "sha256": "3d013fa71b4d575acc896084db1916fc29ec74a5b8dedffc383aa397f829b384"
+          },
+          "results/pilot/study.json": {
+            "bytes": 38875,
+            "mtime_ns": 1793477548182779532,
+            "sha256": "743bb3dbd9276385390637f720cf12581aa60206c226360dbd09195e6906c470"
+          },
+          "scripts/__init__.py": {
+            "bytes": 0,
+            "mtime_ns": 1793477498335018805,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "scripts/study.py": {
+            "bytes": 6783,
+            "mtime_ns": 1793477579917441022,
+            "sha256": "bd4aeca572e2cee1d330b181b579975e47d463833e90b3741e5a987743028f69"
+          },
+          "src/solar_capture/__init__.py": {
+            "bytes": 276,
+            "mtime_ns": 1793477367667867953,
+            "sha256": "61dbe26383a1ffdf8ed0d310e4c39aa489038414762b6ed11647c75b2756563e"
+          },
+          "src/solar_capture/__main__.py": {
+            "bytes": 48,
+            "mtime_ns": 1793477444842156657,
+            "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d"
+          },
+          "src/solar_capture/cli.py": {
+            "bytes": 2239,
+            "mtime_ns": 1793477444823807449,
+            "sha256": "e1108d308a10583c9af1e429e7a351d7554318a5a5e0ef97ac9becf88e00eaa7"
+          },
+          "src/solar_capture/comparison.py": {
+            "bytes": 4989,
+            "mtime_ns": 1793477367837201266,
+            "sha256": "3bd0dc957e926522dcca88deb00bfad2cccf24148db5c78f38e0d751c75c23c1"
+          },
+          "src/solar_capture/fixtures.py": {
+            "bytes": 4927,
+            "mtime_ns": 1793477444803237542,
+            "sha256": "ca1c167866cdbaf9a1d08ec09587f663f355746d14b182a9dad05009d7e649e4"
+          },
+          "src/solar_capture/model.py": {
+            "bytes": 11471,
+            "mtime_ns": 1793477367736174303,
+            "sha256": "0424715e191fb96f4ee735e61175d084614fbad916dccd524c4b5d97e70de92d"
+          }
+        },
+        "legacy_bindings_before": {
+          "configs/designs.json": {
+            "bytes": 7535,
+            "mtime_ns": 1793477547882275969,
+            "sha256": "a88d103352f2b881f08156957dc58e4a9c2a16ab12ab33142accee7749ce1629"
+          },
+          "data/manifests/weather.json": {
+            "bytes": 840,
+            "mtime_ns": 1793477547882490972,
+            "sha256": "3041b7b65674561fa515670b34b0c5a5c3cffad582a6d5fac614a490f3bc02ac"
+          },
+          "docs/sources/package-provenance.json": {
+            "bytes": 1083,
+            "mtime_ns": 1793477286354194825,
+            "sha256": "9dd39dd09ec5d409c1c8770d55c48b29e13ccc521670e045a99e1978ed0aebd0"
+          },
+          "environment.json": {
+            "bytes": 294,
+            "mtime_ns": 1793477286247066653,
+            "sha256": "6bee51a1ed4e0eb9264b2ac9721bb661382ebc9cd2a3c09aa763da23bf6337cf"
+          },
+          "protocols/freeze.json": {
+            "bytes": 1376,
+            "mtime_ns": 1793477580125109317,
+            "sha256": "1f6c80751f293f97078aace790087df7a402fb9fbc5daea798fef7b331849d8a"
+          },
+          "protocols/study.json": {
+            "bytes": 1755,
+            "mtime_ns": 1793477547882398595,
+            "sha256": "e0e981235934b08b656d986d99548c7855bc666fe0a665064e7c0e1e03c8f134"
+          },
+          "results/contracts/baseline-result.json": {
+            "bytes": 1115,
+            "mtime_ns": 1793477840349805947,
+            "sha256": "0903c71c3432951fbace99dca567ea87c5952e97533a168008e02b6028070134"
+          },
+          "results/contracts/dataset.json": {
+            "bytes": 1659,
+            "mtime_ns": 1793477840349539443,
+            "sha256": "d4213acfdebb7d877c66017edfb1936f4123d19634e7fe2a006a68b8f039fbb1"
+          },
+          "results/contracts/experiment.json": {
+            "bytes": 6777,
+            "mtime_ns": 1793477840349713321,
+            "sha256": "1509d3f3cddab454c7113ebdcec4c085335a28fa374e39ca4c66ee315f15ef70"
+          },
+          "results/contracts/study-artifact.json": {
+            "bytes": 887,
+            "mtime_ns": 1793477840349123646,
+            "sha256": "26c01e12f33c7b8cf2a695088cf954bb7f49972a09c169daed75162cbd9fb015"
+          },
+          "results/contracts/tilt15-opt0-cool0-result.json": {
+            "bytes": 1179,
+            "mtime_ns": 1793477840349895573,
+            "sha256": "6188390c7c5df469e8d9ad89e711bef3c047be56db9cbb0bdf7b3af102dcdee0"
+          },
+          "results/contracts/tilt15-opt0-cool1-result.json": {
+            "bytes": 1180,
+            "mtime_ns": 1793477840350012241,
+            "sha256": "56cf9e845c76509ccfb445fe1c700d7f2178761565fabd32d17e9b3e88f0b6ab"
+          },
+          "results/contracts/tilt15-opt1-cool0-result.json": {
+            "bytes": 1177,
+            "mtime_ns": 1793477840350205202,
+            "sha256": "977923aa9c83c80b934ac08a093866fbd49341e6fc95ebbe701d6e86faf18fe6"
+          },
+          "results/contracts/tilt15-opt1-cool1-result.json": {
+            "bytes": 1177,
+            "mtime_ns": 1793477840350293328,
+            "sha256": "d116b73c6530f5def443798396b7fb4f94a2a30e3288dc3c54988cb9a1795576"
+          },
+          "results/contracts/tilt30-opt0-cool1-result.json": {
+            "bytes": 1179,
+            "mtime_ns": 1793477840350447206,
+            "sha256": "36511cb34256e47fbc5e23966e80493f690424fb23265159c5962b48c53f5eef"
+          },
+          "results/contracts/tilt30-opt1-cool0-result.json": {
+            "bytes": 1175,
+            "mtime_ns": 1793477840350603916,
+            "sha256": "597505059924c8450471b5555caff0d90876934a6daa1054e967fd6dfd53c5e8"
+          },
+          "results/contracts/tilt30-opt1-cool1-result.json": {
+            "bytes": 1175,
+            "mtime_ns": 1793477840350748501,
+            "sha256": "ad3407a8176297fd8263fc812bab2e1e7e7ac1e47fe055c91c5ead592b5a124b"
+          },
+          "results/contracts/tilt45-opt0-cool0-result.json": {
+            "bytes": 1178,
+            "mtime_ns": 1793477840350869045,
+            "sha256": "3932cc56f40ae89aeb5f1c0ae15fad2c049a634c53c8385db5ba6cff1ba3be6c"
+          },
+          "results/contracts/tilt45-opt0-cool1-result.json": {
+            "bytes": 1179,
+            "mtime_ns": 1793477840350958546,
+            "sha256": "295c575db697279fcb72bc41f4550b0a20acf9425c4634dffede0ef27ec9c1db"
+          },
+          "results/contracts/tilt45-opt1-cool0-result.json": {
+            "bytes": 1176,
+            "mtime_ns": 1793477840351043672,
+            "sha256": "37658fe73cc04e47ac4ae0cb4d6ad3e3d9ec5f0706625c7583eb54f9627aac45"
+          },
+          "results/contracts/tilt45-opt1-cool1-result.json": {
+            "bytes": 1175,
+            "mtime_ns": 1793477840351133298,
+            "sha256": "f64d02f4b60e68ee2cbc3a31676e561625b6a51f5f9660e36b627f452cb5635e"
+          },
+          "results/contracts/trace-artifact.json": {
+            "bytes": 860,
+            "mtime_ns": 1793477840349362858,
+            "sha256": "557d21c7e192d5853dc8603c134671aab54dd66a6fe41ddac97f259c9977ba3d"
+          },
+          "results/contracts/weather-artifact.json": {
+            "bytes": 904,
+            "mtime_ns": 1793477840349011853,
+            "sha256": "15eacc9a72297082e65b1a28a3601bc964d270b2ad365ef41f9173408fe04f4b"
+          },
+          "results/contracts/weather-index.json": {
+            "bytes": 1824,
+            "mtime_ns": 1793477840348893143,
+            "sha256": "f813aeed77918007f0c9319f452ea4de3c91adc957359224a54fa179b4db155b"
+          },
+          "results/main/study.json": {
+            "bytes": 228773,
+            "mtime_ns": 1793477615269749433,
+            "sha256": "3d013fa71b4d575acc896084db1916fc29ec74a5b8dedffc383aa397f829b384"
+          },
+          "results/pilot/study.json": {
+            "bytes": 38875,
+            "mtime_ns": 1793477548182779532,
+            "sha256": "743bb3dbd9276385390637f720cf12581aa60206c226360dbd09195e6906c470"
+          },
+          "scripts/__init__.py": {
+            "bytes": 0,
+            "mtime_ns": 1793477498335018805,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "scripts/study.py": {
+            "bytes": 6783,
+            "mtime_ns": 1793477579917441022,
+            "sha256": "bd4aeca572e2cee1d330b181b579975e47d463833e90b3741e5a987743028f69"
+          },
+          "src/solar_capture/__init__.py": {
+            "bytes": 276,
+            "mtime_ns": 1793477367667867953,
+            "sha256": "61dbe26383a1ffdf8ed0d310e4c39aa489038414762b6ed11647c75b2756563e"
+          },
+          "src/solar_capture/__main__.py": {
+            "bytes": 48,
+            "mtime_ns": 1793477444842156657,
+            "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d"
+          },
+          "src/solar_capture/cli.py": {
+            "bytes": 2239,
+            "mtime_ns": 1793477444823807449,
+            "sha256": "e1108d308a10583c9af1e429e7a351d7554318a5a5e0ef97ac9becf88e00eaa7"
+          },
+          "src/solar_capture/comparison.py": {
+            "bytes": 4989,
+            "mtime_ns": 1793477367837201266,
+            "sha256": "3bd0dc957e926522dcca88deb00bfad2cccf24148db5c78f38e0d751c75c23c1"
+          },
+          "src/solar_capture/fixtures.py": {
+            "bytes": 4927,
+            "mtime_ns": 1793477444803237542,
+            "sha256": "ca1c167866cdbaf9a1d08ec09587f663f355746d14b182a9dad05009d7e649e4"
+          },
+          "src/solar_capture/model.py": {
+            "bytes": 11471,
+            "mtime_ns": 1793477367736174303,
+            "sha256": "0424715e191fb96f4ee735e61175d084614fbad916dccd524c4b5d97e70de92d"
+          }
+        },
+        "legacy_hash_size_mtime_unchanged": true,
+        "legacy_mismatches_against_prior": [],
+        "original_freeze_sha256": "1f6c80751f293f97078aace790087df7a402fb9fbc5daea798fef7b331849d8a",
+        "path": "solar-capture/docs/results/2026/11-17/radiative-pv-native-baseline.json",
+        "rerun_full_study_or_FND": false,
+        "sha256": "319b3918a2c7da87a78f8065e919ecb6d1822e81fe13f70c50f3e1a0a8261693"
+      },
+      "root_prior_canonical": {
+        "bindings": {
+          "README.md": {
+            "actual_sha256": "5c329d969148b120e301371db64c817f923b320c30e9aa79ae41f3634aba20cf",
+            "expected_sha256": "5c329d969148b120e301371db64c817f923b320c30e9aa79ae41f3634aba20cf"
+          },
+          "docs/results/2026/11-17/reported-coupon-fatigue-verification.json": {
+            "actual_sha256": "3165c1480e2d4676b3a7f514c265cadec3b8b9686a788e3740f02e1c8873aa24",
+            "expected_sha256": "3165c1480e2d4676b3a7f514c265cadec3b8b9686a788e3740f02e1c8873aa24"
+          },
+          "docs/results/2026/11-17/solar-radiative-coordinated-registration.json": {
+            "actual_sha256": "0414d037bd327f60278a54079dc708251687b084727f492108cc388f7c11f9a4",
+            "expected_sha256": "0414d037bd327f60278a54079dc708251687b084727f492108cc388f7c11f9a4"
+          },
+          "docs/results/2026/11-17/solar-radiative-end.json": {
+            "actual_sha256": "bbea34f783e66661848b3bdcd14544d4716a80fdfdfe62eefe489c10c8aeaef4",
+            "expected_sha256": "bbea34f783e66661848b3bdcd14544d4716a80fdfdfe62eefe489c10c8aeaef4"
+          },
+          "docs/results/2026/11-17/solar-radiative-progress.md": {
+            "actual_sha256": "e0307a1311e571e7268f7477767c6ddc1918a70333bec82e81f7b0f672ebab6d",
+            "expected_sha256": "e0307a1311e571e7268f7477767c6ddc1918a70333bec82e81f7b0f672ebab6d"
+          },
+          "docs/results/2026/11-17/solar-radiative-selection.json": {
+            "actual_sha256": "c561756cd4ce6c4a8d6cb3e2cb7da97ceb62a4e0ee4cb6d4d1547fcb9354f010",
+            "expected_sha256": "c561756cd4ce6c4a8d6cb3e2cb7da97ceb62a4e0ee4cb6d4d1547fcb9354f010"
+          },
+          "docs/results/2026/11-17/solar-radiative-start.json": {
+            "actual_sha256": "d706fc80a5cf5179c0916e391e7780b7af5faac521c77347aedd3c21c7e32325",
+            "expected_sha256": "d706fc80a5cf5179c0916e391e7780b7af5faac521c77347aedd3c21c7e32325"
+          },
+          "docs/results/2026/11-17/solar-radiative-storage-gate.json": {
+            "actual_sha256": "0e0c20b0e26badf9f7ecfcc51bc83f38bae40cf9b7e082c260913dbf4dfd6249",
+            "expected_sha256": "0e0c20b0e26badf9f7ecfcc51bc83f38bae40cf9b7e082c260913dbf4dfd6249"
+          },
+          "research-workspace.json": {
+            "actual_sha256": "7943732c8c5cc4d559dedfad71e858178d752a286340638e3fe53be82ea6f716",
+            "expected_sha256": "7943732c8c5cc4d559dedfad71e858178d752a286340638e3fe53be82ea6f716"
+          },
+          "solar-capture/README.md": {
+            "actual_sha256": "8cdbdc98bbacdc6da3ccd2508f36dfa4c693e27966f93027d6b1e20bc1b772d9",
+            "expected_sha256": "8cdbdc98bbacdc6da3ccd2508f36dfa4c693e27966f93027d6b1e20bc1b772d9"
+          },
+          "solar-capture/docs/results/2026/11-17/radiative-pv-development-events.json": {
+            "actual_sha256": "85b17a7269fadbd479d09e7c7d3db305019e8122f964d153b962c43c99dcf7b6",
+            "expected_sha256": "85b17a7269fadbd479d09e7c7d3db305019e8122f964d153b962c43c99dcf7b6"
+          },
+          "solar-capture/docs/results/2026/11-17/radiative-pv-native-baseline.json": {
+            "actual_sha256": "319b3918a2c7da87a78f8065e919ecb6d1822e81fe13f70c50f3e1a0a8261693",
+            "expected_sha256": "319b3918a2c7da87a78f8065e919ecb6d1822e81fe13f70c50f3e1a0a8261693"
+          },
+          "solar-capture/docs/results/2026/11-17/radiative-transient-pv-v1-findings.md": {
+            "actual_sha256": "3dc38d9d38f890553f611b35afb5a700727541468a208bdd8f6af7ebe8e83b13",
+            "expected_sha256": "3dc38d9d38f890553f611b35afb5a700727541468a208bdd8f6af7ebe8e83b13"
+          },
+          "solar-capture/docs/results/2026/11-17/radiative-transient-pv-v1-verification.json": {
+            "actual_sha256": "b896b438d277329ec2f0139d9bd52d62b7823743e163a1f9e7f15d70515d0186",
+            "expected_sha256": "b896b438d277329ec2f0139d9bd52d62b7823743e163a1f9e7f15d70515d0186"
+          },
+          "solar-capture/successors/radiative-transient-pv-v1/README.md": {
+            "actual_sha256": "11e49ba98d7b1098fcbb1d35b52722b4a2dbd7488cda93495245a203a5591d49",
+            "expected_sha256": "11e49ba98d7b1098fcbb1d35b52722b4a2dbd7488cda93495245a203a5591d49"
+          },
+          "solar-capture/successors/radiative-transient-pv-v1/basecard.json": {
+            "actual_sha256": "17b25275970856989d08542f056fc62d3c206e870b5bc7ec5e149fc91a117eed",
+            "expected_sha256": "17b25275970856989d08542f056fc62d3c206e870b5bc7ec5e149fc91a117eed"
+          },
+          "solar-capture/successors/radiative-transient-pv-v1/freeze.json": {
+            "actual_sha256": "b2d18e21b077ec87ded3588b68eeb3668c4567e47042a6748225344668bcf98f",
+            "expected_sha256": "b2d18e21b077ec87ded3588b68eeb3668c4567e47042a6748225344668bcf98f"
+          },
+          "solar-capture/successors/radiative-transient-pv-v1/independent_check.py": {
+            "actual_sha256": "e2547b005e4cb4ce3e7b861e34441baa9c75603f315231a5753b5f0c8d93a49e",
+            "expected_sha256": "e2547b005e4cb4ce3e7b861e34441baa9c75603f315231a5753b5f0c8d93a49e"
+          },
+          "solar-capture/successors/radiative-transient-pv-v1/matrix.json": {
+            "actual_sha256": "05a7d4b3bdc4684855ffbee87079b2550358bf5aba6c7780f94a6e32fbdcbd5e",
+            "expected_sha256": "05a7d4b3bdc4684855ffbee87079b2550358bf5aba6c7780f94a6e32fbdcbd5e"
+          },
+          "solar-capture/successors/radiative-transient-pv-v1/protocol.json": {
+            "actual_sha256": "aec02aeb07e807772dc119df0786910f83a43dbceefbfc75e22e1f6d4a409364",
+            "expected_sha256": "aec02aeb07e807772dc119df0786910f83a43dbceefbfc75e22e1f6d4a409364"
+          },
+          "solar-capture/successors/radiative-transient-pv-v1/pv_thermal.py": {
+            "actual_sha256": "992f1ab5d938d841bcb320fb3d60d630defdaca98d3d2e2c71d50c3c8bff1e85",
+            "expected_sha256": "992f1ab5d938d841bcb320fb3d60d630defdaca98d3d2e2c71d50c3c8bff1e85"
+          },
+          "solar-capture/successors/radiative-transient-pv-v1/reference.md": {
+            "actual_sha256": "00cbf34b4661597c01bff54aaaee08515708dab6338c17eb410ae4a19204679e",
+            "expected_sha256": "00cbf34b4661597c01bff54aaaee08515708dab6338c17eb410ae4a19204679e"
+          },
+          "solar-capture/successors/radiative-transient-pv-v1/results/contract-validation.json": {
+            "actual_sha256": "9f607108d196664237b1f4f30716003c01bd78c8e925b20003638899f281a5a4",
+            "expected_sha256": "9f607108d196664237b1f4f30716003c01bd78c8e925b20003638899f281a5a4"
+          },
+          "solar-capture/successors/radiative-transient-pv-v1/results/contrast-audit.json": {
+            "actual_sha256": "1146d8627197f89f1fd1681cb4bf56b15e7fa988ad9a593b7f2ff461ddd29d30",
+            "expected_sha256": "1146d8627197f89f1fd1681cb4bf56b15e7fa988ad9a593b7f2ff461ddd29d30"
+          },
+          "solar-capture/successors/radiative-transient-pv-v1/results/independent.json": {
+            "actual_sha256": "78c7358bb3d7afefa8e91ab7f3d02ef4ee2a1a8f7a4296e18bac68a883a0be3d",
+            "expected_sha256": "78c7358bb3d7afefa8e91ab7f3d02ef4ee2a1a8f7a4296e18bac68a883a0be3d"
+          },
+          "solar-capture/successors/radiative-transient-pv-v1/results/numeric-summary.json": {
+            "actual_sha256": "4c9b4cf9a92c9f4f573eeabe1b3e0081ae2b11b8de6873fa173e03500786df0d",
+            "expected_sha256": "4c9b4cf9a92c9f4f573eeabe1b3e0081ae2b11b8de6873fa173e03500786df0d"
+          },
+          "solar-capture/successors/radiative-transient-pv-v1/results/refinement-failure.json": {
+            "actual_sha256": "bccbad8ef9798fc07b9a399af799eacbb0de9ab3f36c44c712e71936a02c9687",
+            "expected_sha256": "bccbad8ef9798fc07b9a399af799eacbb0de9ab3f36c44c712e71936a02c9687"
+          },
+          "solar-capture/successors/radiative-transient-pv-v1/results/replay.json": {
+            "actual_sha256": "5e0f1e723cf9c1511ec5c1d72d20209d9a81329fbac4bb706afe807744c18c0f",
+            "expected_sha256": "5e0f1e723cf9c1511ec5c1d72d20209d9a81329fbac4bb706afe807744c18c0f"
+          },
+          "solar-capture/successors/radiative-transient-pv-v1/results/study.artifact.json": {
+            "actual_sha256": "48f3b26a7f968a7f97d68f999a30193b895bcc7e33109e45b6ac4441b1500a4a",
+            "expected_sha256": "48f3b26a7f968a7f97d68f999a30193b895bcc7e33109e45b6ac4441b1500a4a"
+          },
+          "solar-capture/successors/radiative-transient-pv-v1/results/study.json": {
+            "actual_sha256": "8be5d7cd7344ae7d339fee4699698600a9a7d6646629ed44994d759413f202b9",
+            "expected_sha256": "8be5d7cd7344ae7d339fee4699698600a9a7d6646629ed44994d759413f202b9"
+          },
+          "solar-capture/successors/radiative-transient-pv-v1/study.py": {
+            "actual_sha256": "10755d9957eac68a774f5b79d7cf2b8e4091879ca2ba17c67c4867630657b2ea",
+            "expected_sha256": "10755d9957eac68a774f5b79d7cf2b8e4091879ca2ba17c67c4867630657b2ea"
+          },
+          "solar-capture/successors/radiative-transient-pv-v1/tests/test_pv_thermal.py": {
+            "actual_sha256": "d377f99515b1f2e698b510637adfa6213e21e91bfca87ff9e652ebc5743b4d8c",
+            "expected_sha256": "d377f99515b1f2e698b510637adfa6213e21e91bfca87ff9e652ebc5743b4d8c"
+          }
+        },
+        "mismatches": [],
+        "path": "docs/results/2026/11-17/solar-radiative-verification.json",
+        "sha256": "c316c8442f367451a69770a6b7e5edf4762faa758ca1258092e17efc3cd361df"
+      },
+      "schema": "radiative-pv-event-baseline/1.0.0",
+      "start_inventory": {
+        "command": [
+          "{package_prefix}/opt/python@3.14/bin/python3.14",
+          "-B",
+          "scripts/workspace.py",
+          "inventory",
+          "--root",
+          ".",
+          "--registry",
+          "research-workspace.json"
+        ],
+        "consistent": true,
+        "exit_code": 0,
+        "path": "docs/results/2026/11-17/solar-radiative-event-start.json",
+        "repositories": 24,
+        "sha256": "ab4a3445e0d452c72fb14ebc2a3471480397aec22d37d87f174a879b70950670",
+        "stderr": ""
+      },
+      "status": "PRESERVATION_AND_NATIVE_UNITS_PASS_PRIOR_GATE_FAILURE_RETAINED"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-17/radiative-pv-native-baseline.json",
+    "original_sha256": "319b3918a2c7da87a78f8065e919ecb6d1822e81fe13f70c50f3e1a0a8261693",
+    "content": {
+      "classification": "read-only pre-successor native verification; not new scientific study",
+      "command": [
+        "{python312}",
+        "-B",
+        "scripts/verify.py"
+      ],
+      "completed_at_utc": "2026-11-17T02:43:36.576724+00:00",
+      "cwd": "solar-capture",
+      "elapsed_s": 33.667431874986505,
+      "environment": {
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "PYTHONPATH": "src:.:../research-contracts/src"
+      },
+      "exit_code": 0,
+      "frozen_input_count": 12,
+      "new_experiments": 0,
+      "old_bindings_unchanged": true,
+      "old_file_bindings_after": {
+        "configs/designs.json": {
+          "bytes": 7535,
+          "mtime_ns": 1793477547882275969,
+          "sha256": "a88d103352f2b881f08156957dc58e4a9c2a16ab12ab33142accee7749ce1629"
+        },
+        "data/manifests/weather.json": {
+          "bytes": 840,
+          "mtime_ns": 1793477547882490972,
+          "sha256": "3041b7b65674561fa515670b34b0c5a5c3cffad582a6d5fac614a490f3bc02ac"
+        },
+        "docs/sources/package-provenance.json": {
+          "bytes": 1083,
+          "mtime_ns": 1793477286354194825,
+          "sha256": "9dd39dd09ec5d409c1c8770d55c48b29e13ccc521670e045a99e1978ed0aebd0"
+        },
+        "environment.json": {
+          "bytes": 294,
+          "mtime_ns": 1793477286247066653,
+          "sha256": "6bee51a1ed4e0eb9264b2ac9721bb661382ebc9cd2a3c09aa763da23bf6337cf"
+        },
+        "protocols/freeze.json": {
+          "bytes": 1376,
+          "mtime_ns": 1793477580125109317,
+          "sha256": "1f6c80751f293f97078aace790087df7a402fb9fbc5daea798fef7b331849d8a"
+        },
+        "protocols/study.json": {
+          "bytes": 1755,
+          "mtime_ns": 1793477547882398595,
+          "sha256": "e0e981235934b08b656d986d99548c7855bc666fe0a665064e7c0e1e03c8f134"
+        },
+        "results/contracts/baseline-result.json": {
+          "bytes": 1115,
+          "mtime_ns": 1793477840349805947,
+          "sha256": "0903c71c3432951fbace99dca567ea87c5952e97533a168008e02b6028070134"
+        },
+        "results/contracts/dataset.json": {
+          "bytes": 1659,
+          "mtime_ns": 1793477840349539443,
+          "sha256": "d4213acfdebb7d877c66017edfb1936f4123d19634e7fe2a006a68b8f039fbb1"
+        },
+        "results/contracts/experiment.json": {
+          "bytes": 6777,
+          "mtime_ns": 1793477840349713321,
+          "sha256": "1509d3f3cddab454c7113ebdcec4c085335a28fa374e39ca4c66ee315f15ef70"
+        },
+        "results/contracts/study-artifact.json": {
+          "bytes": 887,
+          "mtime_ns": 1793477840349123646,
+          "sha256": "26c01e12f33c7b8cf2a695088cf954bb7f49972a09c169daed75162cbd9fb015"
+        },
+        "results/contracts/tilt15-opt0-cool0-result.json": {
+          "bytes": 1179,
+          "mtime_ns": 1793477840349895573,
+          "sha256": "6188390c7c5df469e8d9ad89e711bef3c047be56db9cbb0bdf7b3af102dcdee0"
+        },
+        "results/contracts/tilt15-opt0-cool1-result.json": {
+          "bytes": 1180,
+          "mtime_ns": 1793477840350012241,
+          "sha256": "56cf9e845c76509ccfb445fe1c700d7f2178761565fabd32d17e9b3e88f0b6ab"
+        },
+        "results/contracts/tilt15-opt1-cool0-result.json": {
+          "bytes": 1177,
+          "mtime_ns": 1793477840350205202,
+          "sha256": "977923aa9c83c80b934ac08a093866fbd49341e6fc95ebbe701d6e86faf18fe6"
+        },
+        "results/contracts/tilt15-opt1-cool1-result.json": {
+          "bytes": 1177,
+          "mtime_ns": 1793477840350293328,
+          "sha256": "d116b73c6530f5def443798396b7fb4f94a2a30e3288dc3c54988cb9a1795576"
+        },
+        "results/contracts/tilt30-opt0-cool1-result.json": {
+          "bytes": 1179,
+          "mtime_ns": 1793477840350447206,
+          "sha256": "36511cb34256e47fbc5e23966e80493f690424fb23265159c5962b48c53f5eef"
+        },
+        "results/contracts/tilt30-opt1-cool0-result.json": {
+          "bytes": 1175,
+          "mtime_ns": 1793477840350603916,
+          "sha256": "597505059924c8450471b5555caff0d90876934a6daa1054e967fd6dfd53c5e8"
+        },
+        "results/contracts/tilt30-opt1-cool1-result.json": {
+          "bytes": 1175,
+          "mtime_ns": 1793477840350748501,
+          "sha256": "ad3407a8176297fd8263fc812bab2e1e7e7ac1e47fe055c91c5ead592b5a124b"
+        },
+        "results/contracts/tilt45-opt0-cool0-result.json": {
+          "bytes": 1178,
+          "mtime_ns": 1793477840350869045,
+          "sha256": "3932cc56f40ae89aeb5f1c0ae15fad2c049a634c53c8385db5ba6cff1ba3be6c"
+        },
+        "results/contracts/tilt45-opt0-cool1-result.json": {
+          "bytes": 1179,
+          "mtime_ns": 1793477840350958546,
+          "sha256": "295c575db697279fcb72bc41f4550b0a20acf9425c4634dffede0ef27ec9c1db"
+        },
+        "results/contracts/tilt45-opt1-cool0-result.json": {
+          "bytes": 1176,
+          "mtime_ns": 1793477840351043672,
+          "sha256": "37658fe73cc04e47ac4ae0cb4d6ad3e3d9ec5f0706625c7583eb54f9627aac45"
+        },
+        "results/contracts/tilt45-opt1-cool1-result.json": {
+          "bytes": 1175,
+          "mtime_ns": 1793477840351133298,
+          "sha256": "f64d02f4b60e68ee2cbc3a31676e561625b6a51f5f9660e36b627f452cb5635e"
+        },
+        "results/contracts/trace-artifact.json": {
+          "bytes": 860,
+          "mtime_ns": 1793477840349362858,
+          "sha256": "557d21c7e192d5853dc8603c134671aab54dd66a6fe41ddac97f259c9977ba3d"
+        },
+        "results/contracts/weather-artifact.json": {
+          "bytes": 904,
+          "mtime_ns": 1793477840349011853,
+          "sha256": "15eacc9a72297082e65b1a28a3601bc964d270b2ad365ef41f9173408fe04f4b"
+        },
+        "results/contracts/weather-index.json": {
+          "bytes": 1824,
+          "mtime_ns": 1793477840348893143,
+          "sha256": "f813aeed77918007f0c9319f452ea4de3c91adc957359224a54fa179b4db155b"
+        },
+        "results/main/study.json": {
+          "bytes": 228773,
+          "mtime_ns": 1793477615269749433,
+          "sha256": "3d013fa71b4d575acc896084db1916fc29ec74a5b8dedffc383aa397f829b384"
+        },
+        "results/pilot/study.json": {
+          "bytes": 38875,
+          "mtime_ns": 1793477548182779532,
+          "sha256": "743bb3dbd9276385390637f720cf12581aa60206c226360dbd09195e6906c470"
+        },
+        "scripts/__init__.py": {
+          "bytes": 0,
+          "mtime_ns": 1793477498335018805,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "scripts/study.py": {
+          "bytes": 6783,
+          "mtime_ns": 1793477579917441022,
+          "sha256": "bd4aeca572e2cee1d330b181b579975e47d463833e90b3741e5a987743028f69"
+        },
+        "src/solar_capture/__init__.py": {
+          "bytes": 276,
+          "mtime_ns": 1793477367667867953,
+          "sha256": "61dbe26383a1ffdf8ed0d310e4c39aa489038414762b6ed11647c75b2756563e"
+        },
+        "src/solar_capture/__main__.py": {
+          "bytes": 48,
+          "mtime_ns": 1793477444842156657,
+          "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d"
+        },
+        "src/solar_capture/cli.py": {
+          "bytes": 2239,
+          "mtime_ns": 1793477444823807449,
+          "sha256": "e1108d308a10583c9af1e429e7a351d7554318a5a5e0ef97ac9becf88e00eaa7"
+        },
+        "src/solar_capture/comparison.py": {
+          "bytes": 4989,
+          "mtime_ns": 1793477367837201266,
+          "sha256": "3bd0dc957e926522dcca88deb00bfad2cccf24148db5c78f38e0d751c75c23c1"
+        },
+        "src/solar_capture/fixtures.py": {
+          "bytes": 4927,
+          "mtime_ns": 1793477444803237542,
+          "sha256": "ca1c167866cdbaf9a1d08ec09587f663f355746d14b182a9dad05009d7e649e4"
+        },
+        "src/solar_capture/model.py": {
+          "bytes": 11471,
+          "mtime_ns": 1793477367736174303,
+          "sha256": "0424715e191fb96f4ee735e61175d084614fbad916dccd524c4b5d97e70de92d"
+        }
+      },
+      "old_file_bindings_before": {
+        "configs/designs.json": {
+          "bytes": 7535,
+          "mtime_ns": 1793477547882275969,
+          "sha256": "a88d103352f2b881f08156957dc58e4a9c2a16ab12ab33142accee7749ce1629"
+        },
+        "data/manifests/weather.json": {
+          "bytes": 840,
+          "mtime_ns": 1793477547882490972,
+          "sha256": "3041b7b65674561fa515670b34b0c5a5c3cffad582a6d5fac614a490f3bc02ac"
+        },
+        "docs/sources/package-provenance.json": {
+          "bytes": 1083,
+          "mtime_ns": 1793477286354194825,
+          "sha256": "9dd39dd09ec5d409c1c8770d55c48b29e13ccc521670e045a99e1978ed0aebd0"
+        },
+        "environment.json": {
+          "bytes": 294,
+          "mtime_ns": 1793477286247066653,
+          "sha256": "6bee51a1ed4e0eb9264b2ac9721bb661382ebc9cd2a3c09aa763da23bf6337cf"
+        },
+        "protocols/freeze.json": {
+          "bytes": 1376,
+          "mtime_ns": 1793477580125109317,
+          "sha256": "1f6c80751f293f97078aace790087df7a402fb9fbc5daea798fef7b331849d8a"
+        },
+        "protocols/study.json": {
+          "bytes": 1755,
+          "mtime_ns": 1793477547882398595,
+          "sha256": "e0e981235934b08b656d986d99548c7855bc666fe0a665064e7c0e1e03c8f134"
+        },
+        "results/contracts/baseline-result.json": {
+          "bytes": 1115,
+          "mtime_ns": 1793477840349805947,
+          "sha256": "0903c71c3432951fbace99dca567ea87c5952e97533a168008e02b6028070134"
+        },
+        "results/contracts/dataset.json": {
+          "bytes": 1659,
+          "mtime_ns": 1793477840349539443,
+          "sha256": "d4213acfdebb7d877c66017edfb1936f4123d19634e7fe2a006a68b8f039fbb1"
+        },
+        "results/contracts/experiment.json": {
+          "bytes": 6777,
+          "mtime_ns": 1793477840349713321,
+          "sha256": "1509d3f3cddab454c7113ebdcec4c085335a28fa374e39ca4c66ee315f15ef70"
+        },
+        "results/contracts/study-artifact.json": {
+          "bytes": 887,
+          "mtime_ns": 1793477840349123646,
+          "sha256": "26c01e12f33c7b8cf2a695088cf954bb7f49972a09c169daed75162cbd9fb015"
+        },
+        "results/contracts/tilt15-opt0-cool0-result.json": {
+          "bytes": 1179,
+          "mtime_ns": 1793477840349895573,
+          "sha256": "6188390c7c5df469e8d9ad89e711bef3c047be56db9cbb0bdf7b3af102dcdee0"
+        },
+        "results/contracts/tilt15-opt0-cool1-result.json": {
+          "bytes": 1180,
+          "mtime_ns": 1793477840350012241,
+          "sha256": "56cf9e845c76509ccfb445fe1c700d7f2178761565fabd32d17e9b3e88f0b6ab"
+        },
+        "results/contracts/tilt15-opt1-cool0-result.json": {
+          "bytes": 1177,
+          "mtime_ns": 1793477840350205202,
+          "sha256": "977923aa9c83c80b934ac08a093866fbd49341e6fc95ebbe701d6e86faf18fe6"
+        },
+        "results/contracts/tilt15-opt1-cool1-result.json": {
+          "bytes": 1177,
+          "mtime_ns": 1793477840350293328,
+          "sha256": "d116b73c6530f5def443798396b7fb4f94a2a30e3288dc3c54988cb9a1795576"
+        },
+        "results/contracts/tilt30-opt0-cool1-result.json": {
+          "bytes": 1179,
+          "mtime_ns": 1793477840350447206,
+          "sha256": "36511cb34256e47fbc5e23966e80493f690424fb23265159c5962b48c53f5eef"
+        },
+        "results/contracts/tilt30-opt1-cool0-result.json": {
+          "bytes": 1175,
+          "mtime_ns": 1793477840350603916,
+          "sha256": "597505059924c8450471b5555caff0d90876934a6daa1054e967fd6dfd53c5e8"
+        },
+        "results/contracts/tilt30-opt1-cool1-result.json": {
+          "bytes": 1175,
+          "mtime_ns": 1793477840350748501,
+          "sha256": "ad3407a8176297fd8263fc812bab2e1e7e7ac1e47fe055c91c5ead592b5a124b"
+        },
+        "results/contracts/tilt45-opt0-cool0-result.json": {
+          "bytes": 1178,
+          "mtime_ns": 1793477840350869045,
+          "sha256": "3932cc56f40ae89aeb5f1c0ae15fad2c049a634c53c8385db5ba6cff1ba3be6c"
+        },
+        "results/contracts/tilt45-opt0-cool1-result.json": {
+          "bytes": 1179,
+          "mtime_ns": 1793477840350958546,
+          "sha256": "295c575db697279fcb72bc41f4550b0a20acf9425c4634dffede0ef27ec9c1db"
+        },
+        "results/contracts/tilt45-opt1-cool0-result.json": {
+          "bytes": 1176,
+          "mtime_ns": 1793477840351043672,
+          "sha256": "37658fe73cc04e47ac4ae0cb4d6ad3e3d9ec5f0706625c7583eb54f9627aac45"
+        },
+        "results/contracts/tilt45-opt1-cool1-result.json": {
+          "bytes": 1175,
+          "mtime_ns": 1793477840351133298,
+          "sha256": "f64d02f4b60e68ee2cbc3a31676e561625b6a51f5f9660e36b627f452cb5635e"
+        },
+        "results/contracts/trace-artifact.json": {
+          "bytes": 860,
+          "mtime_ns": 1793477840349362858,
+          "sha256": "557d21c7e192d5853dc8603c134671aab54dd66a6fe41ddac97f259c9977ba3d"
+        },
+        "results/contracts/weather-artifact.json": {
+          "bytes": 904,
+          "mtime_ns": 1793477840349011853,
+          "sha256": "15eacc9a72297082e65b1a28a3601bc964d270b2ad365ef41f9173408fe04f4b"
+        },
+        "results/contracts/weather-index.json": {
+          "bytes": 1824,
+          "mtime_ns": 1793477840348893143,
+          "sha256": "f813aeed77918007f0c9319f452ea4de3c91adc957359224a54fa179b4db155b"
+        },
+        "results/main/study.json": {
+          "bytes": 228773,
+          "mtime_ns": 1793477615269749433,
+          "sha256": "3d013fa71b4d575acc896084db1916fc29ec74a5b8dedffc383aa397f829b384"
+        },
+        "results/pilot/study.json": {
+          "bytes": 38875,
+          "mtime_ns": 1793477548182779532,
+          "sha256": "743bb3dbd9276385390637f720cf12581aa60206c226360dbd09195e6906c470"
+        },
+        "scripts/__init__.py": {
+          "bytes": 0,
+          "mtime_ns": 1793477498335018805,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "scripts/study.py": {
+          "bytes": 6783,
+          "mtime_ns": 1793477579917441022,
+          "sha256": "bd4aeca572e2cee1d330b181b579975e47d463833e90b3741e5a987743028f69"
+        },
+        "src/solar_capture/__init__.py": {
+          "bytes": 276,
+          "mtime_ns": 1793477367667867953,
+          "sha256": "61dbe26383a1ffdf8ed0d310e4c39aa489038414762b6ed11647c75b2756563e"
+        },
+        "src/solar_capture/__main__.py": {
+          "bytes": 48,
+          "mtime_ns": 1793477444842156657,
+          "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d"
+        },
+        "src/solar_capture/cli.py": {
+          "bytes": 2239,
+          "mtime_ns": 1793477444823807449,
+          "sha256": "e1108d308a10583c9af1e429e7a351d7554318a5a5e0ef97ac9becf88e00eaa7"
+        },
+        "src/solar_capture/comparison.py": {
+          "bytes": 4989,
+          "mtime_ns": 1793477367837201266,
+          "sha256": "3bd0dc957e926522dcca88deb00bfad2cccf24148db5c78f38e0d751c75c23c1"
+        },
+        "src/solar_capture/fixtures.py": {
+          "bytes": 4927,
+          "mtime_ns": 1793477444803237542,
+          "sha256": "ca1c167866cdbaf9a1d08ec09587f663f355746d14b182a9dad05009d7e649e4"
+        },
+        "src/solar_capture/model.py": {
+          "bytes": 11471,
+          "mtime_ns": 1793477367736174303,
+          "sha256": "0424715e191fb96f4ee735e61175d084614fbad916dccd524c4b5d97e70de92d"
+        }
+      },
+      "schema_version": "radiative-pv-native-baseline/1.0.0",
+      "source_export_or_install_performed": false,
+      "started_at_utc": "2026-11-17T02:43:02.908768+00:00",
+      "status": "PASS",
+      "stderr": "....................\n----------------------------------------------------------------------\nRan 20 tests in 0.075s\n\nOK\n",
+      "stdout": "{\"CLI\": \"PASS\", \"annual_traces_independently_integrated\": 18, \"counts\": {\"cold-windy\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"cool-clean\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"high-albedo\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"holdout\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 60}, \"hot-lossy\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"hot-still\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"irradiance-extreme\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"low-albedo\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"missing-week\": {\"failed\": 0, \"incomplete\": 10, \"infeasible\": 0, \"valid\": 0}, \"optical-only\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"outage\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"pilot\": {\"failed\": 0, \"incomplete\": 36, \"infeasible\": 0, \"valid\": 0}, \"search\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 48}, \"soiled-shaded\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}}, \"empirical_validation\": false, \"fnd01_envelopes\": 17, \"fresh_installation\": false, \"human_review\": false, \"max_normalized_integration_discrepancy\": 0.0, \"provider_calls\": 0, \"python\": \"3.12.14\", \"scheduled_rows_replayed\": 254, \"spend_EUR\": 0, \"status\": \"PASS\", \"table_and_figure\": \"PASS\", \"tamper_rejection\": \"PASS\", \"unit_tests\": 20}\n",
+      "verification_summary": {
+        "CLI": "PASS",
+        "annual_traces_independently_integrated": 18,
+        "counts": {
+          "cold-windy": {
+            "failed": 0,
+            "incomplete": 0,
+            "infeasible": 0,
+            "valid": 10
+          },
+          "cool-clean": {
+            "failed": 0,
+            "incomplete": 0,
+            "infeasible": 0,
+            "valid": 10
+          },
+          "high-albedo": {
+            "failed": 0,
+            "incomplete": 0,
+            "infeasible": 0,
+            "valid": 10
+          },
+          "holdout": {
+            "failed": 0,
+            "incomplete": 0,
+            "infeasible": 0,
+            "valid": 60
+          },
+          "hot-lossy": {
+            "failed": 0,
+            "incomplete": 0,
+            "infeasible": 0,
+            "valid": 10
+          },
+          "hot-still": {
+            "failed": 0,
+            "incomplete": 0,
+            "infeasible": 0,
+            "valid": 10
+          },
+          "irradiance-extreme": {
+            "failed": 0,
+            "incomplete": 0,
+            "infeasible": 0,
+            "valid": 10
+          },
+          "low-albedo": {
+            "failed": 0,
+            "incomplete": 0,
+            "infeasible": 0,
+            "valid": 10
+          },
+          "missing-week": {
+            "failed": 0,
+            "incomplete": 10,
+            "infeasible": 0,
+            "valid": 0
+          },
+          "optical-only": {
+            "failed": 0,
+            "incomplete": 0,
+            "infeasible": 0,
+            "valid": 10
+          },
+          "outage": {
+            "failed": 0,
+            "incomplete": 0,
+            "infeasible": 0,
+            "valid": 10
+          },
+          "pilot": {
+            "failed": 0,
+            "incomplete": 36,
+            "infeasible": 0,
+            "valid": 0
+          },
+          "search": {
+            "failed": 0,
+            "incomplete": 0,
+            "infeasible": 0,
+            "valid": 48
+          },
+          "soiled-shaded": {
+            "failed": 0,
+            "incomplete": 0,
+            "infeasible": 0,
+            "valid": 10
+          }
+        },
+        "empirical_validation": false,
+        "fnd01_envelopes": 17,
+        "fresh_installation": false,
+        "human_review": false,
+        "max_normalized_integration_discrepancy": 0.0,
+        "provider_calls": 0,
+        "python": "3.12.14",
+        "scheduled_rows_replayed": 254,
+        "spend_EUR": 0,
+        "status": "PASS",
+        "table_and_figure": "PASS",
+        "tamper_rejection": "PASS",
+        "unit_tests": 20
+      }
+    }
+  }
+]

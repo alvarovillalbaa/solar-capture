@@ -1,0 +1,229 @@
+[
+  {
+    "source": "successors/poa-mean-bridge-v1/results/transfer-plan.json",
+    "original_sha256": "5079c79fea20675e2b6339d06ee313e168c925e130f150deef57f361ba58078f",
+    "content": {
+      "freeze_sha256": "8277a48f4c2fc6da500c80462cfdac1c99263f42c183bfa184aca07f41357f0a",
+      "rows": [
+        {
+          "command": [
+            "curl",
+            "-LsS",
+            "--max-redirs",
+            "0",
+            "--retry",
+            "0",
+            "--max-time",
+            "45",
+            "--max-filesize",
+            "4194304",
+            "--proto",
+            "=https",
+            "--proto-redir",
+            "=https",
+            "--header",
+            "Accept: application/json",
+            "--dump-header",
+            "{tmp}/en01-poa-mean-xo5t1m2g/madrid.headers",
+            "--output",
+            "{tmp}/en01-poa-mean-xo5t1m2g/madrid.body",
+            "--stderr",
+            "{tmp}/en01-poa-mean-xo5t1m2g/madrid.stderr",
+            "https://re.jrc.ec.europa.eu/api/v5_3/seriescalc?angle=30&aspect=0&browser=0&components=1&endyear=2023&lat=40.417&lon=-3.704&optimalangles=0&optimalinclination=0&outputformat=json&pvcalculation=0&raddatabase=PVGIS-ERA5&startyear=2021&trackingtype=0&usehorizon=0"
+          ],
+          "site_id": "madrid"
+        },
+        {
+          "command": [
+            "curl",
+            "-LsS",
+            "--max-redirs",
+            "0",
+            "--retry",
+            "0",
+            "--max-time",
+            "45",
+            "--max-filesize",
+            "4194304",
+            "--proto",
+            "=https",
+            "--proto-redir",
+            "=https",
+            "--header",
+            "Accept: application/json",
+            "--dump-header",
+            "{tmp}/en01-poa-mean-xo5t1m2g/hamburg.headers",
+            "--output",
+            "{tmp}/en01-poa-mean-xo5t1m2g/hamburg.body",
+            "--stderr",
+            "{tmp}/en01-poa-mean-xo5t1m2g/hamburg.stderr",
+            "https://re.jrc.ec.europa.eu/api/v5_3/seriescalc?angle=30&aspect=0&browser=0&components=1&endyear=2023&lat=53.551&lon=9.994&optimalangles=0&optimalinclination=0&outputformat=json&pvcalculation=0&raddatabase=PVGIS-ERA5&startyear=2021&trackingtype=0&usehorizon=0"
+          ],
+          "site_id": "hamburg"
+        },
+        {
+          "command": [
+            "curl",
+            "-LsS",
+            "--max-redirs",
+            "0",
+            "--retry",
+            "0",
+            "--max-time",
+            "45",
+            "--max-filesize",
+            "4194304",
+            "--proto",
+            "=https",
+            "--proto-redir",
+            "=https",
+            "--header",
+            "Accept: application/json",
+            "--dump-header",
+            "{tmp}/en01-poa-mean-xo5t1m2g/athens.headers",
+            "--output",
+            "{tmp}/en01-poa-mean-xo5t1m2g/athens.body",
+            "--stderr",
+            "{tmp}/en01-poa-mean-xo5t1m2g/athens.stderr",
+            "https://re.jrc.ec.europa.eu/api/v5_3/seriescalc?angle=30&aspect=0&browser=0&components=1&endyear=2023&lat=37.984&lon=23.728&optimalangles=0&optimalinclination=0&outputformat=json&pvcalculation=0&raddatabase=PVGIS-ERA5&startyear=2021&trackingtype=0&usehorizon=0"
+          ],
+          "site_id": "athens"
+        }
+      ],
+      "temporary_folder": "{tmp}/en01-poa-mean-xo5t1m2g",
+      "version": "en01/poa-mean-bridge/1.0.0"
+    }
+  },
+  {
+    "source": "successors/pvgis-curl-transport-v1.0.1/results/plan.json",
+    "original_sha256": "17f33d7279db936ad0d3e704a3908d692be376576be1991b9bbe889ca81cfb9c",
+    "content": {
+      "core_freeze_sha256": "e5e7d6540e9fde6869bf650b04d2fd569bfbb30020bfb65b92194efd209a9e9a",
+      "rows": [
+        {
+          "command": [
+            "/usr/bin/curl",
+            "-LsS",
+            "--max-redirs",
+            "0",
+            "--retry",
+            "0",
+            "--max-time",
+            "45",
+            "--max-filesize",
+            "4194304",
+            "--proto",
+            "=https",
+            "--proto-redir",
+            "=https",
+            "--header",
+            "Accept: application/json",
+            "--dump-header",
+            "{tmp}/en01-pvgis-v101-xxikse7w/madrid.headers",
+            "--output",
+            "{tmp}/en01-pvgis-v101-xxikse7w/madrid.body",
+            "--stderr",
+            "{tmp}/en01-pvgis-v101-xxikse7w/madrid.stderr",
+            "https://re.jrc.ec.europa.eu/api/v5_3/seriescalc?angle=0&aspect=0&browser=0&components=1&endyear=2023&lat=40.417&lon=-3.704&optimalangles=0&optimalinclination=0&outputformat=json&pvcalculation=0&raddatabase=PVGIS-ERA5&startyear=2021&trackingtype=0&usehorizon=0"
+          ],
+          "site_id": "madrid"
+        },
+        {
+          "command": [
+            "/usr/bin/curl",
+            "-LsS",
+            "--max-redirs",
+            "0",
+            "--retry",
+            "0",
+            "--max-time",
+            "45",
+            "--max-filesize",
+            "4194304",
+            "--proto",
+            "=https",
+            "--proto-redir",
+            "=https",
+            "--header",
+            "Accept: application/json",
+            "--dump-header",
+            "{tmp}/en01-pvgis-v101-xxikse7w/hamburg.headers",
+            "--output",
+            "{tmp}/en01-pvgis-v101-xxikse7w/hamburg.body",
+            "--stderr",
+            "{tmp}/en01-pvgis-v101-xxikse7w/hamburg.stderr",
+            "https://re.jrc.ec.europa.eu/api/v5_3/seriescalc?angle=0&aspect=0&browser=0&components=1&endyear=2023&lat=53.551&lon=9.994&optimalangles=0&optimalinclination=0&outputformat=json&pvcalculation=0&raddatabase=PVGIS-ERA5&startyear=2021&trackingtype=0&usehorizon=0"
+          ],
+          "site_id": "hamburg"
+        },
+        {
+          "command": [
+            "/usr/bin/curl",
+            "-LsS",
+            "--max-redirs",
+            "0",
+            "--retry",
+            "0",
+            "--max-time",
+            "45",
+            "--max-filesize",
+            "4194304",
+            "--proto",
+            "=https",
+            "--proto-redir",
+            "=https",
+            "--header",
+            "Accept: application/json",
+            "--dump-header",
+            "{tmp}/en01-pvgis-v101-xxikse7w/athens.headers",
+            "--output",
+            "{tmp}/en01-pvgis-v101-xxikse7w/athens.body",
+            "--stderr",
+            "{tmp}/en01-pvgis-v101-xxikse7w/athens.stderr",
+            "https://re.jrc.ec.europa.eu/api/v5_3/seriescalc?angle=0&aspect=0&browser=0&components=1&endyear=2023&lat=37.984&lon=23.728&optimalangles=0&optimalinclination=0&outputformat=json&pvcalculation=0&raddatabase=PVGIS-ERA5&startyear=2021&trackingtype=0&usehorizon=0"
+          ],
+          "site_id": "athens"
+        }
+      ],
+      "temporary_folder": "{tmp}/en01-pvgis-v101-xxikse7w",
+      "transport_freeze_sha256": "cca0c89ae9f1947317392a073ae03f599b982a76b4ac4f6efaa73d635918e14b",
+      "version": "en01/pvgis-curl-transport/1.0.1"
+    }
+  },
+  {
+    "source": "successors/pvgis-weather-intake-v1.0.2/results/plan.json",
+    "original_sha256": "823873e7198de6f4f2fb2bf7d020a7a664d720162256c6aed374ed17f551af41",
+    "content": {
+      "command": [
+        "curl",
+        "-LsS",
+        "--max-redirs",
+        "0",
+        "--retry",
+        "0",
+        "--max-time",
+        "45",
+        "--max-filesize",
+        "4194304",
+        "--proto",
+        "=https",
+        "--proto-redir",
+        "=https",
+        "--header",
+        "Accept: application/json",
+        "--dump-header",
+        "{tmp}/en01-pvgis-v102-k2sol12n/madrid.headers",
+        "--output",
+        "{tmp}/en01-pvgis-v102-k2sol12n/madrid.body",
+        "--stderr",
+        "{tmp}/en01-pvgis-v102-k2sol12n/madrid.stderr",
+        "https://re.jrc.ec.europa.eu/api/v5_3/seriescalc?angle=0&aspect=0&browser=0&components=1&endyear=2023&lat=40.417&lon=-3.704&optimalangles=0&optimalinclination=0&outputformat=json&pvcalculation=0&raddatabase=PVGIS-ERA5&startyear=2021&trackingtype=0&usehorizon=0"
+      ],
+      "freeze_sha256": "0bc02705bde5e66421cb4123bda99919951917c2fb220fb09ef02968c3e36113",
+      "prior_GET_attempts_preserved": 3,
+      "registered_new_GETs": 1,
+      "temporary_folder": "{tmp}/en01-pvgis-v102-k2sol12n",
+      "version": "en01/pvgis-weather-intake/1.0.2"
+    }
+  }
+]
