@@ -1,0 +1,9 @@
+{
+  "study": "en01/pv-export-summary-bounds/1.0.0",
+  "parent_receipt_sha256": "c58c5453ad44b234d5270631f9f031f2e2cdb47ddd9823fd4fd72d35311f0bc8",
+  "modeled_maximum_W": 4620,
+  "histogram_band_widths_W": [1024, 512, 256],
+  "summary_order": ["mean", "attained_extrema", "bands_1024", "bands_512", "bands_256"],
+  "primary_cap_W": 2100,
+  "scope": "All retained quarter-hours of the parent summer cohort. Exact integer milliwatt profiles with independently variable blocks and same support. Flat-generation clipping under declared summaries and continuous nonnegative cap."
+}

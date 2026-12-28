@@ -1,0 +1,14 @@
+{
+  "schema_version": "two-node-pv-source-review/1.0.0",
+  "reviewed_on": "2026-11-18",
+  "source_url": "https://pvpmc.sandia.gov/modeling-guide/2-dc-module-iv/cell-temperature/sandia-cell-temperature-model/",
+  "source_type": "Official Sandia PVPMC HTML guide,opened directly",
+  "supports": "The guide distinguishes cell and module temperatures with an irradiance-scaled temperature-difference parameter.",
+  "use_here": "Motivation to distinguish temperature quantities only;the new two-node ODE is authored.",
+  "numeric_parameters_or_observations_imported": 0,
+  "Sandia_model_reproduced": false,
+  "raw_HTML_downloaded_or_hash_claimed": false,
+  "fitted_layer_or_sensor_mapping_claimed": false
+}
+
+

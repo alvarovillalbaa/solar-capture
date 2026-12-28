@@ -1,0 +1,80 @@
+{
+  "study": "en01/pv-cyprus-scale-drift/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "8e1b4f6cc768481d08cbdc6f0181aa15e49751fd35ab611b6dfaf71819c25fed",
+  "source": {
+    "doi": "10.5281/zenodo.15779578",
+    "license": "CC BY 4.0",
+    "publisher_csv_sha256": "19db4546dfd20e2ce6e43ddefac42efff1be8ac8d0b85e8519e337223eb7493a",
+    "weather_admission_receipt_sha256": "51b00e1d66c0e36c291c2aca29c40a1bdc1dddb63437b697f229b3f86539a4d6",
+    "prior_dc_residual_receipt_sha256": "7a3bc5700f5253e28ccd4c6a2abee1ea833d7bcb4337a805e8a486077e6f6929",
+    "source_rows": 35136,
+    "source_label_cadence_s": 900,
+    "scored_links": {"2015-07": 1306, "2015-08": 1246},
+    "unsupported_links": 0,
+    "cohort_days": 62
+  },
+  "primary": {
+    "offset_halfwidths": {"power_W": 10, "poa_W_m2": 20, "temperature_K": 1},
+    "substantial_ratio_change": "1/20",
+    "inherited_temperature_coefficient_per_K": "-0.0037",
+    "broader_temperature_coefficient_per_K": ["-0.006", "-0.002"],
+    "independent_offsets_and_inherited_gamma": {
+      "Pdc": {"increases": 20, "decreases": 0, "constant_scale_incompatible": 21},
+      "Vdc_times_Idc": {"increases": 19, "decreases": 0, "constant_scale_incompatible": 21},
+      "both_confirm_same_direction": 19
+    },
+    "independent_offsets_and_broader_gamma_both_channels": {
+      "increases": 18,
+      "decreases": 0,
+      "ending_archive_clock": "17:00:00",
+      "august_links_at_ending_clock": 29,
+      "july_links_at_ending_clock": 31
+    },
+    "daily_relaxation": {
+      "same_days_in_both_channels_excluding_constant_scale": 56,
+      "same_days_in_both_channels_forced_above_5_percent_span": 40
+    },
+    "exploratory_linear_light_alternative": {
+      "same_18_confirmed_increases": true,
+      "method_pinned_after_main_result": true,
+      "cohort_links": 2552,
+      "independent_decimal_classifications": 5104
+    }
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "independent_exact_link_endpoints": 51040,
+    "independent_critical_drift_brackets_or_dispositions": 5104,
+    "independent_exact_daily_channel_spreads": 124,
+    "focused_unit_tests_per_python": 5,
+    "linear_light_byte_exact_replay_python": "3.11.16",
+    "native_unit_tests": 20,
+    "native_synthetic_replayed_outcomes": 254,
+    "native_independent_annual_integrals": 18,
+    "native_fnd01_envelopes": 17,
+    "native_maximum_normalized_integration_discrepancy": 0.0,
+    "native_verifier_python": "3.11.8",
+    "gitless": {
+      "replay_python": "3.11.16",
+      "audit_python": "3.12.14",
+      "files": 28,
+      "logical_bytes": 7266987,
+      "sha256_manifest_sha256": "63312841d118eee306ce18464303e245807225ec95cebfa1fc0266c85defc5e2",
+      "source_and_staged_hashes_agree": true,
+      "byte_identical_main_replay": true,
+      "denial_probes": ["socket creation", "DNS", "original checkout read", "file write", "directory creation"],
+      "tamper_refusals": ["wrong freeze pin", "changed publisher CSV", "changed first attempt marker", "false ratio endpoint"]
+    },
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/pv-cyprus-scale-drift-v1/freeze.json": "8e1b4f6cc768481d08cbdc6f0181aa15e49751fd35ab611b6dfaf71819c25fed",
+    "successors/pv-cyprus-scale-drift-v1/results/first-attempt.json": "e28cdedc6b923668c6afd1ed666531c09c8e45e29e90eb40167018ee030b5d03",
+    "successors/pv-cyprus-scale-drift-v1/results/study.json": "58068c797ad6cff452a01ba761281ad7d7027850447267a677e3b8707c433efb",
+    "successors/pv-cyprus-scale-drift-v1/linear_light.py": "34b6fb9fd0dcd7ad52f7547f1613267cc0d59df5cf16a148ec98e119d170999d",
+    "successors/pv-cyprus-scale-drift-v1/results/linear-light.json": "c0f74f3e54cee37de1a15a847ab85af76b90de7307fb45bd02a22efe9fa0c572",
+    "docs/results/2026/11-26/pv-cyprus-scale-drift-findings.md": "fcb1ec526401319da9a9f60e5c2603f80559173dc3861563f0ad110fe91c424e"
+  },
+  "scope": "Exact retrospective ratio bounds and daily necessary spread for a modeled response on one installation. Time concentration and linear-light sensitivity use the same archive. Calibration, synchronization, physical cause and actual energy losses remain unverified."
+}

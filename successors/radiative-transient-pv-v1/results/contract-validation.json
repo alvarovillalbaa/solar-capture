@@ -1,0 +1,15 @@
+{
+  "artifact_sha256": "48f3b26a7f968a7f97d68f999a30193b895bcc7e33109e45b6ac4441b1500a4a",
+  "existing_environment_read_only": true,
+  "fresh_installation": false,
+  "generic_FND_is_physical_or_numerical_acceptance": false,
+  "new_artifact_envelopes": 1,
+  "primary_refinement_failure_retained": true,
+  "scientific_numerical_acceptance": false,
+  "status": "PASS_ENVELOPE_INTEGRITY_ONLY",
+  "tamper_refusals": [
+    "wrong_digest",
+    "traversal",
+    "missing_file"
+  ]
+}

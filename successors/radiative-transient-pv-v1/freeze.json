@@ -1,0 +1,35 @@
+{
+  "created_at": "2026-11-17T03:01:12.303673+00:00",
+  "files": {
+    "README.md": "11e49ba98d7b1098fcbb1d35b52722b4a2dbd7488cda93495245a203a5591d49",
+    "basecard.json": "17b25275970856989d08542f056fc62d3c206e870b5bc7ec5e149fc91a117eed",
+    "independent_check.py": "e2547b005e4cb4ce3e7b861e34441baa9c75603f315231a5753b5f0c8d93a49e",
+    "matrix.json": "05a7d4b3bdc4684855ffbee87079b2550358bf5aba6c7780f94a6e32fbdcbd5e",
+    "protocol.json": "aec02aeb07e807772dc119df0786910f83a43dbceefbfc75e22e1f6d4a409364",
+    "pv_thermal.py": "992f1ab5d938d841bcb320fb3d60d630defdaca98d3d2e2c71d50c3c8bff1e85",
+    "reference.md": "00cbf34b4661597c01bff54aaaee08515708dab6338c17eb410ae4a19204679e",
+    "study.py": "10755d9957eac68a774f5b79d7cf2b8e4091879ca2ba17c67c4867630657b2ea",
+    "tests/test_pv_thermal.py": "d377f99515b1f2e698b510637adfa6213e21e91bfca87ff9e652ebc5743b4d8c"
+  },
+  "first_main_result_absent": true,
+  "physical_measurement_datasets": 0,
+  "prefreeze_evidence": {
+    "core_authored_crossruntime_outputs": 8,
+    "core_unit_tests_per_runtime": 18,
+    "driver_authored_checks_per_runtime": 7,
+    "independent_authored_adapter_arms": 8,
+    "independent_authored_adapter_energy_comparisons": 588,
+    "independent_authored_adapter_temperature_comparisons": 92,
+    "independent_authored_self_checks_per_runtime": 61,
+    "independent_expected_tamper_refusals": 2,
+    "model_executions_for_static_registration_checks": 0,
+    "static_supported_request_checks": 256
+  },
+  "registration": "After primary-equation inspection, authored tests and static request checks; before any first256-slot matrix execution. All forcing and parameter values are invented and known.",
+  "retained_prefreeze_limits": "Disjoint authored coarse-refinement failure retained; no main success assumed. Independent agreement cannot erase primary gate failure.",
+  "scheduled_cases": 32,
+  "scheduled_logical_arms": 128,
+  "scheduled_run_slots": 256,
+  "schema": "en01-radiative-transient-freeze/1.0.0",
+  "study_id": "EN01-radiative-transient-pv-v1"
+}

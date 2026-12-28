@@ -1,0 +1,80 @@
+{
+  "status": "PASS",
+  "studies": [
+    "en01/pv-cyprus-clock-profile/1.0.0",
+    "en01/pv-cyprus-shared-gamma/1.0.0"
+  ],
+  "source": {
+    "dataset": "https://zenodo.org/records/15779578",
+    "licence": "CC BY 4.0",
+    "publisher_csv_sha256": "19db4546dfd20e2ce6e43ddefac42efff1be8ac8d0b85e8519e337223eb7493a",
+    "irradiance_bias_owner_receipt_sha256": "ed39c48737e9fe6725c2dacbc594f0bbb0db41929a1a59a80f930eb67d1a1e66",
+    "source_rows": 35136,
+    "august_discovery_episodes": 18,
+    "june_calendar_control_episodes": 30
+  },
+  "joint_six_label_fit": {
+    "maximum_absolute_common_bias_W_m2": 60,
+    "target_residual_halfwidth_W_m2": 20,
+    "per_reading_coefficient_minimum_W_m2_outward": [17.866358, 17.866359],
+    "fixed_coefficient_per_K": -0.0037,
+    "fixed_coefficient_minimum_W_m2_outward": [23.200989, 23.200990],
+    "common_coefficient_range_per_K": [-0.006, -0.002],
+    "common_coefficient_minimum_W_m2_outward": [22.547254, 22.630673],
+    "best_evaluated_common_coefficient_per_K": -0.006,
+    "common_coefficient_decision": "target_excluded",
+    "minimum_enclosure_width_W_m2_rounded": 0.083418,
+    "intended_enclosure_width_W_m2": 0.05,
+    "intended_enclosure_width_met": false,
+    "maximum_subdivision_depth_reached": 6
+  },
+  "checks": {
+    "focused_tests": {
+      "python": ["3.11.16", "3.12.14"],
+      "clock_profile_per_runtime": 4,
+      "shared_coefficient_per_runtime": 2
+    },
+    "clock_profile_independent_audit": {
+      "certified_optima": 40,
+      "episode_bounds_checked": 1920,
+      "constructive_episode_witnesses": 1741
+    },
+    "shared_coefficient_independent_audit": {
+      "closed_coefficient_leaves": 20,
+      "fixed_coefficient_roles": 41,
+      "certified_optima": 61,
+      "reconstructed_episode_roles": 2928
+    },
+    "gitless_study_replays": {
+      "byte_identical_replays": 2,
+      "independent_audits": 2,
+      "files": 54,
+      "logical_bytes": 8051288,
+      "network_original_workspace_and_writes_denied": true,
+      "tamper_refusals": 4
+    },
+    "native_unit_tests": 20,
+    "native_reference_python": "3.11.8",
+    "native_synthetic_replays": 254,
+    "native_independent_annual_integrals": 18,
+    "native_maximum_normalized_integration_error": 0.0,
+    "native_fnd01_envelopes": 17,
+    "native_cli_tables_figures_and_tamper": "PASS",
+    "native_gitless_source_export_bytes": 942080,
+    "native_gitless_source_network_denied": "PASS",
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/pv-cyprus-clock-profile-v1/freeze.json": "15d7143c5d6eab3ee31b77ada94cb25bc570326fdcf789b756885b904bdfbfee",
+    "successors/pv-cyprus-clock-profile-v1/results/first-attempt.json": "3a13e9c0862ba6cec516b02b14f7df33979948a13fed11a0498ad6a7363e8309",
+    "successors/pv-cyprus-clock-profile-v1/results/study.json": "f44c47badd22794ddb1e323b4bc670373c05ce9e48610b0c71635891d96ada48",
+    "successors/pv-cyprus-clock-profile-v1/results/audit.json": "e2793d280c71d488aa3dea3ba82d2a354cb9f7edef2889350cf81c4e13f92585",
+    "successors/pv-cyprus-shared-gamma-v1/freeze.json": "844b38100dff99b11846ea7deae8b35abb7b511b8f15097e8c2a52929ffb1691",
+    "successors/pv-cyprus-shared-gamma-v1/results/first-attempt.json": "708aad1749987ecdb6612e16e1878e7c95a8f384f9cf2dc136ede5ead128cefb",
+    "successors/pv-cyprus-shared-gamma-v1/results/study.json": "0c5c003f4920c0233033804a9e1e723ba2e372feda431dea664cd1fb5b33105f",
+    "successors/pv-cyprus-shared-gamma-v1/results/audit.json": "1710e5019149d25cc475e07977cc2dfb963e57503d787ff9da9cb53504cce34b",
+    "successors/pv-cyprus-shared-gamma-v1/results/export-manifest.json": "cd289ced702e485f8169ba9723867ec63953513c71be118d317a1ce321cad5bb",
+    "docs/results/2026/11-27/pv-cyprus-clock-profile-findings.md": "0930754be515b45ad77802e5e763006f955e5d15ec6a6b2ef44bd174a8024725"
+  },
+  "scope": "Retrospective fit of measured channels at the archive's printed labels, within the declared thermal, irradiance and scale uncertainty for one installation. The exact minimizing common coefficient, reference irradiance, sensor calibration, timing semantics, shading and other causal explanations remain unresolved."
+}

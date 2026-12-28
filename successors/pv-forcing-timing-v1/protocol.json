@@ -1,0 +1,21 @@
+{
+  "version": "en01/pv-forcing-timing/1.0.0",
+  "question": "How much of the difference between historical beginning- and ending-weather scores persists when the calibrated response is kept fixed?",
+  "registration": "Exploratory analysis of the previously exposed July module-month. Freeze before constructing any crossed weather trajectories or selecting interpolation weights.",
+  "source_files_sha256": {
+    "successors/pv-memory-transfer-v1/freeze.json": "ab7a53c171f9e70e09b03a35454a413b793c8942b2ae856e4d04a69a8be69d6b",
+    "successors/pv-memory-transfer-v1/protocol.json": "ee17fc6939a972573c6cc1d6c414805971cfb901052a460017057cbb064c0801",
+    "successors/pv-memory-transfer-v1/results/study.json": "e98aea21a94af5b51720e6bb3d1124d224b419118895a25e83aac600570fcd19",
+    "successors/pv-memory-transfer-v1/results/audit.json": "076ae4c1845d440054d1fbfff9b28f649b11453b028917fde34711b2ed7674c0",
+    "docs/results/2026/11-24/pv-memory-transfer-verification.json": "73bbad8661ba7dd7a9da0d4a38d7b8ede47c31a7083fb1203160af9cd7c2e2db",
+    "successors/pv-blend-frontier-v1/freeze.json": "6a567e908fb2b6b57913f28e82ed6b6f212298d1f3ecfae7c0694efeb6c505b2"
+  },
+  "folds": [[8,14],[15,21],[22,31]],
+  "cohort": {"literal_rows":3372,"refused_rows":226,"source_links":3073,"test_links":2241,"test_segments":65,"folds":3},
+  "arms": ["steady","memory"],
+  "forcing_sides": ["left","right"],
+  "crossed_design": "Keep the original training alignment, memory coefficient, training optimum and upper extension cap fixed. Reevaluate both forcing alignments for each resulting response on exactly the same later links and segment starts. Reproduce all original matched forecasts.",
+  "scores": "MAE and maximum absolute error of the rational central value of the four directed forecast ticks. For each fixed calibration, also compute the midpoint and the earliest minimizing effective ending-weather weight for each metric in [0,1]. Evaluate per fold and with a single pooled weight shared across folds. Positive ending-weather weight always uses future weather relative to the forecast origin.",
+  "decomposition": "For each metric, average the timing-only gains holding each calibration fixed, and the calibration-only gains holding each timing fixed. These add to the matched-diagonal gain. Report the difference between the two timing-only gains as the interaction.",
+  "scope": "Sensitivity to interpretation of the two weather rows for one module-month. The weights describe effective forcing. Physical clock offset, sensor synchronization, new sites and electrical yield require separate evidence."
+}

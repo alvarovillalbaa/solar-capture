@@ -1,0 +1,18 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "audit.py": "6bd10ddd82d431ce1c9be004309a3edcbbf421c9dcd5e43375cb87564d96643c",
+    "deviation.md": "169807b86130089cc75afe31392518581c66beeff5b14f844c3d310788b5f95e",
+    "protocol.json": "7deb36eaefef01a820b8bce8d0fec5e0be356911d34e2e94c5a6c896e02cecb3",
+    "record.py": "ba5e5658ffb5e9e410294641c1356f0de4088a61e83b9baf5ee597d3a3507928",
+    "reference.md": "8b570a7bf40f483d0a563c22d065baa2b2e54843cf7ea9e08c6bdddd0e5d0d8a",
+    "run.py": "165c61b4b643cc77352ebd0b784d2ccf9cb6088db5616ef2d6d08319297c8bd8",
+    "source-binding.json": "40a188169249b1b6d2c4afabef7e6170e6d5581256b8bde317cb59e06ab1f479",
+    "study.py": "5e287ca371e21261e286e85ae1d3dbeea1bd5378afe4c167dc37cfd44969297f",
+    "tests/unit/test_shapes.py": "886ee6a3ef427975c393052a3305f8dd2247e00e2190cd65af9eed811ac446f9"
+  },
+  "recorded_at": "2026-11-24T17:18:37.828569+00:00",
+  "source_outcomes_already_exposed": true,
+  "version": "en01/pv-shape/1.0.2"
+}

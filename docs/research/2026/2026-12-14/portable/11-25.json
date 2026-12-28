@@ -1,0 +1,1092 @@
+[
+  {
+    "source": "docs/results/2026/11-25/pv-august-holdout-development.json",
+    "original_sha256": "fbb66573967dcb4d6d2a67c6eb1795e58c3daf932c7e94b52b81bbb5f670c254",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/solar-capture/successors/pv-august-holdout-v1/tests"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.022s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/solar-capture/successors/pv-august-holdout-v1/tests"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.048s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/pv-august-holdout-first.json",
+    "original_sha256": "b3666ba6a9aba1dc66183e9156d97f0a8d79d32be9133764eeb1843c3aec7724",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/solar-capture/successors/pv-august-holdout-v1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "6fab4f4b7fa8e0aa7f04502883ba6468a23f218d29e4c32987aab8474d0173e8"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"august\": {\"adjacent_pairs\": 3625, \"admitted_isolated_rows\": 0, \"five_minute_links\": 3523, \"inherited_refused_rows\": 71, \"link_refusal_reasons\": {\"endpoint_refused\": 72, \"first\": 1, \"interval\": 30}, \"linked_segments\": 32, \"literal_rows\": 3626}, \"july_training_links\": 3073}, \"scientific_sha256\": {\"audit\": \"5e3ea652f49cf4bf5d3cbd344030e97e34c63deeca10608d4113d2c1eebad816\", \"study\": \"68fe91ceb85af23e57d4e15b313cd90d6a5793299e691e1e1feb4379abf4b6b2\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/pv-august-holdout-native.json",
+    "original_sha256": "35b8ba7794b0f122ad74f93948ee57a3a84deb44aeea16139bb96e4a7ee9e3f3",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "....................\n----------------------------------------------------------------------\nRan 20 tests in 0.123s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "....................\n----------------------------------------------------------------------\nRan 20 tests in 0.123s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "replay"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"stage\": \"pilot\", \"replayed_sha256\": \"743bb3dbd9276385390637f720cf12581aa60206c226360dbd09195e6906c470\"}\n{\"status\": \"PASS\", \"stage\": \"main\", \"replayed_sha256\": \"3d013fa71b4d575acc896084db1916fc29ec74a5b8dedffc383aa397f829b384\"}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/verify.py"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "....................\n----------------------------------------------------------------------\nRan 20 tests in 0.124s\n\nOK\n",
+          "stdout": "{\"CLI\": \"PASS\", \"annual_traces_independently_integrated\": 18, \"counts\": {\"cold-windy\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"cool-clean\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"high-albedo\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"holdout\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 60}, \"hot-lossy\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"hot-still\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"irradiance-extreme\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"low-albedo\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"missing-week\": {\"failed\": 0, \"incomplete\": 10, \"infeasible\": 0, \"valid\": 0}, \"optical-only\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"outage\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"pilot\": {\"failed\": 0, \"incomplete\": 36, \"infeasible\": 0, \"valid\": 0}, \"search\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 48}, \"soiled-shaded\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}}, \"empirical_validation\": false, \"fnd01_envelopes\": 17, \"fresh_installation\": false, \"human_review\": false, \"max_normalized_integration_discrepancy\": 0.0, \"provider_calls\": 0, \"python\": \"3.12.14\", \"scheduled_rows_replayed\": 254, \"spend_EUR\": 0, \"status\": \"PASS\", \"table_and_figure\": \"PASS\", \"tamper_rejection\": \"PASS\", \"unit_tests\": 20}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/pv-august-holdout-python311.json",
+    "original_sha256": "82c87cb566fb7da7a65809ffb569ce5509082469d74e95d35c31e825848543c8",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/solar-capture/successors/pv-august-holdout-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "6fab4f4b7fa8e0aa7f04502883ba6468a23f218d29e4c32987aab8474d0173e8"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"august\": {\"adjacent_pairs\": 3625, \"admitted_isolated_rows\": 0, \"five_minute_links\": 3523, \"inherited_refused_rows\": 71, \"link_refusal_reasons\": {\"endpoint_refused\": 72, \"first\": 1, \"interval\": 30}, \"linked_segments\": 32, \"literal_rows\": 3626}, \"july_training_links\": 3073}, \"scientific_sha256\": {\"audit\": \"5e3ea652f49cf4bf5d3cbd344030e97e34c63deeca10608d4113d2c1eebad816\", \"study\": \"68fe91ceb85af23e57d4e15b313cd90d6a5793299e691e1e1feb4379abf4b6b2\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/pv-august-holdout-python312.json",
+    "original_sha256": "7529e0c58699e716fc83a4a2912c33b6e592d09830a10723b2d7c006eb074853",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/solar-capture/successors/pv-august-holdout-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "6fab4f4b7fa8e0aa7f04502883ba6468a23f218d29e4c32987aab8474d0173e8"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"august\": {\"adjacent_pairs\": 3625, \"admitted_isolated_rows\": 0, \"five_minute_links\": 3523, \"inherited_refused_rows\": 71, \"link_refusal_reasons\": {\"endpoint_refused\": 72, \"first\": 1, \"interval\": 30}, \"linked_segments\": 32, \"literal_rows\": 3626}, \"july_training_links\": 3073}, \"scientific_sha256\": {\"audit\": \"5e3ea652f49cf4bf5d3cbd344030e97e34c63deeca10608d4113d2c1eebad816\", \"study\": \"68fe91ceb85af23e57d4e15b313cd90d6a5793299e691e1e1feb4379abf4b6b2\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/pv-august-holdout-workspace.json",
+    "original_sha256": "58154128ee663257cc0dd673b0d4ccbde7b18a1d09dd61664481d9d7167bb72e",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{package_prefix}/opt/python@3.14/bin/python3.14",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit",
+            "-p",
+            "test_workspace.py"
+          ],
+          "cwd": ".",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "..................\n----------------------------------------------------------------------\nRan 18 tests in 2.955s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "git",
+            "diff",
+            "--check"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/pv-blend-frontier-development.json",
+    "original_sha256": "78a9632f8b7573471f247f0f703c0f8634dcdaf52325057fbda1b1e0b05d9f75",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/solar-capture/successors/pv-blend-frontier-v1/tests"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.685s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/solar-capture/successors/pv-blend-frontier-v1/tests"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.612s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/pv-blend-frontier-first.json",
+    "original_sha256": "79301c84c4a8961ecbea79c6e8f5be627b5e3a2cf755849cf5edfac1140d2d5c",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/solar-capture/successors/pv-blend-frontier-v1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "6a567e908fb2b6b57913f28e82ed6b6f212298d1f3ecfae7c0694efeb6c505b2"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"folds\": 3, \"literal_rows\": 3372, \"refused_rows\": 226, \"source_links\": 3073, \"test_links\": 2241, \"test_segments\": 65}, \"scientific_sha256\": {\"audit\": \"f28223f4f399ef5822653b9c63a45eb52ef0f393ab00597fbf8d4cc40adac83a\", \"study\": \"47ee40ff00603cc5c7798124c0cd55f958a510b30b0fc4d4d5e3370f6e19ccc0\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/pv-blend-frontier-native.json",
+    "original_sha256": "fb5b298ba0ee5f5d23bb20ba3d909a7a044bc57373138bd51a84803022139fd5",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "....................\n----------------------------------------------------------------------\nRan 20 tests in 0.127s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "....................\n----------------------------------------------------------------------\nRan 20 tests in 0.131s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "replay"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"stage\": \"pilot\", \"replayed_sha256\": \"743bb3dbd9276385390637f720cf12581aa60206c226360dbd09195e6906c470\"}\n{\"status\": \"PASS\", \"stage\": \"main\", \"replayed_sha256\": \"3d013fa71b4d575acc896084db1916fc29ec74a5b8dedffc383aa397f829b384\"}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/verify.py"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "....................\n----------------------------------------------------------------------\nRan 20 tests in 0.125s\n\nOK\n",
+          "stdout": "{\"CLI\": \"PASS\", \"annual_traces_independently_integrated\": 18, \"counts\": {\"cold-windy\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"cool-clean\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"high-albedo\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"holdout\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 60}, \"hot-lossy\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"hot-still\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"irradiance-extreme\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"low-albedo\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"missing-week\": {\"failed\": 0, \"incomplete\": 10, \"infeasible\": 0, \"valid\": 0}, \"optical-only\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"outage\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"pilot\": {\"failed\": 0, \"incomplete\": 36, \"infeasible\": 0, \"valid\": 0}, \"search\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 48}, \"soiled-shaded\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}}, \"empirical_validation\": false, \"fnd01_envelopes\": 17, \"fresh_installation\": false, \"human_review\": false, \"max_normalized_integration_discrepancy\": 0.0, \"provider_calls\": 0, \"python\": \"3.12.14\", \"scheduled_rows_replayed\": 254, \"spend_EUR\": 0, \"status\": \"PASS\", \"table_and_figure\": \"PASS\", \"tamper_rejection\": \"PASS\", \"unit_tests\": 20}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/pv-blend-frontier-python311.json",
+    "original_sha256": "c459da030572fbdae56208d9ca954ec46a2361bc2afce765e4e728347b9a3140",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/solar-capture/successors/pv-blend-frontier-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "6a567e908fb2b6b57913f28e82ed6b6f212298d1f3ecfae7c0694efeb6c505b2"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"folds\": 3, \"literal_rows\": 3372, \"refused_rows\": 226, \"source_links\": 3073, \"test_links\": 2241, \"test_segments\": 65}, \"scientific_sha256\": {\"audit\": \"f28223f4f399ef5822653b9c63a45eb52ef0f393ab00597fbf8d4cc40adac83a\", \"study\": \"47ee40ff00603cc5c7798124c0cd55f958a510b30b0fc4d4d5e3370f6e19ccc0\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/pv-blend-frontier-python312.json",
+    "original_sha256": "f73355df34b5094df38dbf32350598d3cab4b715b4356ccd1644de1e7b4769d2",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/solar-capture/successors/pv-blend-frontier-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "6a567e908fb2b6b57913f28e82ed6b6f212298d1f3ecfae7c0694efeb6c505b2"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"folds\": 3, \"literal_rows\": 3372, \"refused_rows\": 226, \"source_links\": 3073, \"test_links\": 2241, \"test_segments\": 65}, \"scientific_sha256\": {\"audit\": \"f28223f4f399ef5822653b9c63a45eb52ef0f393ab00597fbf8d4cc40adac83a\", \"study\": \"47ee40ff00603cc5c7798124c0cd55f958a510b30b0fc4d4d5e3370f6e19ccc0\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/pv-blend-frontier-workspace.json",
+    "original_sha256": "bbae280eee05fd202bd4b98829b0d5665c2c32f6a83eb274c0f7976e8121ab81",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{package_prefix}/opt/python@3.11/bin/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit",
+            "-p",
+            "test_workspace.py"
+          ],
+          "cwd": ".",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "..................\n----------------------------------------------------------------------\nRan 18 tests in 2.567s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "git",
+            "diff",
+            "--check"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/pv-forcing-timing-development.json",
+    "original_sha256": "ab9f60cc6d1fb771bf6fa6497996b65c2cf70f00e4f5344133bdbe1a598f301e",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/solar-capture/successors/pv-forcing-timing-v1/tests"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.436s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/solar-capture/successors/pv-forcing-timing-v1/tests"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.382s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/pv-forcing-timing-first.json",
+    "original_sha256": "82eb16abd6120003a7fc95d5ea7845ac14cb81d7be4d3ae2d54342bfc0db8f5d",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/solar-capture/successors/pv-forcing-timing-v1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "65d5f7732aaf4439ad8bc2d8da392caa22c86d191471c0e15e27ed46a0b3acc0"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"continuous_minima\": 32, \"folds\": 3, \"forecast_points\": 17928, \"forecast_series\": 24, \"literal_rows\": 3372, \"refused_rows\": 226, \"source_links\": 3073, \"test_links\": 2241, \"test_segments\": 65}, \"scientific_sha256\": {\"audit\": \"afffee419ce9ecf15ce02ac8dcd2d4f0b4d54d414588db057e756d99b5a98adc\", \"study\": \"9c5b5fd4e570cd7d2f22c377ac0c22ed77457ccb0d1469e5423edce3a30aacf1\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/pv-forcing-timing-native.json",
+    "original_sha256": "483e5ce58569f665f28b8ef25a6fab9b41568c6b9c07e289b7ae75ad601be892",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "....................\n----------------------------------------------------------------------\nRan 20 tests in 0.472s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "....................\n----------------------------------------------------------------------\nRan 20 tests in 0.393s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "replay"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"stage\": \"pilot\", \"replayed_sha256\": \"743bb3dbd9276385390637f720cf12581aa60206c226360dbd09195e6906c470\"}\n{\"status\": \"PASS\", \"stage\": \"main\", \"replayed_sha256\": \"3d013fa71b4d575acc896084db1916fc29ec74a5b8dedffc383aa397f829b384\"}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/verify.py"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "....................\n----------------------------------------------------------------------\nRan 20 tests in 0.302s\n\nOK\n",
+          "stdout": "{\"CLI\": \"PASS\", \"annual_traces_independently_integrated\": 18, \"counts\": {\"cold-windy\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"cool-clean\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"high-albedo\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"holdout\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 60}, \"hot-lossy\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"hot-still\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"irradiance-extreme\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"low-albedo\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"missing-week\": {\"failed\": 0, \"incomplete\": 10, \"infeasible\": 0, \"valid\": 0}, \"optical-only\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"outage\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"pilot\": {\"failed\": 0, \"incomplete\": 36, \"infeasible\": 0, \"valid\": 0}, \"search\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 48}, \"soiled-shaded\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}}, \"empirical_validation\": false, \"fnd01_envelopes\": 17, \"fresh_installation\": false, \"human_review\": false, \"max_normalized_integration_discrepancy\": 0.0, \"provider_calls\": 0, \"python\": \"3.12.14\", \"scheduled_rows_replayed\": 254, \"spend_EUR\": 0, \"status\": \"PASS\", \"table_and_figure\": \"PASS\", \"tamper_rejection\": \"PASS\", \"unit_tests\": 20}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/pv-forcing-timing-python311.json",
+    "original_sha256": "c753dcf2a333b3dca00431e35d517b0c537e9076b963227ad1517fe95c51497a",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/solar-capture/successors/pv-forcing-timing-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "65d5f7732aaf4439ad8bc2d8da392caa22c86d191471c0e15e27ed46a0b3acc0"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"continuous_minima\": 32, \"folds\": 3, \"forecast_points\": 17928, \"forecast_series\": 24, \"literal_rows\": 3372, \"refused_rows\": 226, \"source_links\": 3073, \"test_links\": 2241, \"test_segments\": 65}, \"scientific_sha256\": {\"audit\": \"afffee419ce9ecf15ce02ac8dcd2d4f0b4d54d414588db057e756d99b5a98adc\", \"study\": \"9c5b5fd4e570cd7d2f22c377ac0c22ed77457ccb0d1469e5423edce3a30aacf1\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/pv-forcing-timing-python312.json",
+    "original_sha256": "88af8a96d06c6c029de74185b1c8c39b009d1eb6161a358b50402c532f45c8d7",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/solar-capture/successors/pv-forcing-timing-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "65d5f7732aaf4439ad8bc2d8da392caa22c86d191471c0e15e27ed46a0b3acc0"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"counts\": {\"continuous_minima\": 32, \"folds\": 3, \"forecast_points\": 17928, \"forecast_series\": 24, \"literal_rows\": 3372, \"refused_rows\": 226, \"source_links\": 3073, \"test_links\": 2241, \"test_segments\": 65}, \"scientific_sha256\": {\"audit\": \"afffee419ce9ecf15ce02ac8dcd2d4f0b4d54d414588db057e756d99b5a98adc\", \"study\": \"9c5b5fd4e570cd7d2f22c377ac0c22ed77457ccb0d1469e5423edce3a30aacf1\"}, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/pv-forcing-timing-workspace.json",
+    "original_sha256": "510cc045bfc7bfcb783ac856a95d00f1021ecae17b8f89a5d8a09d7b2e152eb9",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{package_prefix}/opt/python@3.14/bin/python3.14",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit",
+            "-p",
+            "test_workspace.py"
+          ],
+          "cwd": ".",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "..................\n----------------------------------------------------------------------\nRan 18 tests in 3.341s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "git",
+            "diff",
+            "--check"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/pv-lab-matrix-development.json",
+    "original_sha256": "e8af3baa487f67c91f008cea99976bf9c702cd022ef650ce6aa4145ef215875b",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/solar-capture/successors/pv-lab-matrix-v1/tests"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.001s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/solar-capture/successors/pv-lab-matrix-v1/tests"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.001s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/pv-lab-matrix-first.json",
+    "original_sha256": "075c68258b36f1df541bd54ae77f1872a59d66865b61ee8fc495b075f21eafe2",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/solar-capture/successors/pv-lab-matrix-v1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "6b007c93563b64d33b0e23d946078f54e822ab42826d004ddb5edb3e9eedac0e"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"matrix_excluded\": 989, \"parent_excluded\": 371, \"scored_links\": 2163, \"matched_parent_links\": 3152, \"all_thermal_links\": 3523, \"residuals\": 38934}, \"scientific_sha256\": {\"study\": \"5bcfbb978464d3096e4a35fa9f66afc097c1f90fa90bdc195209896f2d1bbca2\", \"audit\": \"3255a1a8450dc8478f1b42914eb4b20997b065e12a681973f2913ce460cecdd4\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/pv-lab-matrix-native.json",
+    "original_sha256": "e7527df580ce2e9c5c477d26e591e935be90422cd91b948705e5f78e5f8979a9",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "....................\n----------------------------------------------------------------------\nRan 20 tests in 0.123s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "....................\n----------------------------------------------------------------------\nRan 20 tests in 0.123s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "replay"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"stage\": \"pilot\", \"replayed_sha256\": \"743bb3dbd9276385390637f720cf12581aa60206c226360dbd09195e6906c470\"}\n{\"status\": \"PASS\", \"stage\": \"main\", \"replayed_sha256\": \"3d013fa71b4d575acc896084db1916fc29ec74a5b8dedffc383aa397f829b384\"}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/verify.py"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "....................\n----------------------------------------------------------------------\nRan 20 tests in 0.125s\n\nOK\n",
+          "stdout": "{\"CLI\": \"PASS\", \"annual_traces_independently_integrated\": 18, \"counts\": {\"cold-windy\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"cool-clean\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"high-albedo\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"holdout\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 60}, \"hot-lossy\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"hot-still\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"irradiance-extreme\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"low-albedo\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"missing-week\": {\"failed\": 0, \"incomplete\": 10, \"infeasible\": 0, \"valid\": 0}, \"optical-only\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"outage\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"pilot\": {\"failed\": 0, \"incomplete\": 36, \"infeasible\": 0, \"valid\": 0}, \"search\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 48}, \"soiled-shaded\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}}, \"empirical_validation\": false, \"fnd01_envelopes\": 17, \"fresh_installation\": false, \"human_review\": false, \"max_normalized_integration_discrepancy\": 0.0, \"provider_calls\": 0, \"python\": \"3.12.14\", \"scheduled_rows_replayed\": 254, \"spend_EUR\": 0, \"status\": \"PASS\", \"table_and_figure\": \"PASS\", \"tamper_rejection\": \"PASS\", \"unit_tests\": 20}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/pv-lab-matrix-python311.json",
+    "original_sha256": "987ec26af7fe82413ce91f8696ee925d60333691c407c2da6baf4e10059c1383",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/solar-capture/successors/pv-lab-matrix-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "6b007c93563b64d33b0e23d946078f54e822ab42826d004ddb5edb3e9eedac0e"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"matrix_excluded\": 989, \"parent_excluded\": 371, \"scored_links\": 2163, \"matched_parent_links\": 3152, \"all_thermal_links\": 3523, \"residuals\": 38934}, \"scientific_sha256\": {\"study\": \"5bcfbb978464d3096e4a35fa9f66afc097c1f90fa90bdc195209896f2d1bbca2\", \"audit\": \"3255a1a8450dc8478f1b42914eb4b20997b065e12a681973f2913ce460cecdd4\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/pv-lab-matrix-python312.json",
+    "original_sha256": "b5f85e9ae7ce9498c34ab3f5e69b9c288d203398d2e2ad81c43bb5e1c68af8a2",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/solar-capture/successors/pv-lab-matrix-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "6b007c93563b64d33b0e23d946078f54e822ab42826d004ddb5edb3e9eedac0e"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"matrix_excluded\": 989, \"parent_excluded\": 371, \"scored_links\": 2163, \"matched_parent_links\": 3152, \"all_thermal_links\": 3523, \"residuals\": 38934}, \"scientific_sha256\": {\"study\": \"5bcfbb978464d3096e4a35fa9f66afc097c1f90fa90bdc195209896f2d1bbca2\", \"audit\": \"3255a1a8450dc8478f1b42914eb4b20997b065e12a681973f2913ce460cecdd4\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/pv-lab-matrix-workspace.json",
+    "original_sha256": "66488cb357c2378dc360f7368bd10a2cc256727aa0325853c3f62dea5229d807",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{package_prefix}/opt/python@3.14/bin/python3.14",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit",
+            "-p",
+            "test_workspace.py"
+          ],
+          "cwd": ".",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "..................\n----------------------------------------------------------------------\nRan 18 tests in 3.827s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "git",
+            "diff",
+            "--check"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/pv-power-attribution-development.json",
+    "original_sha256": "acaa9d743ea68d9ba7ab7580839d4467714901087755dc3983b8efd8bd02a74a",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/solar-capture/successors/pv-power-attribution-v1/tests"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.001s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/solar-capture/successors/pv-power-attribution-v1/tests"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.001s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/pv-power-attribution-first.json",
+    "original_sha256": "537ce66ba85c5523b11dbda90d16bf4176d6acf244427fcbb464e9c5b44c101f",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/solar-capture/successors/pv-power-attribution-v1/run.py",
+            "capture",
+            "--freeze-sha256",
+            "c60929fb5290f38823a6ea20cdec4d932229d5acf9c4fb2c0386df64ec34d12d"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"thermal_links\": 3523, \"matched_power_links\": 3152, \"excluded_links\": 371, \"refusal_reasons\": {\"missing_power\": 128, \"irradiance_outside_workbook\": 269, \"measured_temperature_outside_screen\": 1}, \"score_roles\": 28368}, \"scientific_sha256\": {\"study\": \"df70401f3c6a92a7105e662930638fdba6cb0366d442f2ec070b6544771d35ce\", \"audit\": \"83b3491972e87950812d65e2e8d685a9426edd157f05799adb7a4885d812b67a\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/pv-power-attribution-native.json",
+    "original_sha256": "b48576b2783e31422273243cda105f88971377c6eccf7db2815cd24c7964e656",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "....................\n----------------------------------------------------------------------\nRan 20 tests in 0.127s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "....................\n----------------------------------------------------------------------\nRan 20 tests in 0.123s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "replay"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"stage\": \"pilot\", \"replayed_sha256\": \"743bb3dbd9276385390637f720cf12581aa60206c226360dbd09195e6906c470\"}\n{\"status\": \"PASS\", \"stage\": \"main\", \"replayed_sha256\": \"3d013fa71b4d575acc896084db1916fc29ec74a5b8dedffc383aa397f829b384\"}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/verify.py"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "....................\n----------------------------------------------------------------------\nRan 20 tests in 0.123s\n\nOK\n",
+          "stdout": "{\"CLI\": \"PASS\", \"annual_traces_independently_integrated\": 18, \"counts\": {\"cold-windy\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"cool-clean\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"high-albedo\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"holdout\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 60}, \"hot-lossy\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"hot-still\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"irradiance-extreme\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"low-albedo\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"missing-week\": {\"failed\": 0, \"incomplete\": 10, \"infeasible\": 0, \"valid\": 0}, \"optical-only\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"outage\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}, \"pilot\": {\"failed\": 0, \"incomplete\": 36, \"infeasible\": 0, \"valid\": 0}, \"search\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 48}, \"soiled-shaded\": {\"failed\": 0, \"incomplete\": 0, \"infeasible\": 0, \"valid\": 10}}, \"empirical_validation\": false, \"fnd01_envelopes\": 17, \"fresh_installation\": false, \"human_review\": false, \"max_normalized_integration_discrepancy\": 0.0, \"provider_calls\": 0, \"python\": \"3.12.14\", \"scheduled_rows_replayed\": 254, \"spend_EUR\": 0, \"status\": \"PASS\", \"table_and_figure\": \"PASS\", \"tamper_rejection\": \"PASS\", \"unit_tests\": 20}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/pv-power-attribution-python311.json",
+    "original_sha256": "74f786fae0b45ee2073256fef455778e414ec0d2af20aea504d7cd6c1937e922",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/solar-capture/successors/pv-power-attribution-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "c60929fb5290f38823a6ea20cdec4d932229d5acf9c4fb2c0386df64ec34d12d"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"thermal_links\": 3523, \"matched_power_links\": 3152, \"excluded_links\": 371, \"refusal_reasons\": {\"missing_power\": 128, \"irradiance_outside_workbook\": 269, \"measured_temperature_outside_screen\": 1}, \"score_roles\": 28368}, \"scientific_sha256\": {\"study\": \"df70401f3c6a92a7105e662930638fdba6cb0366d442f2ec070b6544771d35ce\", \"audit\": \"83b3491972e87950812d65e2e8d685a9426edd157f05799adb7a4885d812b67a\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/pv-power-attribution-python312.json",
+    "original_sha256": "231f9d34137d280210991a00edb3720d28bad21256597aedf694f303b2d945cb",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/solar-capture/successors/pv-power-attribution-v1/run.py",
+            "replay",
+            "--freeze-sha256",
+            "c60929fb5290f38823a6ea20cdec4d932229d5acf9c4fb2c0386df64ec34d12d"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"thermal_links\": 3523, \"matched_power_links\": 3152, \"excluded_links\": 371, \"refusal_reasons\": {\"missing_power\": 128, \"irradiance_outside_workbook\": 269, \"measured_temperature_outside_screen\": 1}, \"score_roles\": 28368}, \"scientific_sha256\": {\"study\": \"df70401f3c6a92a7105e662930638fdba6cb0366d442f2ec070b6544771d35ce\", \"audit\": \"83b3491972e87950812d65e2e8d685a9426edd157f05799adb7a4885d812b67a\"}}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-25/pv-power-attribution-workspace.json",
+    "original_sha256": "bf54c488a390d310752a5566e0462eef86f4addc99915b8939e40c9ad929179a",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{package_prefix}/opt/python@3.14/bin/python3.14",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit",
+            "-p",
+            "test_workspace.py"
+          ],
+          "cwd": ".",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "..................\n----------------------------------------------------------------------\nRan 18 tests in 3.805s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "git",
+            "diff",
+            "--check"
+          ],
+          "cwd": "solar-capture",
+          "pythonpath": "{workspace}/solar-capture:{workspace}/solar-capture/src:{workspace}/research-contracts/src",
+          "returncode": 0,
+          "stderr": "",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  }
+]

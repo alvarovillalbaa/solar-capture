@@ -1,0 +1,45 @@
+{
+  "counts": {
+    "folds": 3,
+    "literal_rows": 3372,
+    "refused_rows": 226,
+    "source_links": 3073,
+    "test_links": 2241,
+    "test_segments": 65
+  },
+  "files_sha256": {
+    "solar-capture/docs/results/2026/11-24/pv-memory-transfer-development.json": "f24db700b338792f4ad0e748cc0878c685b03237e3d009ce0f8e9ddd3ffb2dc0",
+    "solar-capture/docs/results/2026/11-24/pv-memory-transfer-findings.md": "5d84f2a27ae656dc7a8cd8ae9fab4ed48c13f27b6009e2d2806ba19257a42c84",
+    "solar-capture/docs/results/2026/11-24/pv-memory-transfer-first.json": "9eb197ce8f650339ab9c75d66d314e931af319c992cfae749e9e739946d7bf4a",
+    "solar-capture/docs/results/2026/11-24/pv-memory-transfer-native-import-path.json": "4ba53133cbd96a17200cae0328e2c6cee12abe97b4d3cfecb3b2d2e2f0db58bf",
+    "solar-capture/docs/results/2026/11-24/pv-memory-transfer-native.json": "685b3cbe715c1c788c704df1a3b4975109fbcc5923f6cf709e4d6b629acbd42a",
+    "solar-capture/docs/results/2026/11-24/pv-memory-transfer-python311.json": "5b87adb748a38ccaa02e4172f987c41dcb8f05ac926d85e3a206c66f93a12df4",
+    "solar-capture/docs/results/2026/11-24/pv-memory-transfer-python312.json": "5ee3bda16d66125402d27aa6041eac5293f876a42ededbe4df4b93a8d5399333",
+    "solar-capture/docs/results/2026/11-24/pv-memory-transfer-workspace.json": "9eafa1c5ce647351e7a61159fd77d412b22604c7059524841f93b39ddd14d45c",
+    "solar-capture/successors/pv-memory-transfer-v1/README.md": "99e1836d99eb2142a790b07aa43926e1e36106d04707acc430a20c643956628c",
+    "solar-capture/successors/pv-memory-transfer-v1/forecast.py": "b7e9c0278baad7f4709c9a51655960561d470f4a4d8768b240363331ec11114c",
+    "solar-capture/successors/pv-memory-transfer-v1/freeze.json": "ab7a53c171f9e70e09b03a35454a413b793c8942b2ae856e4d04a69a8be69d6b",
+    "solar-capture/successors/pv-memory-transfer-v1/protocol.json": "ee17fc6939a972573c6cc1d6c414805971cfb901052a460017057cbb064c0801",
+    "solar-capture/successors/pv-memory-transfer-v1/reference.md": "d6f28122de9f28f72ab32d7152df58ac354e7e37743f07eff7c8a647cf864071",
+    "solar-capture/successors/pv-memory-transfer-v1/results/audit.json": "076ae4c1845d440054d1fbfff9b28f649b11453b028917fde34711b2ed7674c0",
+    "solar-capture/successors/pv-memory-transfer-v1/results/first-attempt.json": "aec1dd791fc09e5fa6272fd2e52dd83f7442266916800dc9976e4b44abf17ca0",
+    "solar-capture/successors/pv-memory-transfer-v1/results/study.json": "e98aea21a94af5b51720e6bb3d1124d224b419118895a25e83aac600570fcd19",
+    "solar-capture/successors/pv-memory-transfer-v1/run.py": "e1e16f2a51581a28b513330aaa487f207d54ef3658a74a657db6c309421d4985",
+    "solar-capture/successors/pv-memory-transfer-v1/scoring.py": "89baac5db51f5e1f7365560a32342eec56e57f65493c6e90689dcad058ba229a",
+    "solar-capture/successors/pv-memory-transfer-v1/source.py": "34f464660879af7e2e8aa10c0d718cd527d4a38242b55a0aae968b853555847a",
+    "solar-capture/successors/pv-memory-transfer-v1/tests/test_transfer.py": "1a4b167953dafac92cbd762c4f5f9a94070d695f2c616509511ffc3b6dbf869e",
+    "solar-capture/successors/pv-memory-transfer-v1/verify.py": "c20b0af24db59baa66148dc0ec369ae459f6a2185f698d96baa5c0b7ed2087fa"
+  },
+  "freeze_sha256": "ab7a53c171f9e70e09b03a35454a413b793c8942b2ae856e4d04a69a8be69d6b",
+  "fresh_installation": false,
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "physical_clock_alignment_identified": false,
+  "physical_validation": false,
+  "preexisting_owner_files_preserved_except_readme": 879,
+  "scientific_sha256": {
+    "audit": "076ae4c1845d440054d1fbfff9b28f649b11453b028917fde34711b2ed7674c0",
+    "study": "e98aea21a94af5b51720e6bb3d1124d224b419118895a25e83aac600570fcd19"
+  },
+  "status": "PASS"
+}

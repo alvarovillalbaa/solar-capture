@@ -1,0 +1,20 @@
+{
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "0d5c175da727ce66caaebe07f557d3fb9f123f22403d350d8ec0d8d207eeab7c",
+    "acquire.py": "c8577a35ea5f496a62c8b02de1d7b440ba12c59bee4e5cce7f1b74dc6440fb99",
+    "audit.py": "40c7f06a3f869f67016541d3abfb153509835183a1c0306bb440879bec866d19",
+    "intake.py": "46a48e6b033d15d6a227188a4ee0e119fda29523a542527c850df707d295aa7d",
+    "protocol.json": "48e6babbcb9238b1261c8dddbd0676986beca42eb6bab065a8f58dfab4cba6cf",
+    "records.py": "3de38844a751317f4a75bc67eb3c571eb5a27e270a2e7968fd215391f3f09ef5",
+    "reference.md": "69190b97550662699c38ab598e2065d61d97b9201c3ed07d98024a19a6e38dca",
+    "requests.json": "e62fdab3fcc6c9fddc5f2b74dfafbec5761c20a095884644e56d9286ebfeb123",
+    "source-binding.json": "f9fe90dc8a65da0182ce4db41197f0516f1f4b4e303ced2f27bc3cb9ce402d51",
+    "source-review.json": "e3aa4a7e8bb6016af09d7579308dd212b141077068f38764904041e270f17081",
+    "study.py": "5f96f75bb418f67de75f7fe46d0ebd32b112f65e6aa55390630d31b0c2a3e7e4",
+    "tests/test_intake.py": "55d322e53496af5142482f4bfa9ce31c151a08345ce89d3ab34893ae2c06fdab"
+  },
+  "local_freeze_before_first_source_body_GET": true,
+  "recorded_at": "2026-11-19T04:07:05.750321+00:00",
+  "version": "en01/pvgis-weather-intake/1.0.0"
+}

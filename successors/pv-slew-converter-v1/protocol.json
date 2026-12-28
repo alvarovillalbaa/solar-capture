@@ -1,0 +1,11 @@
+{
+  "study": "en01/pv-slew-converter/1.0.0",
+  "parent_receipt_sha256": "a2af55eb4dd57383c6c1fe0b5177965877b9dd0e08610ec7749960d071f2f15c",
+  "primary_key": "2100/420/10",
+  "source_runs": 100,
+  "registration": "Successor after the unbuffered export study. Freeze before calculating the full power and capacity matrix.",
+  "cohort": "Keep all inherited native means and admitted contiguous runs, the two export caps, four ramp limits and four resolutions. Export each run's cap-only energy with exact terminal stock balance. No ramp comparison across gaps or date boundaries.",
+  "primary": "On each run obtain the exact minimum symmetric converter power from the pointwise ramp tube and both total-energy cuts. Report the maximum as the minimal converter power shared by all runs. Compare the four resolutions at 2100 W and 420 W/min.",
+  "secondary": "At each run-specific minimum converter power, certify a usable capacity lower bound from interval deficits and a constructive upper bound from interpolation between extremal export paths. Report a sufficient common usable capacity and common initial reserve using all relative-stock extremes. Capacity upper bounds do not claim an optimal battery design.",
+  "audit": "Use literal timestamps and independently evaluated one-sided affine extrema. Verify a binding lower certificate, the exact export and storage inequalities over every bin, and agreement with the inherited unbuffered and cap-only totals."
+}

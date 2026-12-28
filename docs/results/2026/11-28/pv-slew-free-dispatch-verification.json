@@ -1,0 +1,224 @@
+{
+  "status": "PASS",
+  "study": "en01/pv-slew-free-dispatch/1.0.0",
+  "date": "2026-11-28",
+  "freeze_sha256": "01c89643ebe13359fd6594203fb69a4b4a5c176e6f35bc046376770c3913b120",
+  "parent_loss_receipt": {
+    "path": "docs/results/2026/11-28/pv-slew-losses-verification.json",
+    "sha256": "3fb1e88d535565f58d4264dcb7795c3a6d9332c6255aa35c79603ebf5bc94e16"
+  },
+  "source": {
+    "dataset_doi": "10.48726/6hayh-x0h25",
+    "projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+    "retained_inherited_full_runs": true,
+    "solver_versions": {
+      "numpy": "2.0.1",
+      "scipy": "1.16.3"
+    },
+    "solver_selected_method": "highs-ipm"
+  },
+  "primary": {
+    "runs_per_efficiency": 100,
+    "full_stock_Wh": "11379/100",
+    "initial_and_final_Wh": "57207/1000",
+    "converter_W": 1015,
+    "export_cap_W": 2100,
+    "ramp_W_per_min": 420,
+    "summary_above_cap": {
+      "19/20": {
+        "all_exclusions": 3,
+        "all_full_recoveries": 97,
+        "new_full_recovery": 2,
+        "open": 0,
+        "prior_full_recovery": 95,
+        "seasonal_loss_lower_Wh": "6329920451153893/4500000000000000",
+        "seasonal_loss_upper_Wh": "253208627/180000000"
+      },
+      "81/100": {
+        "all_exclusions": 4,
+        "all_full_recoveries": 96,
+        "new_full_recovery": 4,
+        "open": 0,
+        "prior_full_recovery": 92,
+        "seasonal_loss_lower_Wh": "12855587018217061/900000000000000",
+        "seasonal_loss_upper_Wh": "1714089211/120000000"
+      },
+      "9/10": {
+        "all_exclusions": 4,
+        "all_full_recoveries": 96,
+        "new_full_recovery": 1,
+        "open": 0,
+        "prior_full_recovery": 95,
+        "seasonal_loss_lower_Wh": "6835657232449939/1800000000000000",
+        "seasonal_loss_upper_Wh": "273432071/72000000"
+      }
+    }
+  },
+  "checks": {
+    "native_owner_verification": {
+      "CLI": "PASS",
+      "annual_traces_independently_integrated": 18,
+      "counts": {
+        "cold-windy": {
+          "failed": 0,
+          "incomplete": 0,
+          "infeasible": 0,
+          "valid": 10
+        },
+        "cool-clean": {
+          "failed": 0,
+          "incomplete": 0,
+          "infeasible": 0,
+          "valid": 10
+        },
+        "high-albedo": {
+          "failed": 0,
+          "incomplete": 0,
+          "infeasible": 0,
+          "valid": 10
+        },
+        "holdout": {
+          "failed": 0,
+          "incomplete": 0,
+          "infeasible": 0,
+          "valid": 60
+        },
+        "hot-lossy": {
+          "failed": 0,
+          "incomplete": 0,
+          "infeasible": 0,
+          "valid": 10
+        },
+        "hot-still": {
+          "failed": 0,
+          "incomplete": 0,
+          "infeasible": 0,
+          "valid": 10
+        },
+        "irradiance-extreme": {
+          "failed": 0,
+          "incomplete": 0,
+          "infeasible": 0,
+          "valid": 10
+        },
+        "low-albedo": {
+          "failed": 0,
+          "incomplete": 0,
+          "infeasible": 0,
+          "valid": 10
+        },
+        "missing-week": {
+          "failed": 0,
+          "incomplete": 10,
+          "infeasible": 0,
+          "valid": 0
+        },
+        "optical-only": {
+          "failed": 0,
+          "incomplete": 0,
+          "infeasible": 0,
+          "valid": 10
+        },
+        "outage": {
+          "failed": 0,
+          "incomplete": 0,
+          "infeasible": 0,
+          "valid": 10
+        },
+        "pilot": {
+          "failed": 0,
+          "incomplete": 36,
+          "infeasible": 0,
+          "valid": 0
+        },
+        "search": {
+          "failed": 0,
+          "incomplete": 0,
+          "infeasible": 0,
+          "valid": 48
+        },
+        "soiled-shaded": {
+          "failed": 0,
+          "incomplete": 0,
+          "infeasible": 0,
+          "valid": 10
+        }
+      },
+      "empirical_validation": false,
+      "fnd01_envelopes": 17,
+      "fresh_installation": false,
+      "human_review": false,
+      "max_normalized_integration_discrepancy": 0,
+      "provider_calls": 0,
+      "python": "3.11.8",
+      "scheduled_rows_replayed": 254,
+      "spend_EUR": 0,
+      "status": "PASS",
+      "table_and_figure": "PASS",
+      "tamper_rejection": "PASS",
+      "unit_tests": 20
+    },
+    "independent_source_dispatch_and_dual_audit": {
+      "closing_profiles_checked": 18,
+      "closing_sample_positions_checked": 120960,
+      "dual_certificates_checked": 18,
+      "proposal_sha256": "8c5d1abd5a8849fc150e28e37478e69ae7c2e77c7b0f7ecc19305fbafc13f038",
+      "status": "PASS",
+      "study_sha256": "c6c9e1e6d9f1155c071f331be8e8150866eb6987c370af370cc93d82dbfd77a1",
+      "target_cases_checked": 18
+    },
+    "isolated_source_replay": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket",
+        "DNS",
+        "source read",
+        "write",
+        "mkdir",
+        "SciPy import",
+        "NumPy import"
+      ],
+      "focused_unit_tests_per_runtime": 4,
+      "fresh_installation": false,
+      "gitless": true,
+      "independent_audit": {
+        "closing_profiles_checked": 18,
+        "closing_sample_positions_checked": 120960,
+        "dual_certificates_checked": 18,
+        "proposal_sha256": "8c5d1abd5a8849fc150e28e37478e69ae7c2e77c7b0f7ecc19305fbafc13f038",
+        "status": "PASS",
+        "study_sha256": "c6c9e1e6d9f1155c071f331be8e8150866eb6987c370af370cc93d82dbfd77a1",
+        "target_cases_checked": 18
+      },
+      "logical_bytes": 12709927,
+      "payload_bytes_copied": 0,
+      "replay_runtime": "3.11.16",
+      "source_and_stage_hashes_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong proposal pin"
+      ],
+      "temporary_tree_removed": true
+    },
+    "staged_file_count": 94
+  },
+  "evidence_boundary": "Exact bounds on export over the fixed sampled input and finite retrospective plant model. Floating solver output is a proposal only. Meter and field behavior, other input chronologies, and the global capped-only seasonal optimum are unverified.",
+  "files_sha256": {
+    "docs/results/2026/11-28/pv-slew-free-dispatch-findings.md": "33412aa0e8da0a491df1138c874331e21c25fa13d160f6a0c946084f3d4b5886",
+    "successors/pv-slew-free-dispatch-v1/README.md": "2f07653fbc489e50981c4884cd3f2fdc5b0be52f9f00d438c82264c68f4ae675",
+    "successors/pv-slew-free-dispatch-v1/audit_dispatch.py": "d4f37acdede88e58228fc4f537200af8f0041babb8470a4ee77ee38ceba26cb1",
+    "successors/pv-slew-free-dispatch-v1/certificates.py": "093e73472e5eae21694e835dfc838126a3b644c51c1881dc124df9f91b80f6bf",
+    "successors/pv-slew-free-dispatch-v1/freeze.json": "01c89643ebe13359fd6594203fb69a4b4a5c176e6f35bc046376770c3913b120",
+    "successors/pv-slew-free-dispatch-v1/propose.py": "d6fc808495c02a809882c08796dd0fb3e239bb1b4a01241c277039718962320d",
+    "successors/pv-slew-free-dispatch-v1/protocol.json": "c8453e27d1ae2904034bce3cb1310f88557e47c76423d3dd153398f5fa752cee",
+    "successors/pv-slew-free-dispatch-v1/results/audit.json": "f94bf83f69dceb455001c122755e712ef327478b139c3fc53145e5c1e7d5f266",
+    "successors/pv-slew-free-dispatch-v1/results/export-manifest.json": "68bf5cde666c29fc2a947011812879c7e3383a652b8775497bb52ce72f9a37c6",
+    "successors/pv-slew-free-dispatch-v1/results/first-attempt.json": "1da9b1d5f261267e489975a86f40cc7f28388626ae8af2a5d67d1e5608690cdb",
+    "successors/pv-slew-free-dispatch-v1/results/proposals.json.gz": "8c5d1abd5a8849fc150e28e37478e69ae7c2e77c7b0f7ecc19305fbafc13f038",
+    "successors/pv-slew-free-dispatch-v1/results/study.json": "c6c9e1e6d9f1155c071f331be8e8150866eb6987c370af370cc93d82dbfd77a1",
+    "successors/pv-slew-free-dispatch-v1/run_dispatch.py": "e8996d47fb22948a76155c3d650be07613a7fc619a9c14b77224ba09c4acb268",
+    "successors/pv-slew-free-dispatch-v1/tests/test_dispatch.py": "24c46a135a71b5fae96efef5bf790da72bec009d4a31c1ee9339918a5bcf5bf0"
+  }
+}

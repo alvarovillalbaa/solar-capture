@@ -1,0 +1,24 @@
+{
+  "version": "en01/pv-lab-matrix/1.0.0",
+  "question": "Does using the measured dependence of maximum power on both irradiance and temperature reduce the outdoor power errors of the earlier fixed-coefficient comparison?",
+  "registration": "Reuse the previously exposed August power archive and frozen July-calibrated thermal forecasts. Freeze the electrical interpolation rules before scoring. Outdoor measurements do not fit the electrical models.",
+  "evaluation_month": "2018-08",
+  "parent_files_sha256": {
+    "source.py": "b16a6365dde2e13c000e2cbf475a8dd17e4dc6522c07a6ccc34903b639b3f848",
+    "run.py": "bf029fdbfaeec3f94b3632b6b951d0f7374752bfd635e3b8968e1f42c6278273",
+    "protocol.json": "8fcc96e4e8784df990c76323b6190e66616b759e1c1453386b575c150ded43ff",
+    "freeze.json": "c60929fb5290f38823a6ea20cdec4d932229d5acf9c4fb2c0386df64ec34d12d",
+    "results/study.json": "df70401f3c6a92a7105e662930638fdba6cb0366d442f2ec070b6544771d35ce",
+    "results/audit.json": "83b3491972e87950812d65e2e8d685a9426edd157f05799adb7a4885d812b67a"
+  },
+  "parent_owner_receipt_sha256": "4d2ed99435879d6646251a6cc7f6f03ed841d2723f66b2bfedb68e9df17ec390",
+  "outdoor_csv_sha256": "7d60fef02c0ee3bc79fc45a8dccadf651410a40e5c69b5c376e9f322dd2c7078",
+  "matrix_cells": {"irradiance_column": "A", "power_columns": ["B", "C", "D", "E"], "temperature_row": 8, "irradiance_rows": [9, 10, 11, 12, 13, 14, 15]},
+  "published_blank_cells": ["B9", "E13", "D14", "E14", "D15", "E15"],
+  "models": ["fixed_coefficient", "interpolated_watts", "interpolated_power_per_irradiance"],
+  "queries": ["origin/left_memory", "origin/right_memory", "origin/measured", "ending/left_memory", "ending/right_memory", "ending/measured"],
+  "interpolation": "Use nearest adjacent bracketing knots on each axis. An exact knot uses only that row or column. Refuse any query needing a blank corner with positive weight. The baseline uses exact piecewise-linear 25 C Pm and the published fixed coefficient. The challengers apply bilinear weights to Pm and to Pm/G respectively, with the latter multiplied by query irradiance.",
+  "admission": "Open all prior true-adjacent links and preserve their exact parent dispositions. A parent-admitted link enters the common cohort only if its six queries all have their required measured laboratory corners. Record every missing corner by worksheet cell and query. No padding to a complete matrix and no extrapolation.",
+  "scoring": "Compare all three curves on the common matched cohort at each of the six queries. Report power MAE, bias, maximum absolute error and paired win, loss and tie counts against the fixed-coefficient baseline, pooled and by original calendar block. Primary contrasts are origin/right_memory and ending/measured. Realized ending irradiance and temperature are diagnostic controls. Note the one measured module/site and unchanged backside temperature proxy.",
+  "date_correction": "The prior narrative said August 2015. Both its frozen thermal protocol and its original dated outdoor CSV identify August 2018. The earlier numerical artifacts already used these 2018 rows."
+}

@@ -1,0 +1,10 @@
+{
+  "study": "en01/pv-lab-temperature-drift/1.0.0",
+  "day_gain_receipt_sha256": "30e51e86f37c91e6ba128a8fb50ec654d506ae2a0fb2d76eb4a99e990eaa728a",
+  "offset_bounds_C": [-2, 2],
+  "report_offsets_C": [-2, -1, 0, 1, 2],
+  "perturbation": "Add one common offset to August back-of-module temperatures after freezing all July gains",
+  "admission": "Retain only nominally admitted rows supported by all maps over the entire closed offset interval",
+  "energy": "Retain only original within-date adjacent matched intervals with two retained endpoints",
+  "comparisons": ["instantaneous_point_gain", "daily_energy_point_gain", "daily_energy_energy_gain"]
+}

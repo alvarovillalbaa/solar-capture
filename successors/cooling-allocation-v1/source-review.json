@@ -1,0 +1,10 @@
+{
+  "reviewed_at": "2026-11-19",
+  "primary_source": "https://pvpmc.sandia.gov/modeling-guide/2-dc-module-iv/point-value-models/pvwatts/",
+  "read_scope": "PVWatts equations and applicability text,lines143-160 of the retrieved page",
+  "finding": "The historical point-value law has an irradiance branch above125W/m2 and a quadratic low-light branch through125W/m2,each with a linear cell-temperature correction. The page limits the described model to crystalline silicon applicability. It supplies no calibration or allocation theorem for this study.",
+  "new_measurement_payload_bytes": 0,
+  "source_coefficients_fitted": false,
+  "local_physics_owner": "solar-capture/successors/two-node-pv-v1.0.2",
+  "arithmetic_deviation": "Exact rational interpretation of source finite primitive coefficients is explicit;this successor does not relabel its equilibria as bitwise replays of previous binary64 time histories."
+}

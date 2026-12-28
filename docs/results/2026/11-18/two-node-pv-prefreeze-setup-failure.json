@@ -1,0 +1,9 @@
+{
+  "cause": "Owner directory was already cwd;the generator prefixed it a second time.",
+  "correction": "Resolve owner from current directory before generating the contract.",
+  "freeze_or_scientific_result_existed": false,
+  "new_source_matrix_executed": false,
+  "seal_error": "FileNotFoundError: successors/two-node-pv-v1/source-contract.json",
+  "source_contract_error": "FileNotFoundError: solar-capture/successors/radiative-transient-pv-v1.0.1/freeze.json",
+  "status": "RETAINED_PREFREEZE_LAUNCHER_FAILURE"
+}

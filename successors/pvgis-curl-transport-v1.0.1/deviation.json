@@ -1,0 +1,11 @@
+{
+  "version": "en01/pvgis-curl-transport/1.0.1",
+  "core_freeze_sha256": "e5e7d6540e9fde6869bf650b04d2fd569bfbb30020bfb65b92194efd209a9e9a",
+  "reason": "Before any weather GET,the Python3.11urllib HEAD probe failed with socket.gaierror Errno8:nodename nor servname provided,or not known. The direct managed curl HEAD had returned documented204. The core freeze completed while that probe result was being inspected.",
+  "old_core_client_or_freeze_modified": false,
+  "weather_GETs_before_this_transport_registration": 0,
+  "weather_response_body_inspected_before_this_transport_registration": false,
+  "change": "Use the existing /usr/bin/curl through the managed command interface for the same three exact registered URLs. This adapter builds commands and records returned bytes offline;it does not spawn a client or bypass authentication/permission checks. No redirect,no retry,max45seconds,max4MiB per response. Preserve every transfer result and failure.",
+  "unchanged": "Coordinates,years,API/database,units,time semantics,resource cap,primary intake,independent audit and all numerical/legacy-admission gates.",
+  "proof_limit": "A HEADresponse or transport adaptation is not a successful data GET,resource validation,PV simulation or empirical validation. Source bodies remain unknown until captured."
+}

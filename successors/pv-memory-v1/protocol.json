@@ -1,0 +1,24 @@
+{
+  "version": "en01/pv-memory/1.0.0",
+  "source_rows": 3372,
+  "source_eligible": 3146,
+  "literal_step_seconds": 300,
+  "forcing_sides": ["left", "right"],
+  "families": ["nonnegative", "joint_order"],
+  "metrics": ["conditional", "trace_relaxation"],
+  "tested_budgets_K": ["3", "5", "10", "15", "20"],
+  "max_active_line_iterations": 80,
+  "trace_enclosure_bits": 80,
+  "segment_rule": "Use only adjacent raw rows with two admitted thermal slots and labels separated by exactly 300 seconds. Retain every refusal. Use no missing-hour connection or imputation.",
+  "comparison": "Solve the closed affine envelope exactly for pure steady, one-step conditional memory and its necessary trace-error relaxation. State whether the optimum has a coefficient below one. Run coherent traces at the steady and admitted fitted coefficients with the corresponding response, initializing each available segment once at its first measured temperature.",
+  "limits": [
+    "One exposed module-month. Time labels are naive, and units and synchronization retain their conditional source interpretation.",
+    "Each endpoint hold is an authored assumption. A right-endpoint fit is retrospective.",
+    "Constant first-order memory and nonnegative steady rise. The ordered arm increases with irradiance and decreases with wind.",
+    "The trace lower bound uses necessary pair conditions. The coherent upper bounds are explicit fits on exposed segments. Neither operation claims an exact trace optimum unless the bounds meet.",
+    "There is no gap interpolation, independent holdout, physical time constant identification, electricity integration or consumer admission."
+  ],
+  "physical_validation": false,
+  "new_measurements": 0,
+  "operating_authority": "none"
+}

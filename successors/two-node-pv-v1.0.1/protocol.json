@@ -1,0 +1,55 @@
+{
+  "version": "en01/two-node-pv/1.0.1",
+  "question": "How does finite active/front-to-rear conductance change the exposed isothermal PV predictions,and what diagnostic bias results from using rear temperature in the electrical law?",
+  "registration": "Numerical correction after the exposed v1 first result:288completed runs and288closed balances,but7sampled-rear-extrema refinements and2independent comparisons failed. Freeze before the corrected matrix. Same32inputs,96variants,288runs,physical coefficients and tolerances;not independent confirmation.",
+  "source_cases": 32,
+  "conductance_W_m2K": [
+    20,
+    100,
+    500
+  ],
+  "front_capacity_fraction_exact": "1/4",
+  "convection_front_fraction_exact": "1/2",
+  "thermal_boundary": "Two lumped proxy nodes: active/front receives all source shortwave absorption and supplies potential DC;rear receives internal conduction only. Each face retains its own emissivity and source sky/ground view factors. Total capacity and combined pure convection are preserved.",
+  "electrical_boundary": "The active/front proxy temperature controls the unchanged historical electrical law. Potential DC remains extracted during downstream AC clipping. A second electrical readout using rear temperature is diagnostic only and never changes thermal extraction.",
+  "primary_steps_s": [
+    0.125,
+    0.0625,
+    0.03125
+  ],
+  "logical_two_node_cases": 96,
+  "scheduled_runs": 288,
+  "isothermal_comparators": "32 frozen transient_radiative rows at1.25s,explicitly inherited with source-row hashes. No reoptimized aperture,efficiency,inverter,forcing or total heat capacity.",
+  "primary_method": "Fixed-step coupled RK4 with the same four states for all energy channels;split exactly at forcing boundaries. Compensated constant-memory accumulation. No scalar monotonicity or one-crossing-per-hold assumption is reused.",
+  "step_domain": "Retain source card/forcing physical admission through its steady-validator branch;new coupled transient validation checks actual step,150000primary-step cap and the unchanged coupled row-rate bound. The old scalar100000-step convenience budget would exclude115200-step fine cases;it is not silently bypassed or treated as a storage exception.",
+  "refinement_temperature_K": 0.0001,
+  "refinement_energy_gross_normalized": 0.000001,
+  "balance_gross_normalized_tolerance": 1e-8,
+  "independent_method": "Separately coded two-node Heun equations with blockwise fsum quadrature;no primary physics imports. Decimal50 reconstruction of each node,total and electrical balances,and independent node-storage checks.",
+  "independent_step_s": 0.015625,
+  "independent_temperature_K": 0.0001,
+  "independent_energy_gross_normalized": 0.000005,
+  "energy_scale": "max(1J,external thermal throughput,abs(front storage)+abs(rear storage)). External throughput includes absorbed shortwave,actual DC,absolute face convection and gross radiation,but excludes recycled internal transfer. Node balance scales separately include absolute internal transfer.",
+  "reported_temperatures": "Forcing-boundary states and accepted-grid sampled node/gap extrema. Sampled extrema are not continuous bounds or qualified maximum temperatures.",
+  "contrasts": [
+    "Two-node minus source isothermal final active/front and rear temperatures,DC,net AC and storage",
+    "Rear-temperature electrical readout minus active/front readout on the same two-node trajectory",
+    "Same exposed conditions at all three authored conductances"
+  ],
+  "display_energy_guard_J": 1,
+  "display_temperature_guard_K": 0.001,
+  "display_guard_semantics": "Conservative descriptive output resolution only;not confidence bounds,physical uncertainty or numerical error certificates.",
+  "compute_workers": 3,
+  "parallel_boundary": "Independent pure numerical jobs,ordered results,single-parent exclusive artifact writes;wall-clock scheduling does not control scientific outcomes.",
+  "maximum_report_bytes": 8388608,
+  "failure_policy": "Execute every slot once and retain errors or failed numerical gates. Independent agreement cannot erase a failed primary refinement. No outcome-driven changes to mesh,inputs or support.",
+  "physical_validation": false,
+  "calibrated_cell_back_mapping": false,
+  "new_measurements": 0,
+  "annual_yield_or_operating_authority": false,
+  "resource_policy": "Offline stdlib domain runtime and existing validators only;no installation,large build,copied source export,publication or hardware operation.",
+  "maximum_primary_steps_per_case": 150000,
+  "maximum_independent_steps_per_case": 250000,
+  "correction": "Divide every primary step and the independent Heun step by4;no changed temperature metric or relaxed support. Keep sampled extrema sampled. Preserve v1's complete first negative result."
+}
+

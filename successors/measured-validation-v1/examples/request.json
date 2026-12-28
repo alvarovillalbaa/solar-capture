@@ -1,0 +1,162 @@
+{
+  "design": {
+    "absorptance": 0.9,
+    "aperture_m2": 10.0,
+    "azimuth_deg": 180.0,
+    "cooling_W_m2K": 0.0,
+    "dc_loss": 0.0,
+    "design_id": "baseline",
+    "diffuse_factor": 1.0,
+    "efficiency": 0.2,
+    "fan_W": 0.0,
+    "gamma_per_K": -0.004,
+    "h0_W_m2K": 20.0,
+    "hwind_W_m2K_per_m_s": 6.0,
+    "iam_b0": 0.0,
+    "inverter_W": 5000.0,
+    "inverter_efficiency": 1.0,
+    "land_m2": 30.0,
+    "mass_kg_m2": 12.0,
+    "nominal_W": 2000.0,
+    "optical_domain": "broadband_angular_pre_reflection",
+    "provenance": {
+      "evidence_class": "synthetic_fixture",
+      "rights": "Invented numeric inputs; no third-party or personal data.",
+      "source": "urn:en01:invented:generator-v1",
+      "version": "0.1.0"
+    },
+    "thermal_feedback": false,
+    "tilt_deg": 0.0
+  },
+  "observation": {
+    "campaign_id": "T2-evaluation",
+    "design_sha256": "b7ed47b592602e70ba73d6d2486c6587a73a3155d74096aedb311a23bd7ec33a",
+    "interval_semantics": "UTC_start_window_average",
+    "provenance": {
+      "allowed_uses": [
+        "research_validation"
+      ],
+      "calibration_source": "None; 10 W deterministic toy bounds",
+      "evidence_class": "synthetic_fixture",
+      "measurement_system": "None; authored arithmetic fixture",
+      "rights_basis": "Authored T2 fixture; no measured data",
+      "source": "urn:en01:T2:invented-observations",
+      "uncertainty_semantics": "simultaneous_absolute_bound_W",
+      "version": "1"
+    },
+    "quantity": "net_ac_after_auxiliaries",
+    "rows": [
+      {
+        "duration_s": 3600,
+        "power_W": 1900.0,
+        "quality": "synthetic",
+        "reason": "",
+        "start": "2021-01-01T00:00:00Z",
+        "uncertainty_W": 10.0
+      },
+      {
+        "duration_s": 7200,
+        "power_W": 2200.0,
+        "quality": "synthetic",
+        "reason": "",
+        "start": "2021-01-01T01:00:00Z",
+        "uncertainty_W": 10.0
+      }
+    ],
+    "schema": "en01-net-ac-observations-v1",
+    "site_id": "dry",
+    "unit": "W",
+    "year": 2021
+  },
+  "protocol": {
+    "analysis_class": "exploratory",
+    "calibration_campaign_ids": [
+      "T2-calibration"
+    ],
+    "calibration_site_years": [
+      [
+        "dry",
+        2020
+      ]
+    ],
+    "design_sha256": "b7ed47b592602e70ba73d6d2486c6587a73a3155d74096aedb311a23bd7ec33a",
+    "evaluation_campaign_ids": [
+      "T2-evaluation"
+    ],
+    "evaluation_site_years": [
+      [
+        "dry",
+        2021
+      ]
+    ],
+    "maximum_abs_bias_fraction": 0.1,
+    "maximum_rmse_fraction": 0.1,
+    "minimum_coverage_fraction": 1.0,
+    "protocol_id": "T2-three-hour-v1",
+    "registration_ref": "Authored analytic diagnostic; no external preregistration",
+    "scenario_sha256": "605cc44099490ce3cd214da4dd5718101588bc89e8bdd53a827a978920b745ae",
+    "schema": "en01-net-ac-validation-protocol-v1",
+    "threshold_basis": "500 W arithmetic fixture thresholds; not proposed plant accuracy requirements"
+  },
+  "scenario": {
+    "interval_semantics": "window_average",
+    "latitude_deg": 30.0,
+    "longitude_deg": 0.0,
+    "provenance": {
+      "evidence_class": "synthetic_fixture",
+      "rights": "Invented numeric inputs; no third-party or personal data.",
+      "source": "urn:en01:invented:generator-v1",
+      "version": "0.1.0"
+    },
+    "rows": [
+      {
+        "albedo": 0,
+        "available": true,
+        "duration_s": 3600,
+        "quality": "synthetic",
+        "shading": 0,
+        "soiling": 0,
+        "start": "2021-01-01T00:00:00Z",
+        "weather": {
+          "air_C": 25.0,
+          "azimuth_deg": 180.0,
+          "dhi": 0.0,
+          "dni": 1000.0,
+          "ghi": 1000.0,
+          "wind_m_s": 0.0,
+          "zenith_deg": 0.0
+        }
+      },
+      {
+        "albedo": 0,
+        "available": true,
+        "duration_s": 7200,
+        "quality": "synthetic",
+        "shading": 0,
+        "soiling": 0,
+        "start": "2021-01-01T01:00:00Z",
+        "weather": {
+          "air_C": 25.0,
+          "azimuth_deg": 180.0,
+          "dhi": 0.0,
+          "dni": 1000.0,
+          "ghi": 1000.0,
+          "wind_m_s": 0.0,
+          "zenith_deg": 0.0
+        }
+      }
+    ],
+    "scenario_id": "dry-2021-1d",
+    "site_id": "dry",
+    "units": {
+      "angle": "deg",
+      "duration": "s",
+      "energy": "Wh",
+      "irradiance": "W/m2",
+      "power": "W",
+      "temperature": "degC",
+      "wind": "m/s"
+    },
+    "year": 2021
+  }
+}

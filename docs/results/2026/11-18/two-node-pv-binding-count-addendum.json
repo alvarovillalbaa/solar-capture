@@ -1,0 +1,24 @@
+{
+  "additional_navigation_path_not_previously_bound": "solar-capture/README.md",
+  "affected_first_root_receipt": {
+    "path": "docs/results/2026/11-18/two-node-pv-verification.json",
+    "sha256": "e8c365974eecfe39465da161d3f282b71610cfc60f2b6886d10fcfe5ffba1514"
+  },
+  "affected_owner_receipt": {
+    "path": "solar-capture/docs/results/2026/11-18/two-node-pv-verification.json",
+    "sha256": "8918cab1a50779522393865ab4516e815a700d16df2680f3827d86c8b93ba2f0"
+  },
+  "cause": "The first receipt subtracted all3navigation edits,although only2were members of the previous2954raw-binding map. No integrity failure occurred;the original count understated unchanged bindings by1.",
+  "changed_previously_bound_navigation_paths": [
+    "README.md",
+    "research-workspace.json"
+  ],
+  "field": "prior_root_raw_bindings_unchanged",
+  "previous_reported_count": 2951,
+  "recorded_at": "2026-11-18T14:44:13.115206+00:00",
+  "schema_version": "two-node-pv-binding-count-addendum/1.0.0",
+  "scientific_code_inputs_outcomes_and_owner_receipt_unchanged": true,
+  "source_first_outcomes_overwritten": false,
+  "status": "PASS_METADATA_COUNT_CORRECTION",
+  "verified_count": 2952
+}

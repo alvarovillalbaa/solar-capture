@@ -1,0 +1,19 @@
+{
+  "archived_episodes": 48,
+  "candidate_rate_trials": 18,
+  "drift_enclosures": {
+    "20": [
+      "130840941/134217728000",
+      "130849133/134217728000"
+    ],
+    "21": [
+      "78136769/134217728000",
+      "78144961/134217728000"
+    ]
+  },
+  "inherited_strict_exclusions": 2,
+  "linked_profile_constructions": 2,
+  "literal_episode_witnesses": 96,
+  "status": "PASS",
+  "study_sha256": "9e29f7f853f6c08be509a5ccf3251987cff2db372b055726df6534f32378381c"
+}

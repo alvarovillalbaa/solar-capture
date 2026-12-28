@@ -1,0 +1,9 @@
+{"independent_cases": 12, "scheduled": 96}
+{"independent_cases": 24, "scheduled": 96}
+{"independent_cases": 36, "scheduled": 96}
+{"independent_cases": 48, "scheduled": 96}
+{"independent_cases": 60, "scheduled": 96}
+{"independent_cases": 72, "scheduled": 96}
+{"independent_cases": 84, "scheduled": 96}
+{"independent_cases": 96, "scheduled": 96}
+{"status": "PASS", "sha256": "10faab81abf4ab24a3ba18b69febc7761abb163c2e90bf4450003b068a1a5656", "bytes": 26888}

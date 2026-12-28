@@ -1,0 +1,40 @@
+{
+  "study": "en01/south-tilt/1.0.0",
+  "files": [
+    "../protocol.json",
+    "../run.py",
+    "../result.json",
+    "../weather.csv.gz"
+  ],
+  "question": "How much does south-facing tilt change annual net AC at fixed aperture? Does a single tilt selected on earlier climates retain its gain under alternate near-horizon and diffuse-light assumptions?",
+  "latitude_deg": {
+    "madrid": 40.417,
+    "hamburg": 53.551,
+    "athens": 37.984
+  },
+  "tilt_deg": [
+    0,
+    15,
+    30,
+    45,
+    60
+  ],
+  "albedo": 0.2,
+  "beam_normal_cap_W_m2": 1100,
+  "horizon_cutoff_deg": [
+    3,
+    8
+  ],
+  "skies": [
+    "isotropic",
+    "circumsolar"
+  ],
+  "cards": [
+    "glass",
+    "selective"
+  ],
+  "model": "Infer solar south component from hourly elevation, latitude and approximate day declination. At low elevation or above the DNI cap reclassify unresolved horizontal beam as diffuse, preserving global horizontal energy. Circumsolar scenario reallocates a quarter of original diffuse radiation at elevation >=10 degrees with direct sun. Compare against horizontal under the same scenario. Fixed 0.16 kW AC per square metre and parent nominal electrical model.",
+  "selection": "Select the single highest mean net AC tilt across four parent development site-years on glass at 3 degrees cutoff with isotropic diffuse. Retain the same chosen tilt for both cards and all four sky and cutoff settings. Five transfer site-years were exposed in earlier studies. No clean empirical holdout.",
+  "checks": "Recover nine unchanged parent horizontal yields per card within 1e-6 kWh/m2. Require horizontal GHI conservation and analytic normal-incidence and sky-view checks. Every arm retains clipping and thermal feedback.",
+  "limits": "No tilt-specific metrology, array packing, horizon survey, tracker, row shading or land-area comparison. Optical response is assumed. The solar geometry uses an hourly altitude proxy, with ambiguous low-sun hours treated by scenarios."
+}

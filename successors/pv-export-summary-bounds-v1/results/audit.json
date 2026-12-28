@@ -1,0 +1,8 @@
+{
+  "independent_bound_curve_points": 916542,
+  "quarter_hours_checked": 8729,
+  "source_native_records_checked": 785610,
+  "source_projected_records": 794880,
+  "status": "PASS",
+  "study_sha256": "a69edfde8d7d546f11fa5c22270051aa1600055c18fb9400e2dd542239de9b05"
+}

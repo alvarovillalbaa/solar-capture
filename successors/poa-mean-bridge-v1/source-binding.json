@@ -1,0 +1,19 @@
+{
+  "owner_files": {
+    "configs/designs.json": "a88d103352f2b881f08156957dc58e4a9c2a16ab12ab33142accee7749ce1629",
+    "docs/references/model.md": "8d0c7754e4f6c6d512301dc07af2bb3c184bb01c6723c3497ff46428f3463751",
+    "docs/sources/EN-01-solar-capture.md": "5cdb5cff1e897d005913a30e69f56964b0a1253f1da96ca7c107e2dbc2b980cb",
+    "src/solar_capture/model.py": "0424715e191fb96f4ee735e61175d084614fbad916dccd524c4b5d97e70de92d",
+    "successors/pvgis-weather-intake-v1.0.2/freeze.json": "0bc02705bde5e66421cb4123bda99919951917c2fb220fb09ef02968c3e36113",
+    "successors/pvgis-weather-intake-v1.0.2/raw/madrid.json": "f2b6b0220074324e0b9773a7f212dac786ea86df3cee2a7a72d7dde9cf3da814",
+    "successors/pvgis-weather-intake-v1.0.2/results/acquisition.json": "6bedf5181fd0af121f5f12d21211a3e542df17febd0d8a64c977aa69c3d1440a",
+    "successors/pvgis-weather-intake-v1.0.2/results/audit.json": "347d37dee5948a037f311b6453059425700c371cb61ada7818b60726c9f63f0e",
+    "successors/pvgis-weather-intake-v1.0.2/results/study.json": "063f932b82c5e9679995a1ccadefbc58845de47df43cda04ee511180ba10df34",
+    "successors/pvgis-weather-intake-v1/raw/athens.json": "4cf6bfb4ef9677792f9e2b2cbbc90fcbfaf7855b84fe51c6f450308fbd773dd1",
+    "successors/pvgis-weather-intake-v1/raw/hamburg.json": "728d1b9bbe77d6e7da1eefb5d0f76c9470b0e475e730b673a60995173d572c67",
+    "successors/pvgis-weather-intake-v1/requests.json": "e62fdab3fcc6c9fddc5f2b74dfafbec5761c20a095884644e56d9286ebfeb123",
+    "successors/pvgis-weather-intake-v1/source-review.json": "e3aa4a7e8bb6016af09d7579308dd212b141077068f38764904041e270f17081"
+  },
+  "source_boundaries": "Horizontal parent is exposed and shares weather lineage;tilted queries are new resource projections,not new physical confirmation. Existing equipment coefficients remain invented.",
+  "version": "en01/poa-mean-bridge/1.0.0"
+}

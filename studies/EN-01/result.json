@@ -1,0 +1,1880 @@
+{
+  "freeze_sha256": "f542f7098a3dbfdcfd93d6e6f4beaab8cfd8806a9ebd5689f421ee1630747e8f",
+  "selected": "selective",
+  "site_years": {
+    "clean_open": {
+      "athens-2021": {
+        "antireflective": {
+          "absorbed": 1656.351074,
+          "clip": 0.0,
+          "dc": 345.452982,
+          "fan": 0.0,
+          "gain_pct": 7.15887,
+          "incident": 1799.0679,
+          "kWh_per_kWp": 1562.51,
+          "net_ac": 325.002165,
+          "peak_C": 68.489
+        },
+        "cooled": {
+          "absorbed": 1656.351074,
+          "clip": 0.0,
+          "dc": 350.076066,
+          "fan": 6.6015,
+          "gain_pct": 6.41632,
+          "incident": 1799.0679,
+          "kWh_per_kWp": 1551.683,
+          "net_ac": 322.750063,
+          "peak_C": 59.606
+        },
+        "dark": {
+          "absorbed": 1672.472894,
+          "clip": 0.0,
+          "dc": 320.36046,
+          "fan": 0.0,
+          "gain_pct": -0.62478,
+          "incident": 1799.0679,
+          "kWh_per_kWp": 1506.976,
+          "net_ac": 301.395121,
+          "peak_C": 70.12
+        },
+        "glass": {
+          "absorbed": 1535.944494,
+          "clip": 0.0,
+          "dc": 322.374592,
+          "fan": 0.0,
+          "gain_pct": 0.0,
+          "incident": 1799.0679,
+          "kWh_per_kWp": 1516.45,
+          "net_ac": 303.290016,
+          "peak_C": 66.758
+        },
+        "passive_cooling": {
+          "absorbed": 1535.944494,
+          "clip": 0.0,
+          "dc": 326.432981,
+          "fan": 0.0,
+          "gain_pct": 1.2589,
+          "incident": 1799.0679,
+          "kWh_per_kWp": 1535.541,
+          "net_ac": 307.108148,
+          "peak_C": 58.46
+        },
+        "selective": {
+          "absorbed": 1374.418976,
+          "clip": 0.0,
+          "dc": 349.840475,
+          "fan": 0.0,
+          "gain_pct": 8.51987,
+          "incident": 1799.0679,
+          "kWh_per_kWp": 1582.355,
+          "net_ac": 329.129919,
+          "peak_C": 61.764
+        }
+      },
+      "athens-2022": {
+        "antireflective": {
+          "absorbed": 1668.064878,
+          "clip": 0.0,
+          "dc": 349.202069,
+          "fan": 0.0,
+          "gain_pct": 7.12748,
+          "incident": 1811.45412,
+          "kWh_per_kWp": 1579.468,
+          "net_ac": 328.529307,
+          "peak_C": 65.859
+        },
+        "cooled": {
+          "absorbed": 1668.064878,
+          "clip": 0.0,
+          "dc": 353.528761,
+          "fan": 6.6015,
+          "gain_pct": 6.30218,
+          "incident": 1811.45412,
+          "kWh_per_kWp": 1567.3,
+          "net_ac": 325.998359,
+          "peak_C": 57.455
+        },
+        "dark": {
+          "absorbed": 1684.867729,
+          "clip": 0.0,
+          "dc": 324.019365,
+          "fan": 0.0,
+          "gain_pct": -0.59802,
+          "incident": 1811.45412,
+          "kWh_per_kWp": 1524.187,
+          "net_ac": 304.837419,
+          "peak_C": 67.421
+        },
+        "glass": {
+          "absorbed": 1547.327506,
+          "clip": 0.0,
+          "dc": 325.968711,
+          "fan": 0.0,
+          "gain_pct": 0.0,
+          "incident": 1811.45412,
+          "kWh_per_kWp": 1533.357,
+          "net_ac": 306.671363,
+          "peak_C": 64.248
+        },
+        "passive_cooling": {
+          "absorbed": 1547.327506,
+          "clip": 0.0,
+          "dc": 329.760769,
+          "fan": 0.0,
+          "gain_pct": 1.16332,
+          "incident": 1811.45412,
+          "kWh_per_kWp": 1551.195,
+          "net_ac": 310.238931,
+          "peak_C": 56.309
+        },
+        "selective": {
+          "absorbed": 1384.138942,
+          "clip": 0.0,
+          "dc": 353.451348,
+          "fan": 0.0,
+          "gain_pct": 8.43107,
+          "incident": 1811.45412,
+          "kWh_per_kWp": 1598.688,
+          "net_ac": 332.527028,
+          "peak_C": 59.442
+        }
+      },
+      "athens-2023": {
+        "antireflective": {
+          "absorbed": 1633.681572,
+          "clip": 0.0,
+          "dc": 341.12123,
+          "fan": 0.0,
+          "gain_pct": 7.22763,
+          "incident": 1775.20043,
+          "kWh_per_kWp": 1542.918,
+          "net_ac": 320.926853,
+          "peak_C": 69.184
+        },
+        "cooled": {
+          "absorbed": 1633.681572,
+          "clip": 0.0,
+          "dc": 345.54924,
+          "fan": 6.6015,
+          "gain_pct": 6.41384,
+          "incident": 1775.20043,
+          "kWh_per_kWp": 1531.208,
+          "net_ac": 318.491225,
+          "peak_C": 60.266
+        },
+        "dark": {
+          "absorbed": 1648.455596,
+          "clip": 0.0,
+          "dc": 316.195069,
+          "fan": 0.0,
+          "gain_pct": -0.60763,
+          "incident": 1775.20043,
+          "kWh_per_kWp": 1487.382,
+          "net_ac": 297.476321,
+          "peak_C": 71.03
+        },
+        "glass": {
+          "absorbed": 1513.887793,
+          "clip": 0.0,
+          "dc": 318.128109,
+          "fan": 0.0,
+          "gain_pct": 0.0,
+          "incident": 1775.20043,
+          "kWh_per_kWp": 1496.475,
+          "net_ac": 299.294925,
+          "peak_C": 67.528
+        },
+        "passive_cooling": {
+          "absorbed": 1513.887793,
+          "clip": 0.0,
+          "dc": 322.006557,
+          "fan": 0.0,
+          "gain_pct": 1.21915,
+          "incident": 1775.20043,
+          "kWh_per_kWp": 1514.719,
+          "net_ac": 302.943769,
+          "peak_C": 59.12
+        },
+        "selective": {
+          "absorbed": 1355.608113,
+          "clip": 0.0,
+          "dc": 345.340348,
+          "fan": 0.0,
+          "gain_pct": 8.55386,
+          "incident": 1775.20043,
+          "kWh_per_kWp": 1562.001,
+          "net_ac": 324.8962,
+          "peak_C": 62.453
+        }
+      },
+      "hamburg-2021": {
+        "antireflective": {
+          "absorbed": 935.097934,
+          "clip": 0.0,
+          "dc": 199.065623,
+          "fan": 0.0,
+          "gain_pct": 8.68316,
+          "incident": 1022.29416,
+          "kWh_per_kWp": 900.389,
+          "net_ac": 187.280938,
+          "peak_C": 56.998
+        },
+        "cooled": {
+          "absorbed": 935.097934,
+          "clip": 0.0,
+          "dc": 200.84557,
+          "fan": 6.6195,
+          "gain_pct": 5.81352,
+          "incident": 1022.29416,
+          "kWh_per_kWp": 876.615,
+          "net_ac": 182.336013,
+          "peak_C": 49.065
+        },
+        "dark": {
+          "absorbed": 933.615898,
+          "clip": 0.0,
+          "dc": 182.391799,
+          "fan": 0.0,
+          "gain_pct": -0.42019,
+          "incident": 1022.29416,
+          "kWh_per_kWp": 857.971,
+          "net_ac": 171.594205,
+          "peak_C": 58.224
+        },
+        "glass": {
+          "absorbed": 857.402355,
+          "clip": 0.0,
+          "dc": 183.16142,
+          "fan": 0.0,
+          "gain_pct": 0.0,
+          "incident": 1022.29416,
+          "kWh_per_kWp": 861.591,
+          "net_ac": 172.318264,
+          "peak_C": 55.447
+        },
+        "passive_cooling": {
+          "absorbed": 857.402355,
+          "clip": 0.0,
+          "dc": 184.690457,
+          "fan": 0.0,
+          "gain_pct": 0.8348,
+          "incident": 1022.29416,
+          "kWh_per_kWp": 868.784,
+          "net_ac": 173.756782,
+          "peak_C": 47.995
+        },
+        "selective": {
+          "absorbed": 775.932328,
+          "clip": 0.0,
+          "dc": 200.778235,
+          "fan": 0.0,
+          "gain_pct": 9.61819,
+          "incident": 1022.29416,
+          "kWh_per_kWp": 908.135,
+          "net_ac": 188.892163,
+          "peak_C": 51.349
+        }
+      },
+      "hamburg-2022": {
+        "antireflective": {
+          "absorbed": 1003.467935,
+          "clip": 0.0,
+          "dc": 213.589069,
+          "fan": 0.0,
+          "gain_pct": 8.65036,
+          "incident": 1097.29427,
+          "kWh_per_kWp": 966.08,
+          "net_ac": 200.944596,
+          "peak_C": 58.053
+        },
+        "cooled": {
+          "absorbed": 1003.467935,
+          "clip": 0.0,
+          "dc": 215.589722,
+          "fan": 6.6195,
+          "gain_pct": 6.08892,
+          "incident": 1097.29427,
+          "kWh_per_kWp": 943.304,
+          "net_ac": 196.207311,
+          "peak_C": 50.875
+        },
+        "dark": {
+          "absorbed": 1001.889324,
+          "clip": 0.0,
+          "dc": 195.720793,
+          "fan": 0.0,
+          "gain_pct": -0.43903,
+          "incident": 1097.29427,
+          "kWh_per_kWp": 920.671,
+          "net_ac": 184.134122,
+          "peak_C": 59.16
+        },
+        "glass": {
+          "absorbed": 920.102441,
+          "clip": 0.0,
+          "dc": 196.583862,
+          "fan": 0.0,
+          "gain_pct": 0.0,
+          "incident": 1097.29427,
+          "kWh_per_kWp": 924.73,
+          "net_ac": 184.946097,
+          "peak_C": 56.543
+        },
+        "passive_cooling": {
+          "absorbed": 920.102441,
+          "clip": 0.0,
+          "dc": 198.304225,
+          "fan": 0.0,
+          "gain_pct": 0.87513,
+          "incident": 1097.29427,
+          "kWh_per_kWp": 932.823,
+          "net_ac": 186.564615,
+          "peak_C": 49.813
+        },
+        "selective": {
+          "absorbed": 832.664882,
+          "clip": 0.0,
+          "dc": 215.507917,
+          "fan": 0.0,
+          "gain_pct": 9.62645,
+          "incident": 1097.29427,
+          "kWh_per_kWp": 974.759,
+          "net_ac": 202.749848,
+          "peak_C": 52.722
+        }
+      },
+      "hamburg-2023": {
+        "antireflective": {
+          "absorbed": 966.609018,
+          "clip": 0.0,
+          "dc": 204.596709,
+          "fan": 0.0,
+          "gain_pct": 8.52683,
+          "incident": 1055.94944,
+          "kWh_per_kWp": 925.407,
+          "net_ac": 192.484584,
+          "peak_C": 48.901
+        },
+        "cooled": {
+          "absorbed": 966.609018,
+          "clip": 0.0,
+          "dc": 206.53291,
+          "fan": 6.6195,
+          "gain_pct": 5.82166,
+          "incident": 1055.94944,
+          "kWh_per_kWp": 902.34,
+          "net_ac": 187.686661,
+          "peak_C": 44.756
+        },
+        "dark": {
+          "absorbed": 966.45411,
+          "clip": 0.0,
+          "dc": 187.68159,
+          "fan": 0.0,
+          "gain_pct": -0.44567,
+          "incident": 1055.94944,
+          "kWh_per_kWp": 882.854,
+          "net_ac": 176.57084,
+          "peak_C": 49.826
+        },
+        "glass": {
+          "absorbed": 887.559897,
+          "clip": 0.0,
+          "dc": 188.521782,
+          "fan": 0.0,
+          "gain_pct": 0.0,
+          "incident": 1055.94944,
+          "kWh_per_kWp": 886.806,
+          "net_ac": 177.361293,
+          "peak_C": 47.776
+        },
+        "passive_cooling": {
+          "absorbed": 887.559897,
+          "clip": 0.0,
+          "dc": 190.190752,
+          "fan": 0.0,
+          "gain_pct": 0.88529,
+          "incident": 1055.94944,
+          "kWh_per_kWp": 894.657,
+          "net_ac": 178.93146,
+          "peak_C": 43.906
+        },
+        "selective": {
+          "absorbed": 802.079823,
+          "clip": 0.0,
+          "dc": 206.460006,
+          "fan": 0.0,
+          "gain_pct": 9.5152,
+          "incident": 1055.94944,
+          "kWh_per_kWp": 933.834,
+          "net_ac": 194.237573,
+          "peak_C": 44.848
+        }
+      },
+      "madrid-2021": {
+        "antireflective": {
+          "absorbed": 1614.984977,
+          "clip": 0.0,
+          "dc": 336.540971,
+          "fan": 0.0,
+          "gain_pct": 7.31727,
+          "incident": 1756.52739,
+          "kWh_per_kWp": 1522.201,
+          "net_ac": 316.617746,
+          "peak_C": 71.102
+        },
+        "cooled": {
+          "absorbed": 1614.984977,
+          "clip": 0.0,
+          "dc": 342.30203,
+          "fan": 6.6075,
+          "gain_pct": 6.91477,
+          "incident": 1756.52739,
+          "kWh_per_kWp": 1516.492,
+          "net_ac": 315.43025,
+          "peak_C": 59.427
+        },
+        "dark": {
+          "absorbed": 1627.463007,
+          "clip": 0.0,
+          "dc": 311.312455,
+          "fan": 0.0,
+          "gain_pct": -0.72768,
+          "incident": 1756.52739,
+          "kWh_per_kWp": 1464.414,
+          "net_ac": 292.882758,
+          "peak_C": 73.096
+        },
+        "glass": {
+          "absorbed": 1494.608884,
+          "clip": 0.0,
+          "dc": 313.594412,
+          "fan": 0.0,
+          "gain_pct": 0.0,
+          "incident": 1756.52739,
+          "kWh_per_kWp": 1475.148,
+          "net_ac": 295.029623,
+          "peak_C": 69.14
+        },
+        "passive_cooling": {
+          "absorbed": 1494.608884,
+          "clip": 0.0,
+          "dc": 318.633186,
+          "fan": 0.0,
+          "gain_pct": 1.60678,
+          "incident": 1756.52739,
+          "kWh_per_kWp": 1498.851,
+          "net_ac": 299.770102,
+          "peak_C": 58.1
+        },
+        "selective": {
+          "absorbed": 1340.093917,
+          "clip": 0.0,
+          "dc": 341.526682,
+          "fan": 0.0,
+          "gain_pct": 8.90713,
+          "incident": 1756.52739,
+          "kWh_per_kWp": 1544.751,
+          "net_ac": 321.308303,
+          "peak_C": 63.113
+        }
+      },
+      "madrid-2022": {
+        "antireflective": {
+          "absorbed": 1612.72818,
+          "clip": 0.0,
+          "dc": 333.369034,
+          "fan": 0.0,
+          "gain_pct": 7.27366,
+          "incident": 1753.52911,
+          "kWh_per_kWp": 1507.854,
+          "net_ac": 313.633587,
+          "peak_C": 69.482
+        },
+        "cooled": {
+          "absorbed": 1612.72818,
+          "clip": 0.0,
+          "dc": 339.173537,
+          "fan": 6.6075,
+          "gain_pct": 6.88147,
+          "incident": 1753.52911,
+          "kWh_per_kWp": 1502.341,
+          "net_ac": 312.486963,
+          "peak_C": 59.814
+        },
+        "dark": {
+          "absorbed": 1625.940946,
+          "clip": 0.0,
+          "dc": 308.462077,
+          "fan": 0.0,
+          "gain_pct": -0.74107,
+          "incident": 1753.52911,
+          "kWh_per_kWp": 1451.006,
+          "net_ac": 290.201122,
+          "peak_C": 71.357
+        },
+        "glass": {
+          "absorbed": 1493.211073,
+          "clip": 0.0,
+          "dc": 310.765049,
+          "fan": 0.0,
+          "gain_pct": 0.0,
+          "incident": 1753.52911,
+          "kWh_per_kWp": 1461.839,
+          "net_ac": 292.367758,
+          "peak_C": 67.658
+        },
+        "passive_cooling": {
+          "absorbed": 1493.211073,
+          "clip": 0.0,
+          "dc": 315.848576,
+          "fan": 0.0,
+          "gain_pct": 1.63581,
+          "incident": 1753.52911,
+          "kWh_per_kWp": 1485.752,
+          "net_ac": 297.150341,
+          "peak_C": 58.679
+        },
+        "selective": {
+          "absorbed": 1338.221255,
+          "clip": 0.0,
+          "dc": 338.394093,
+          "fan": 0.0,
+          "gain_pct": 8.89065,
+          "incident": 1753.52911,
+          "kWh_per_kWp": 1530.583,
+          "net_ac": 318.361163,
+          "peak_C": 62.012
+        }
+      },
+      "madrid-2023": {
+        "antireflective": {
+          "absorbed": 1658.829747,
+          "clip": 0.0,
+          "dc": 344.364325,
+          "fan": 0.0,
+          "gain_pct": 7.26184,
+          "incident": 1804.20174,
+          "kWh_per_kWp": 1557.586,
+          "net_ac": 323.977957,
+          "peak_C": 68.002
+        },
+        "cooled": {
+          "absorbed": 1658.829747,
+          "clip": 0.0,
+          "dc": 350.321608,
+          "fan": 6.6075,
+          "gain_pct": 6.9298,
+          "incident": 1804.20174,
+          "kWh_per_kWp": 1552.765,
+          "net_ac": 322.975069,
+          "peak_C": 58.195
+        },
+        "dark": {
+          "absorbed": 1671.914636,
+          "clip": 0.0,
+          "dc": 318.687834,
+          "fan": 0.0,
+          "gain_pct": -0.73582,
+          "incident": 1804.20174,
+          "kWh_per_kWp": 1499.108,
+          "net_ac": 299.821515,
+          "peak_C": 69.772
+        },
+        "glass": {
+          "absorbed": 1535.431808,
+          "clip": 0.0,
+          "dc": 321.050189,
+          "fan": 0.0,
+          "gain_pct": 0.0,
+          "incident": 1804.20174,
+          "kWh_per_kWp": 1510.22,
+          "net_ac": 302.044018,
+          "peak_C": 66.228
+        },
+        "passive_cooling": {
+          "absorbed": 1535.431808,
+          "clip": 0.0,
+          "dc": 326.261687,
+          "fan": 0.0,
+          "gain_pct": 1.62327,
+          "incident": 1804.20174,
+          "kWh_per_kWp": 1534.735,
+          "net_ac": 306.946995,
+          "peak_C": 56.962
+        },
+        "selective": {
+          "absorbed": 1376.475747,
+          "clip": 0.0,
+          "dc": 349.523913,
+          "fan": 0.0,
+          "gain_pct": 8.86893,
+          "incident": 1804.20174,
+          "kWh_per_kWp": 1580.924,
+          "net_ac": 328.832097,
+          "peak_C": 60.905
+        }
+      }
+    },
+    "dirty_clipped": {
+      "athens-2021": {
+        "antireflective": {
+          "absorbed": 1490.715967,
+          "clip": 7.485314,
+          "dc": 312.022225,
+          "fan": 0.0,
+          "gain_pct": 6.09531,
+          "incident": 1799.0679,
+          "kWh_per_kWp": 1375.313,
+          "net_ac": 286.065195,
+          "peak_C": 65.234
+        },
+        "cooled": {
+          "absorbed": 1490.715967,
+          "clip": 9.072286,
+          "dc": 315.752645,
+          "fan": 6.6015,
+          "gain_pct": 4.36001,
+          "incident": 1799.0679,
+          "kWh_per_kWp": 1352.819,
+          "net_ac": 281.386303,
+          "peak_C": 57.64
+        },
+        "dark": {
+          "absorbed": 1505.225604,
+          "clip": 3.627745,
+          "dc": 289.366266,
+          "fan": 0.0,
+          "gain_pct": -0.37916,
+          "incident": 1799.0679,
+          "kWh_per_kWp": 1343.04,
+          "net_ac": 268.608038,
+          "peak_C": 66.702
+        },
+        "glass": {
+          "absorbed": 1382.350045,
+          "clip": 4.136841,
+          "dc": 290.994072,
+          "fan": 0.0,
+          "gain_pct": 0.0,
+          "incident": 1799.0679,
+          "kWh_per_kWp": 1348.152,
+          "net_ac": 269.630382,
+          "peak_C": 63.686
+        },
+        "passive_cooling": {
+          "absorbed": 1382.350045,
+          "clip": 5.272857,
+          "dc": 294.26929,
+          "fan": 0.0,
+          "gain_pct": 0.72147,
+          "incident": 1799.0679,
+          "kWh_per_kWp": 1357.878,
+          "net_ac": 271.575691,
+          "peak_C": 56.683
+        },
+        "selective": {
+          "absorbed": 1236.977079,
+          "clip": 8.963141,
+          "dc": 315.568001,
+          "fan": 0.0,
+          "gain_pct": 6.78442,
+          "incident": 1799.0679,
+          "kWh_per_kWp": 1384.246,
+          "net_ac": 287.923234,
+          "peak_C": 59.351
+        }
+      },
+      "athens-2022": {
+        "antireflective": {
+          "absorbed": 1501.258391,
+          "clip": 8.818645,
+          "dc": 315.353819,
+          "fan": 0.0,
+          "gain_pct": 5.97897,
+          "incident": 1811.45412,
+          "kWh_per_kWp": 1383.972,
+          "net_ac": 287.866228,
+          "peak_C": 62.798
+        },
+        "cooled": {
+          "absorbed": 1501.258391,
+          "clip": 10.24568,
+          "dc": 318.845811,
+          "fan": 6.6015,
+          "gain_pct": 4.23272,
+          "incident": 1811.45412,
+          "kWh_per_kWp": 1361.168,
+          "net_ac": 283.122959,
+          "peak_C": 55.277
+        },
+        "dark": {
+          "absorbed": 1516.380956,
+          "clip": 4.664602,
+          "dc": 292.627381,
+          "fan": 0.0,
+          "gain_pct": -0.3632,
+          "incident": 1811.45412,
+          "kWh_per_kWp": 1353.196,
+          "net_ac": 270.639238,
+          "peak_C": 64.203
+        },
+        "glass": {
+          "absorbed": 1392.594756,
+          "clip": 5.160395,
+          "dc": 294.203007,
+          "fan": 0.0,
+          "gain_pct": 0.0,
+          "incident": 1811.45412,
+          "kWh_per_kWp": 1358.129,
+          "net_ac": 271.625794,
+          "peak_C": 61.356
+        },
+        "passive_cooling": {
+          "absorbed": 1392.594756,
+          "clip": 6.163172,
+          "dc": 297.263886,
+          "fan": 0.0,
+          "gain_pct": 0.69099,
+          "incident": 1811.45412,
+          "kWh_per_kWp": 1367.513,
+          "net_ac": 273.502692,
+          "peak_C": 54.25
+        },
+        "selective": {
+          "absorbed": 1245.725047,
+          "clip": 10.246249,
+          "dc": 318.788308,
+          "fan": 0.0,
+          "gain_pct": 6.64296,
+          "incident": 1811.45412,
+          "kWh_per_kWp": 1392.643,
+          "net_ac": 289.669791,
+          "peak_C": 57.041
+        }
+      },
+      "athens-2023": {
+        "antireflective": {
+          "absorbed": 1470.313415,
+          "clip": 6.237881,
+          "dc": 308.069979,
+          "fan": 0.0,
+          "gain_pct": 6.2879,
+          "incident": 1775.20043,
+          "kWh_per_kWp": 1363.434,
+          "net_ac": 283.594355,
+          "peak_C": 65.961
+        },
+        "cooled": {
+          "absorbed": 1470.313415,
+          "clip": 7.616289,
+          "dc": 311.64338,
+          "fan": 6.6015,
+          "gain_pct": 4.55711,
+          "incident": 1775.20043,
+          "kWh_per_kWp": 1341.232,
+          "net_ac": 278.976303,
+          "peak_C": 58.119
+        },
+        "dark": {
+          "absorbed": 1483.610037,
+          "clip": 2.909662,
+          "dc": 285.590013,
+          "fan": 0.0,
+          "gain_pct": -0.39118,
+          "incident": 1775.20043,
+          "kWh_per_kWp": 1328.867,
+          "net_ac": 265.773422,
+          "peak_C": 67.469
+        },
+        "glass": {
+          "absorbed": 1362.499013,
+          "clip": 3.335811,
+          "dc": 287.152387,
+          "fan": 0.0,
+          "gain_pct": 0.0,
+          "incident": 1775.20043,
+          "kWh_per_kWp": 1334.086,
+          "net_ac": 266.817155,
+          "peak_C": 64.48
+        },
+        "passive_cooling": {
+          "absorbed": 1362.499013,
+          "clip": 4.275726,
+          "dc": 290.282743,
+          "fan": 0.0,
+          "gain_pct": 0.7515,
+          "incident": 1775.20043,
+          "kWh_per_kWp": 1344.111,
+          "net_ac": 268.822279,
+          "peak_C": 57.157
+        },
+        "selective": {
+          "absorbed": 1220.047302,
+          "clip": 7.530673,
+          "dc": 311.479869,
+          "fan": 0.0,
+          "gain_pct": 7.00571,
+          "incident": 1775.20043,
+          "kWh_per_kWp": 1372.642,
+          "net_ac": 285.509588,
+          "peak_C": 59.925
+        }
+      },
+      "hamburg-2021": {
+        "antireflective": {
+          "absorbed": 841.588141,
+          "clip": 0.413517,
+          "dc": 178.592403,
+          "fan": 0.0,
+          "gain_pct": 8.55562,
+          "incident": 1022.29416,
+          "kWh_per_kWp": 805.799,
+          "net_ac": 167.606216,
+          "peak_C": 54.327
+        },
+        "cooled": {
+          "absorbed": 841.588141,
+          "clip": 0.550287,
+          "dc": 180.028657,
+          "fan": 6.6195,
+          "gain_pct": 5.05487,
+          "incident": 1022.29416,
+          "kWh_per_kWp": 779.813,
+          "net_ac": 162.201174,
+          "peak_C": 47.223
+        },
+        "dark": {
+          "absorbed": 840.254308,
+          "clip": 0.089848,
+          "dc": 163.61429,
+          "fan": 0.0,
+          "gain_pct": -0.36151,
+          "incident": 1022.29416,
+          "kWh_per_kWp": 769.192,
+          "net_ac": 153.838475,
+          "peak_C": 55.432
+        },
+        "glass": {
+          "absorbed": 771.66212,
+          "clip": 0.116467,
+          "dc": 164.235857,
+          "fan": 0.0,
+          "gain_pct": 0.0,
+          "incident": 1022.29416,
+          "kWh_per_kWp": 771.983,
+          "net_ac": 154.396627,
+          "peak_C": 52.939
+        },
+        "passive_cooling": {
+          "absorbed": 771.66212,
+          "clip": 0.178852,
+          "dc": 165.469749,
+          "fan": 0.0,
+          "gain_pct": 0.71145,
+          "incident": 1022.29416,
+          "kWh_per_kWp": 777.475,
+          "net_ac": 155.495088,
+          "peak_C": 46.264
+        },
+        "selective": {
+          "absorbed": 698.339095,
+          "clip": 0.544855,
+          "dc": 179.97555,
+          "fan": 0.0,
+          "gain_pct": 9.31336,
+          "incident": 1022.29416,
+          "kWh_per_kWp": 811.424,
+          "net_ac": 168.776142,
+          "peak_C": 49.259
+        }
+      },
+      "hamburg-2022": {
+        "antireflective": {
+          "absorbed": 903.121141,
+          "clip": 0.435947,
+          "dc": 191.806853,
+          "fan": 0.0,
+          "gain_pct": 8.53798,
+          "incident": 1097.29427,
+          "kWh_per_kWp": 865.461,
+          "net_ac": 180.015941,
+          "peak_C": 55.53
+        },
+        "cooled": {
+          "absorbed": 903.121141,
+          "clip": 0.617633,
+          "dc": 193.421385,
+          "fan": 6.6195,
+          "gain_pct": 5.35313,
+          "incident": 1097.29427,
+          "kWh_per_kWp": 840.066,
+          "net_ac": 174.733706,
+          "peak_C": 49.143
+        },
+        "dark": {
+          "absorbed": 901.700392,
+          "clip": 0.092299,
+          "dc": 175.725636,
+          "fan": 0.0,
+          "gain_pct": -0.37676,
+          "incident": 1097.29427,
+          "kWh_per_kWp": 826.152,
+          "net_ac": 165.23038,
+          "peak_C": 56.526
+        },
+        "glass": {
+          "absorbed": 828.092197,
+          "clip": 0.123301,
+          "dc": 176.422782,
+          "fan": 0.0,
+          "gain_pct": 0.0,
+          "incident": 1097.29427,
+          "kWh_per_kWp": 829.276,
+          "net_ac": 165.855252,
+          "peak_C": 54.178
+        },
+        "passive_cooling": {
+          "absorbed": 828.092197,
+          "clip": 0.200204,
+          "dc": 177.811209,
+          "fan": 0.0,
+          "gain_pct": 0.74121,
+          "incident": 1097.29427,
+          "kWh_per_kWp": 835.423,
+          "net_ac": 167.084582,
+          "peak_C": 48.438
+        },
+        "selective": {
+          "absorbed": 749.398394,
+          "clip": 0.602502,
+          "dc": 193.356833,
+          "fan": 0.0,
+          "gain_pct": 9.31677,
+          "incident": 1097.29427,
+          "kWh_per_kWp": 871.671,
+          "net_ac": 181.307606,
+          "peak_C": 50.745
+        }
+      },
+      "hamburg-2023": {
+        "antireflective": {
+          "absorbed": 869.948116,
+          "clip": 0.623607,
+          "dc": 183.571932,
+          "fan": 0.0,
+          "gain_pct": 8.31165,
+          "incident": 1055.94944,
+          "kWh_per_kWp": 827.312,
+          "net_ac": 172.080866,
+          "peak_C": 46.947
+        },
+        "cooled": {
+          "absorbed": 869.948116,
+          "clip": 0.859903,
+          "dc": 185.134175,
+          "fan": 6.6195,
+          "gain_pct": 4.92156,
+          "incident": 1055.94944,
+          "kWh_per_kWp": 801.417,
+          "net_ac": 166.694829,
+          "peak_C": 43.348
+        },
+        "dark": {
+          "absorbed": 869.808699,
+          "clip": 0.134723,
+          "dc": 168.384382,
+          "fan": 0.0,
+          "gain_pct": -0.37411,
+          "incident": 1055.94944,
+          "kWh_per_kWp": 791.407,
+          "net_ac": 158.281304,
+          "peak_C": 47.78
+        },
+        "glass": {
+          "absorbed": 798.803907,
+          "clip": 0.178756,
+          "dc": 169.062952,
+          "fan": 0.0,
+          "gain_pct": 0.0,
+          "incident": 1055.94944,
+          "kWh_per_kWp": 794.378,
+          "net_ac": 158.87567,
+          "peak_C": 45.939
+        },
+        "passive_cooling": {
+          "absorbed": 798.803907,
+          "clip": 0.289292,
+          "dc": 170.409699,
+          "fan": 0.0,
+          "gain_pct": 0.72792,
+          "incident": 1055.94944,
+          "kWh_per_kWp": 800.161,
+          "net_ac": 160.032153,
+          "peak_C": 42.585
+        },
+        "selective": {
+          "absorbed": 721.871841,
+          "clip": 0.841511,
+          "dc": 185.076766,
+          "fan": 0.0,
+          "gain_pct": 9.0656,
+          "incident": 1055.94944,
+          "kWh_per_kWp": 833.071,
+          "net_ac": 173.27871,
+          "peak_C": 43.425
+        }
+      },
+      "madrid-2021": {
+        "antireflective": {
+          "absorbed": 1453.486479,
+          "clip": 8.477885,
+          "dc": 304.196504,
+          "fan": 0.0,
+          "gain_pct": 6.25361,
+          "incident": 1756.52739,
+          "kWh_per_kWp": 1335.145,
+          "net_ac": 277.710185,
+          "peak_C": 67.271
+        },
+        "cooled": {
+          "absorbed": 1453.486479,
+          "clip": 10.467005,
+          "dc": 308.843563,
+          "fan": 6.6075,
+          "gain_pct": 4.63722,
+          "incident": 1756.52739,
+          "kWh_per_kWp": 1314.834,
+          "net_ac": 273.485519,
+          "peak_C": 56.837
+        },
+        "dark": {
+          "absorbed": 1464.716706,
+          "clip": 4.531997,
+          "dc": 281.440474,
+          "fan": 0.0,
+          "gain_pct": -0.42784,
+          "incident": 1756.52739,
+          "kWh_per_kWp": 1301.236,
+          "net_ac": 260.247201,
+          "peak_C": 69.065
+        },
+        "glass": {
+          "absorbed": 1345.147996,
+          "clip": 5.148435,
+          "dc": 283.284285,
+          "fan": 0.0,
+          "gain_pct": 0.0,
+          "incident": 1756.52739,
+          "kWh_per_kWp": 1306.827,
+          "net_ac": 261.36542,
+          "peak_C": 65.519
+        },
+        "passive_cooling": {
+          "absorbed": 1345.147996,
+          "clip": 6.605063,
+          "dc": 287.349396,
+          "fan": 0.0,
+          "gain_pct": 0.90595,
+          "incident": 1756.52739,
+          "kWh_per_kWp": 1318.666,
+          "net_ac": 263.733249,
+          "peak_C": 55.649
+        },
+        "selective": {
+          "absorbed": 1206.084526,
+          "clip": 10.186789,
+          "dc": 308.224646,
+          "fan": 0.0,
+          "gain_pct": 7.04972,
+          "incident": 1756.52739,
+          "kWh_per_kWp": 1345.149,
+          "net_ac": 279.790958,
+          "peak_C": 60.111
+        }
+      },
+      "madrid-2022": {
+        "antireflective": {
+          "absorbed": 1451.455362,
+          "clip": 9.049382,
+          "dc": 301.344286,
+          "fan": 0.0,
+          "gain_pct": 6.14766,
+          "incident": 1753.52911,
+          "kWh_per_kWp": 1319.497,
+          "net_ac": 274.455322,
+          "peak_C": 65.905
+        },
+        "cooled": {
+          "absorbed": 1451.455362,
+          "clip": 11.147733,
+          "dc": 306.026074,
+          "fan": 6.6075,
+          "gain_pct": 4.48413,
+          "incident": 1753.52911,
+          "kWh_per_kWp": 1298.818,
+          "net_ac": 270.154098,
+          "peak_C": 57.662
+        },
+        "dark": {
+          "absorbed": 1463.346852,
+          "clip": 4.911842,
+          "dc": 278.887822,
+          "fan": 0.0,
+          "gain_pct": -0.42315,
+          "incident": 1753.52911,
+          "kWh_per_kWp": 1287.329,
+          "net_ac": 257.46582,
+          "peak_C": 67.592
+        },
+        "glass": {
+          "absorbed": 1343.889966,
+          "clip": 5.568301,
+          "dc": 280.74854,
+          "fan": 0.0,
+          "gain_pct": 0.0,
+          "incident": 1753.52911,
+          "kWh_per_kWp": 1292.8,
+          "net_ac": 258.559925,
+          "peak_C": 64.275
+        },
+        "passive_cooling": {
+          "absorbed": 1343.889966,
+          "clip": 7.105898,
+          "dc": 284.849477,
+          "fan": 0.0,
+          "gain_pct": 0.8975,
+          "incident": 1753.52911,
+          "kWh_per_kWp": 1304.402,
+          "net_ac": 260.88049,
+          "peak_C": 56.658
+        },
+        "selective": {
+          "absorbed": 1204.39913,
+          "clip": 10.863186,
+          "dc": 305.404048,
+          "fan": 0.0,
+          "gain_pct": 6.92335,
+          "incident": 1753.52911,
+          "kWh_per_kWp": 1329.139,
+          "net_ac": 276.460943,
+          "peak_C": 59.208
+        }
+      },
+      "madrid-2023": {
+        "antireflective": {
+          "absorbed": 1492.946772,
+          "clip": 8.660586,
+          "dc": 311.435053,
+          "fan": 0.0,
+          "gain_pct": 6.16968,
+          "incident": 1804.20174,
+          "kWh_per_kWp": 1367.007,
+          "net_ac": 284.337512,
+          "peak_C": 64.609
+        },
+        "cooled": {
+          "absorbed": 1492.946772,
+          "clip": 10.706017,
+          "dc": 316.240602,
+          "fan": 6.6075,
+          "gain_pct": 4.62687,
+          "incident": 1804.20174,
+          "kWh_per_kWp": 1347.143,
+          "net_ac": 280.205641,
+          "peak_C": 55.838
+        },
+        "dark": {
+          "absorbed": 1504.723172,
+          "clip": 4.512878,
+          "dc": 288.232283,
+          "fan": 0.0,
+          "gain_pct": -0.43246,
+          "incident": 1804.20174,
+          "kWh_per_kWp": 1333.28,
+          "net_ac": 266.656053,
+          "peak_C": 66.171
+        },
+        "glass": {
+          "absorbed": 1381.888628,
+          "clip": 5.150547,
+          "dc": 290.141139,
+          "fan": 0.0,
+          "gain_pct": 0.0,
+          "incident": 1804.20174,
+          "kWh_per_kWp": 1339.071,
+          "net_ac": 267.814237,
+          "peak_C": 63.023
+        },
+        "passive_cooling": {
+          "absorbed": 1381.888628,
+          "clip": 6.651227,
+          "dc": 294.345716,
+          "fan": 0.0,
+          "gain_pct": 0.91667,
+          "incident": 1804.20174,
+          "kWh_per_kWp": 1351.346,
+          "net_ac": 270.269223,
+          "peak_C": 54.733
+        },
+        "selective": {
+          "absorbed": 1238.828173,
+          "clip": 10.436234,
+          "dc": 315.603953,
+          "fan": 0.0,
+          "gain_pct": 6.97115,
+          "incident": 1804.20174,
+          "kWh_per_kWp": 1377.327,
+          "net_ac": 286.483965,
+          "peak_C": 58.246
+        }
+      }
+    },
+    "nominal": {
+      "athens-2021": {
+        "antireflective": {
+          "absorbed": 1623.224053,
+          "clip": 0.249801,
+          "dc": 338.808947,
+          "fan": 0.0,
+          "gain_pct": 7.09438,
+          "incident": 1799.0679,
+          "kWh_per_kWp": 1531.258,
+          "net_ac": 318.501657,
+          "peak_C": 67.836
+        },
+        "cooled": {
+          "absorbed": 1623.224053,
+          "clip": 0.503544,
+          "dc": 343.245601,
+          "fan": 6.6015,
+          "gain_pct": 6.19283,
+          "incident": 1799.0679,
+          "kWh_per_kWp": 1518.367,
+          "net_ac": 315.820417,
+          "peak_C": 59.171
+        },
+        "dark": {
+          "absorbed": 1639.023436,
+          "clip": 0.013827,
+          "dc": 314.205292,
+          "fan": 0.0,
+          "gain_pct": -0.60937,
+          "incident": 1799.0679,
+          "kWh_per_kWp": 1477.953,
+          "net_ac": 295.590511,
+          "peak_C": 69.434
+        },
+        "glass": {
+          "absorbed": 1505.225604,
+          "clip": 0.020627,
+          "dc": 316.138829,
+          "fan": 0.0,
+          "gain_pct": 0.0,
+          "incident": 1799.0679,
+          "kWh_per_kWp": 1487.014,
+          "net_ac": 297.402783,
+          "peak_C": 66.142
+        },
+        "passive_cooling": {
+          "absorbed": 1505.225604,
+          "clip": 0.044081,
+          "dc": 320.03368,
+          "fan": 0.0,
+          "gain_pct": 1.22421,
+          "incident": 1799.0679,
+          "kWh_per_kWp": 1505.218,
+          "net_ac": 301.043605,
+          "peak_C": 58.104
+        },
+        "selective": {
+          "absorbed": 1346.930597,
+          "clip": 0.5098,
+          "dc": 343.020822,
+          "fan": 0.0,
+          "gain_pct": 8.33933,
+          "incident": 1799.0679,
+          "kWh_per_kWp": 1549.059,
+          "net_ac": 322.20419,
+          "peak_C": 61.28
+        }
+      },
+      "athens-2022": {
+        "antireflective": {
+          "absorbed": 1634.703581,
+          "clip": 0.46593,
+          "dc": 342.469544,
+          "fan": 0.0,
+          "gain_pct": 7.00479,
+          "incident": 1811.45412,
+          "kWh_per_kWp": 1546.776,
+          "net_ac": 321.729417,
+          "peak_C": 65.245
+        },
+        "cooled": {
+          "absorbed": 1634.703581,
+          "clip": 0.761491,
+          "dc": 346.621935,
+          "fan": 6.6015,
+          "gain_pct": 6.01018,
+          "incident": 1811.45412,
+          "kWh_per_kWp": 1532.399,
+          "net_ac": 318.738925,
+          "peak_C": 57.019
+        },
+        "dark": {
+          "absorbed": 1651.170374,
+          "clip": 0.039732,
+          "dc": 317.779473,
+          "fan": 0.0,
+          "gain_pct": -0.57906,
+          "incident": 1811.45412,
+          "kWh_per_kWp": 1494.636,
+          "net_ac": 298.927196,
+          "peak_C": 66.776
+        },
+        "glass": {
+          "absorbed": 1516.380956,
+          "clip": 0.059291,
+          "dc": 319.650856,
+          "fan": 0.0,
+          "gain_pct": 0.0,
+          "incident": 1811.45412,
+          "kWh_per_kWp": 1503.341,
+          "net_ac": 300.668234,
+          "peak_C": 63.668
+        },
+        "passive_cooling": {
+          "absorbed": 1516.380956,
+          "clip": 0.106301,
+          "dc": 323.290248,
+          "fan": 0.0,
+          "gain_pct": 1.12314,
+          "incident": 1811.45412,
+          "kWh_per_kWp": 1520.226,
+          "net_ac": 304.045165,
+          "peak_C": 55.896
+        },
+        "selective": {
+          "absorbed": 1356.456163,
+          "clip": 0.795657,
+          "dc": 346.548832,
+          "fan": 0.0,
+          "gain_pct": 8.17155,
+          "incident": 1811.45412,
+          "kWh_per_kWp": 1563.642,
+          "net_ac": 325.237484,
+          "peak_C": 58.961
+        }
+      },
+      "athens-2023": {
+        "antireflective": {
+          "absorbed": 1601.007941,
+          "clip": 0.139735,
+          "dc": 334.548225,
+          "fan": 0.0,
+          "gain_pct": 7.19267,
+          "incident": 1775.20043,
+          "kWh_per_kWp": 1512.516,
+          "net_ac": 314.603236,
+          "peak_C": 68.537
+        },
+        "cooled": {
+          "absorbed": 1601.007941,
+          "clip": 0.31477,
+          "dc": 338.797767,
+          "fan": 6.6015,
+          "gain_pct": 6.24594,
+          "incident": 1775.20043,
+          "kWh_per_kWp": 1499.157,
+          "net_ac": 311.824669,
+          "peak_C": 59.808
+        },
+        "dark": {
+          "absorbed": 1615.486484,
+          "clip": 0.00292,
+          "dc": 310.113049,
+          "fan": 0.0,
+          "gain_pct": -0.59347,
+          "incident": 1775.20043,
+          "kWh_per_kWp": 1458.757,
+          "net_ac": 291.751436,
+          "peak_C": 70.274
+        },
+        "glass": {
+          "absorbed": 1483.610037,
+          "clip": 0.006968,
+          "dc": 311.968761,
+          "fan": 0.0,
+          "gain_pct": 0.0,
+          "incident": 1775.20043,
+          "kWh_per_kWp": 1467.466,
+          "net_ac": 293.493243,
+          "peak_C": 66.916
+        },
+        "passive_cooling": {
+          "absorbed": 1483.610037,
+          "clip": 0.023993,
+          "dc": 315.691003,
+          "fan": 0.0,
+          "gain_pct": 1.18737,
+          "incident": 1775.20043,
+          "kWh_per_kWp": 1484.891,
+          "net_ac": 296.978102,
+          "peak_C": 58.727
+        },
+        "selective": {
+          "absorbed": 1328.495951,
+          "clip": 0.321791,
+          "dc": 338.598508,
+          "fan": 0.0,
+          "gain_pct": 8.42896,
+          "incident": 1775.20043,
+          "kWh_per_kWp": 1529.96,
+          "net_ac": 318.231685,
+          "peak_C": 61.946
+        }
+      },
+      "hamburg-2021": {
+        "antireflective": {
+          "absorbed": 916.395975,
+          "clip": 0.0,
+          "dc": 194.987006,
+          "fan": 0.0,
+          "gain_pct": 8.69486,
+          "incident": 1022.29416,
+          "kWh_per_kWp": 881.941,
+          "net_ac": 183.443775,
+          "peak_C": 56.462
+        },
+        "cooled": {
+          "absorbed": 916.395975,
+          "clip": 0.0,
+          "dc": 196.695215,
+          "fan": 6.6195,
+          "gain_pct": 5.72489,
+          "incident": 1022.29416,
+          "kWh_per_kWp": 857.843,
+          "net_ac": 178.431359,
+          "peak_C": 48.696
+        },
+        "dark": {
+          "absorbed": 914.94358,
+          "clip": 0.0,
+          "dc": 178.650607,
+          "fan": 0.0,
+          "gain_pct": -0.41181,
+          "incident": 1022.29416,
+          "kWh_per_kWp": 840.372,
+          "net_ac": 168.074491,
+          "peak_C": 57.664
+        },
+        "glass": {
+          "absorbed": 840.254308,
+          "clip": 0.0,
+          "dc": 179.389346,
+          "fan": 0.0,
+          "gain_pct": 0.0,
+          "incident": 1022.29416,
+          "kWh_per_kWp": 843.847,
+          "net_ac": 168.769497,
+          "peak_C": 54.944
+        },
+        "passive_cooling": {
+          "absorbed": 840.254308,
+          "clip": 0.0,
+          "dc": 180.856781,
+          "fan": 0.0,
+          "gain_pct": 0.81802,
+          "incident": 1022.29416,
+          "kWh_per_kWp": 850.75,
+          "net_ac": 170.15006,
+          "peak_C": 47.648
+        },
+        "selective": {
+          "absorbed": 760.413682,
+          "clip": 0.0,
+          "dc": 196.630897,
+          "fan": 0.0,
+          "gain_pct": 9.61125,
+          "incident": 1022.29416,
+          "kWh_per_kWp": 889.377,
+          "net_ac": 184.990348,
+          "peak_C": 50.93
+        }
+      },
+      "hamburg-2022": {
+        "antireflective": {
+          "absorbed": 983.398576,
+          "clip": 0.0,
+          "dc": 209.251126,
+          "fan": 0.0,
+          "gain_pct": 8.66257,
+          "incident": 1097.29427,
+          "kWh_per_kWp": 946.459,
+          "net_ac": 196.86346,
+          "peak_C": 57.547
+        },
+        "cooled": {
+          "absorbed": 983.398576,
+          "clip": 0.0,
+          "dc": 211.171183,
+          "fan": 6.6195,
+          "gain_pct": 6.00588,
+          "incident": 1097.29427,
+          "kWh_per_kWp": 923.319,
+          "net_ac": 192.050349,
+          "peak_C": 50.52
+        },
+        "dark": {
+          "absorbed": 981.851538,
+          "clip": 0.0,
+          "dc": 191.74118,
+          "fan": 0.0,
+          "gain_pct": -0.43022,
+          "incident": 1097.29427,
+          "kWh_per_kWp": 901.951,
+          "net_ac": 180.390102,
+          "peak_C": 58.632
+        },
+        "glass": {
+          "absorbed": 901.700392,
+          "clip": 0.0,
+          "dc": 192.569644,
+          "fan": 0.0,
+          "gain_pct": 0.0,
+          "incident": 1097.29427,
+          "kWh_per_kWp": 905.848,
+          "net_ac": 181.169521,
+          "peak_C": 56.069
+        },
+        "passive_cooling": {
+          "absorbed": 901.700392,
+          "clip": 0.0,
+          "dc": 194.220732,
+          "fan": 0.0,
+          "gain_pct": 0.8574,
+          "incident": 1097.29427,
+          "kWh_per_kWp": 913.614,
+          "net_ac": 182.722864,
+          "peak_C": 49.479
+        },
+        "selective": {
+          "absorbed": 816.011585,
+          "clip": 0.0,
+          "dc": 211.093034,
+          "fan": 0.0,
+          "gain_pct": 9.61906,
+          "incident": 1097.29427,
+          "kWh_per_kWp": 954.79,
+          "net_ac": 198.596326,
+          "peak_C": 52.326
+        }
+      },
+      "hamburg-2023": {
+        "antireflective": {
+          "absorbed": 947.276837,
+          "clip": 0.0,
+          "dc": 200.412828,
+          "fan": 0.0,
+          "gain_pct": 8.54055,
+          "incident": 1055.94944,
+          "kWh_per_kWp": 906.483,
+          "net_ac": 188.548389,
+          "peak_C": 48.509
+        },
+        "cooled": {
+          "absorbed": 947.276837,
+          "clip": 0.0,
+          "dc": 202.270976,
+          "fan": 6.6195,
+          "gain_pct": 5.73628,
+          "incident": 1055.94944,
+          "kWh_per_kWp": 883.063,
+          "net_ac": 183.677034,
+          "peak_C": 44.474
+        },
+        "dark": {
+          "absorbed": 947.125027,
+          "clip": 0.0,
+          "dc": 183.836804,
+          "fan": 0.0,
+          "gain_pct": -0.43678,
+          "incident": 1055.94944,
+          "kWh_per_kWp": 864.768,
+          "net_ac": 172.953666,
+          "peak_C": 49.416
+        },
+        "glass": {
+          "absorbed": 869.808699,
+          "clip": 0.0,
+          "dc": 184.643282,
+          "fan": 0.0,
+          "gain_pct": 0.0,
+          "incident": 1055.94944,
+          "kWh_per_kWp": 868.562,
+          "net_ac": 173.7124,
+          "peak_C": 47.408
+        },
+        "passive_cooling": {
+          "absorbed": 869.808699,
+          "clip": 0.0,
+          "dc": 186.244994,
+          "fan": 0.0,
+          "gain_pct": 0.86746,
+          "incident": 1055.94944,
+          "kWh_per_kWp": 876.096,
+          "net_ac": 175.219291,
+          "peak_C": 43.642
+        },
+        "selective": {
+          "absorbed": 786.038227,
+          "clip": 0.0,
+          "dc": 202.201362,
+          "fan": 0.0,
+          "gain_pct": 9.50919,
+          "incident": 1055.94944,
+          "kWh_per_kWp": 914.572,
+          "net_ac": 190.231041,
+          "peak_C": 44.563
+        }
+      },
+      "madrid-2021": {
+        "antireflective": {
+          "absorbed": 1582.685278,
+          "clip": 0.529654,
+          "dc": 330.114344,
+          "fan": 0.0,
+          "gain_pct": 7.16921,
+          "incident": 1756.52739,
+          "kWh_per_kWp": 1490.586,
+          "net_ac": 310.041921,
+          "peak_C": 70.333
+        },
+        "cooled": {
+          "absorbed": 1582.685278,
+          "clip": 1.159418,
+          "dc": 335.642702,
+          "fan": 6.6075,
+          "gain_pct": 6.46538,
+          "incident": 1756.52739,
+          "kWh_per_kWp": 1480.797,
+          "net_ac": 308.005736,
+          "peak_C": 58.908
+        },
+        "dark": {
+          "absorbed": 1594.913747,
+          "clip": 0.02477,
+          "dc": 305.383374,
+          "fan": 0.0,
+          "gain_pct": -0.69872,
+          "incident": 1756.52739,
+          "kWh_per_kWp": 1436.4,
+          "net_ac": 287.279909,
+          "peak_C": 72.287
+        },
+        "glass": {
+          "absorbed": 1464.716706,
+          "clip": 0.064224,
+          "dc": 307.57391,
+          "fan": 0.0,
+          "gain_pct": 0.0,
+          "incident": 1756.52739,
+          "kWh_per_kWp": 1446.507,
+          "net_ac": 289.301311,
+          "peak_C": 68.414
+        },
+        "passive_cooling": {
+          "absorbed": 1464.716706,
+          "clip": 0.265004,
+          "dc": 312.409328,
+          "fan": 0.0,
+          "gain_pct": 1.50306,
+          "incident": 1756.52739,
+          "kWh_per_kWp": 1468.248,
+          "net_ac": 293.649692,
+          "peak_C": 57.609
+        },
+        "selective": {
+          "absorbed": 1313.292039,
+          "clip": 1.063402,
+          "dc": 334.900231,
+          "fan": 0.0,
+          "gain_pct": 8.54107,
+          "incident": 1756.52739,
+          "kWh_per_kWp": 1509.667,
+          "net_ac": 314.010735,
+          "peak_C": 62.51
+        }
+      },
+      "madrid-2022": {
+        "antireflective": {
+          "absorbed": 1580.473616,
+          "clip": 0.550837,
+          "dc": 327.007755,
+          "fan": 0.0,
+          "gain_pct": 7.12726,
+          "incident": 1753.52911,
+          "kWh_per_kWp": 1476.433,
+          "net_ac": 307.098059,
+          "peak_C": 68.764
+        },
+        "cooled": {
+          "absorbed": 1580.473616,
+          "clip": 1.210303,
+          "dc": 332.577729,
+          "fan": 6.6075,
+          "gain_pct": 6.42026,
+          "incident": 1753.52911,
+          "kWh_per_kWp": 1466.689,
+          "net_ac": 305.071324,
+          "peak_C": 59.372
+        },
+        "dark": {
+          "absorbed": 1593.422127,
+          "clip": 0.044452,
+          "dc": 302.589657,
+          "fan": 0.0,
+          "gain_pct": -0.70977,
+          "incident": 1753.52911,
+          "kWh_per_kWp": 1423.159,
+          "net_ac": 284.631897,
+          "peak_C": 70.602
+        },
+        "glass": {
+          "absorbed": 1463.346852,
+          "clip": 0.089588,
+          "dc": 304.800345,
+          "fan": 0.0,
+          "gain_pct": 0.0,
+          "incident": 1753.52911,
+          "kWh_per_kWp": 1433.333,
+          "net_ac": 286.666577,
+          "peak_C": 66.979
+        },
+        "passive_cooling": {
+          "absorbed": 1463.346852,
+          "clip": 0.259225,
+          "dc": 309.678638,
+          "fan": 0.0,
+          "gain_pct": 1.54181,
+          "incident": 1753.52911,
+          "kWh_per_kWp": 1455.432,
+          "net_ac": 291.086438,
+          "peak_C": 58.274
+        },
+        "selective": {
+          "absorbed": 1311.45683,
+          "clip": 1.112332,
+          "dc": 331.831374,
+          "fan": 0.0,
+          "gain_pct": 8.51444,
+          "incident": 1753.52911,
+          "kWh_per_kWp": 1495.551,
+          "net_ac": 311.074625,
+          "peak_C": 61.449
+        }
+      },
+      "madrid-2023": {
+        "antireflective": {
+          "absorbed": 1625.653152,
+          "clip": 0.428882,
+          "dc": 337.82345,
+          "fan": 0.0,
+          "gain_pct": 7.1466,
+          "incident": 1804.20174,
+          "kWh_per_kWp": 1525.94,
+          "net_ac": 317.395419,
+          "peak_C": 67.321
+        },
+        "cooled": {
+          "absorbed": 1625.653152,
+          "clip": 0.953827,
+          "dc": 343.540149,
+          "fan": 6.6075,
+          "gain_pct": 6.55443,
+          "incident": 1804.20174,
+          "kWh_per_kWp": 1517.506,
+          "net_ac": 315.641246,
+          "peak_C": 57.723
+        },
+        "dark": {
+          "absorbed": 1638.476343,
+          "clip": 0.020997,
+          "dc": 312.642686,
+          "fan": 0.0,
+          "gain_pct": -0.71301,
+          "incident": 1804.20174,
+          "kWh_per_kWp": 1470.566,
+          "net_ac": 294.113242,
+          "peak_C": 69.022
+        },
+        "glass": {
+          "absorbed": 1504.723172,
+          "clip": 0.042348,
+          "dc": 314.910415,
+          "fan": 0.0,
+          "gain_pct": 0.0,
+          "incident": 1804.20174,
+          "kWh_per_kWp": 1481.127,
+          "net_ac": 296.22537,
+          "peak_C": 65.585
+        },
+        "passive_cooling": {
+          "absorbed": 1504.723172,
+          "clip": 0.149585,
+          "dc": 319.911609,
+          "fan": 0.0,
+          "gain_pct": 1.55216,
+          "incident": 1804.20174,
+          "kWh_per_kWp": 1504.116,
+          "net_ac": 300.823257,
+          "peak_C": 56.515
+        },
+        "selective": {
+          "absorbed": 1348.946232,
+          "clip": 0.887564,
+          "dc": 342.776303,
+          "fan": 0.0,
+          "gain_pct": 8.56477,
+          "incident": 1804.20174,
+          "kWh_per_kWp": 1546.136,
+          "net_ac": 321.596382,
+          "peak_C": 60.372
+        }
+      }
+    }
+  },
+  "study": "en01/optical-thermal-yield/1.0.0",
+  "transfer": {
+    "clean_open": {
+      "cleared_3_pct": 5,
+      "max_pct": 9.5152,
+      "mean_pct": 8.77779,
+      "min_pct": 8.43107,
+      "shared_winners": 0
+    },
+    "dirty_clipped": {
+      "cleared_3_pct": 5,
+      "max_pct": 9.0656,
+      "mean_pct": 7.29397,
+      "min_pct": 6.64296,
+      "shared_winners": 0
+    },
+    "nominal": {
+      "cleared_3_pct": 5,
+      "max_pct": 9.50919,
+      "mean_pct": 8.60276,
+      "min_pct": 8.17155,
+      "shared_winners": 0
+    }
+  },
+  "transfer_cases": [
+    "athens-2021",
+    "athens-2022",
+    "athens-2023",
+    "hamburg-2023",
+    "madrid-2023"
+  ],
+  "unit": "kWh/m2 per year unless specified"
+}

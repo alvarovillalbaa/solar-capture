@@ -1,0 +1,10 @@
+{
+  "accepted_quarters_checked": 8729,
+  "contiguous_runs_checked": 100,
+  "native_source_bins_checked": 785610,
+  "ordered_envelope_digests_checked": 64,
+  "ordered_envelope_positions_checked": 15223376,
+  "source_projection_rows_checked": 794880,
+  "status": "PASS",
+  "study_sha256": "c5f2213076972e45aaffa8046cfe0f94581695df9249bec842dd810537c9b0c8"
+}

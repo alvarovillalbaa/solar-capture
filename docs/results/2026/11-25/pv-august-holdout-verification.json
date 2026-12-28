@@ -1,0 +1,52 @@
+{
+  "counts": {
+    "august": {
+      "adjacent_pairs": 3625,
+      "admitted_isolated_rows": 0,
+      "five_minute_links": 3523,
+      "inherited_refused_rows": 71,
+      "link_refusal_reasons": {
+        "endpoint_refused": 72,
+        "first": 1,
+        "interval": 30
+      },
+      "linked_segments": 32,
+      "literal_rows": 3626
+    },
+    "july_training_links": 3073
+  },
+  "electrical_yield_validated": false,
+  "external_site_validation": false,
+  "files_sha256": {
+    "solar-capture/docs/results/2026/11-25/pv-august-holdout-development.json": "fbb66573967dcb4d6d2a67c6eb1795e58c3daf932c7e94b52b81bbb5f670c254",
+    "solar-capture/docs/results/2026/11-25/pv-august-holdout-findings.md": "6e3f7b9b8a37647b4ea66b9518e51b90cd3f46080bfeae2b7c0913cc6672da4e",
+    "solar-capture/docs/results/2026/11-25/pv-august-holdout-first.json": "b3666ba6a9aba1dc66183e9156d97f0a8d79d32be9133764eeb1843c3aec7724",
+    "solar-capture/docs/results/2026/11-25/pv-august-holdout-native.json": "35b8ba7794b0f122ad74f93948ee57a3a84deb44aeea16139bb96e4a7ee9e3f3",
+    "solar-capture/docs/results/2026/11-25/pv-august-holdout-python311.json": "82c87cb566fb7da7a65809ffb569ce5509082469d74e95d35c31e825848543c8",
+    "solar-capture/docs/results/2026/11-25/pv-august-holdout-python312.json": "7529e0c58699e716fc83a4a2912c33b6e592d09830a10723b2d7c006eb074853",
+    "solar-capture/docs/results/2026/11-25/pv-august-holdout-workspace.json": "58154128ee663257cc0dd673b0d4ccbde7b18a1d09dd61664481d9d7167bb72e",
+    "solar-capture/successors/pv-august-holdout-v1/README.md": "b953ceb3e57b3007a9771d229d7ec2792fcbb2aef9bd36cb1c42aa20d46a3cff",
+    "solar-capture/successors/pv-august-holdout-v1/acquisition.json": "e98afc58ff1482030c5aef56fab6682b2af1162015acb2b635b2ec1b753e93f4",
+    "solar-capture/successors/pv-august-holdout-v1/freeze.json": "6fab4f4b7fa8e0aa7f04502883ba6468a23f218d29e4c32987aab8474d0173e8",
+    "solar-capture/successors/pv-august-holdout-v1/independent.py": "5e80cfee3b10be384b6cec57db3108f7106da6f0aa2f11e793411ea0244cdfa1",
+    "solar-capture/successors/pv-august-holdout-v1/protocol.json": "84994ee508378fdeb9d1e91e27a5f724134c8579740dbe80cefee5cc209b99a3",
+    "solar-capture/successors/pv-august-holdout-v1/raw/2018_08.csv": "7d60fef02c0ee3bc79fc45a8dccadf651410a40e5c69b5c376e9f322dd2c7078",
+    "solar-capture/successors/pv-august-holdout-v1/results/audit.json": "5e3ea652f49cf4bf5d3cbd344030e97e34c63deeca10608d4113d2c1eebad816",
+    "solar-capture/successors/pv-august-holdout-v1/results/first-attempt.json": "f3cf9d8f23a42c252dc75f39377d9b94e4d75244e39119a390d498d20a47fefd",
+    "solar-capture/successors/pv-august-holdout-v1/results/study.json": "68fe91ceb85af23e57d4e15b313cd90d6a5793299e691e1e1feb4379abf4b6b2",
+    "solar-capture/successors/pv-august-holdout-v1/run.py": "edce06f5a8fc6c6c44ad44add84973e67a1f0c7ded926791060b01f04e36a404",
+    "solar-capture/successors/pv-august-holdout-v1/tests/test_admission.py": "7316f8c16dd00d01d5ab308a83a6effd255ff2fd2620c7e7797d7c6f4e6fd9e2"
+  },
+  "freeze_sha256": "6fab4f4b7fa8e0aa7f04502883ba6468a23f218d29e4c32987aab8474d0173e8",
+  "fresh_installation": false,
+  "newly_admitted_measured_links": 3523,
+  "operating_authority": "none",
+  "physical_clock_identified": false,
+  "preexisting_owner_files_preserved_except_readme": 939,
+  "same_site_temporal_holdout": true,
+  "scientific_sha256": {
+    "audit": "5e3ea652f49cf4bf5d3cbd344030e97e34c63deeca10608d4113d2c1eebad816",
+    "study": "68fe91ceb85af23e57d4e15b313cd90d6a5793299e691e1e1feb4379abf4b6b2"
+  },
+  "status": "PASS"
+}

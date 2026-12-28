@@ -1,0 +1,19 @@
+{
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "5834842caf9ab5fb5dc2d725c77609c79d1d68e72fa3f88374cfb8c20e876cda",
+    "audit.py": "6774f3db67eaeb8c7c4a34c0afe440a3e19f9a5ccd580606da5c5095c1cecc16",
+    "common.py": "bf1e182060a0257ffe641b50897b602d676f2b1593700ec4ea7970652261ea1a",
+    "inputs.json": "726471869b89b4f00d31c3d9e8a83c715cee57626f2978f238dbc56f629a0196",
+    "kernel.py": "c3c050c3cdb4d5aef50fe44eec79ff99056410b1ce6607d3f7f81f5b33b8e1b9",
+    "protocol.json": "a24f81f06289c6feb4950232194b49fa2405265dc33018738444648fa4796750",
+    "reference.md": "b383825f22c7e33388407c6f257f7c9b41e18dd749e9295201ce40a539b64a57",
+    "source-binding.json": "d0c39c2143f50277539575c7cbefe6b1d8e1d0a6444e3e65285167d56a595560",
+    "source-review.json": "648612d5267cd12eadc37276c8f498a8eab18d803ae0f029a545def8ed57734c",
+    "study.py": "48d0af54e252145dc986df68184beaeb3429870964d515006a0a653257cf9d37",
+    "tests/test_allocation.py": "d8a0a98c25fc1222e11a1a6711d2ec5571efeffed8837fcbe54598fd95b7b6d1"
+  },
+  "local_freeze_before_first_capture": true,
+  "recorded_at": "2026-11-19T00:29:59.397423+00:00",
+  "version": "en01/cooling-allocation/1.0.0"
+}

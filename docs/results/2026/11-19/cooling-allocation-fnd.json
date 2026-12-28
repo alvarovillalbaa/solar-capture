@@ -1,0 +1,217 @@
+{
+  "FND_source_changed": false,
+  "checks": [
+    {
+      "errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "mutation": "payload_sha256",
+      "rejected": true,
+      "role": "freeze"
+    },
+    {
+      "errors": [
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload_path"
+        }
+      ],
+      "mutation": "payload_path",
+      "rejected": true,
+      "role": "freeze"
+    },
+    {
+      "errors": [
+        {
+          "code": "schema.const",
+          "message": "'0.1.0' was expected",
+          "path": "/schema_version"
+        }
+      ],
+      "mutation": "schema_version",
+      "rejected": true,
+      "role": "freeze"
+    },
+    {
+      "errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "mutation": "payload_sha256",
+      "rejected": true,
+      "role": "source-binding"
+    },
+    {
+      "errors": [
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload_path"
+        }
+      ],
+      "mutation": "payload_path",
+      "rejected": true,
+      "role": "source-binding"
+    },
+    {
+      "errors": [
+        {
+          "code": "schema.const",
+          "message": "'0.1.0' was expected",
+          "path": "/schema_version"
+        }
+      ],
+      "mutation": "schema_version",
+      "rejected": true,
+      "role": "source-binding"
+    },
+    {
+      "errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "mutation": "payload_sha256",
+      "rejected": true,
+      "role": "study"
+    },
+    {
+      "errors": [
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload_path"
+        }
+      ],
+      "mutation": "payload_path",
+      "rejected": true,
+      "role": "study"
+    },
+    {
+      "errors": [
+        {
+          "code": "schema.const",
+          "message": "'0.1.0' was expected",
+          "path": "/schema_version"
+        }
+      ],
+      "mutation": "schema_version",
+      "rejected": true,
+      "role": "study"
+    },
+    {
+      "errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "mutation": "payload_sha256",
+      "rejected": true,
+      "role": "audit"
+    },
+    {
+      "errors": [
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload_path"
+        }
+      ],
+      "mutation": "payload_path",
+      "rejected": true,
+      "role": "audit"
+    },
+    {
+      "errors": [
+        {
+          "code": "schema.const",
+          "message": "'0.1.0' was expected",
+          "path": "/schema_version"
+        }
+      ],
+      "mutation": "schema_version",
+      "rejected": true,
+      "role": "audit"
+    },
+    {
+      "errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "mutation": "payload_sha256",
+      "rejected": true,
+      "role": "analysis"
+    },
+    {
+      "errors": [
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload_path"
+        }
+      ],
+      "mutation": "payload_path",
+      "rejected": true,
+      "role": "analysis"
+    },
+    {
+      "errors": [
+        {
+          "code": "schema.const",
+          "message": "'0.1.0' was expected",
+          "path": "/schema_version"
+        }
+      ],
+      "mutation": "schema_version",
+      "rejected": true,
+      "role": "analysis"
+    }
+  ],
+  "envelopes": [
+    {
+      "path": "cooling-allocation-freeze.artifact.json",
+      "role": "freeze",
+      "sha256": "23837d824f6f28f09ad204958f4c38ca60e777e0c42ac0cb04d13b8fe98a9129"
+    },
+    {
+      "path": "cooling-allocation-source-binding.artifact.json",
+      "role": "source-binding",
+      "sha256": "58abfc89500640183d2ec9828200c6ff49da3112a74614c4b20d7b29d09a6407"
+    },
+    {
+      "path": "cooling-allocation-study.artifact.json",
+      "role": "study",
+      "sha256": "af6842070745962c1564b56532f578cd17237a72cd91ffe1dbd614f2955351de"
+    },
+    {
+      "path": "cooling-allocation-audit.artifact.json",
+      "role": "audit",
+      "sha256": "02ac8d4a32d3540438cf79e5910e1a60cf48349127a16b4fea6266ce0f678bcc"
+    },
+    {
+      "path": "cooling-allocation-analysis.artifact.json",
+      "role": "analysis",
+      "sha256": "2cb3905180942063a416cebf70be0941715d2e5e9d6ba4ee93308a50e676552b"
+    }
+  ],
+  "operating_authority": "none",
+  "physical_validation": false,
+  "producer_immutable_freeze_SHA": "d969ce81f2b33a4194c971125f7d5ef8e9298b27ed7c8e29aeaea765d4b8415a",
+  "status": "PASS",
+  "tamper_rejections": 15
+}

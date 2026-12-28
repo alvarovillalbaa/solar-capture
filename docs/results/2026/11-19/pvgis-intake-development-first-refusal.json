@@ -1,0 +1,9 @@
+{
+  "status": "RETAINED_PREFREEZE_DEVELOPMENT_REFUSAL",
+  "command": "/opt/homebrew/bin/python3.11 -B -m unittest discover -s successors/pvgis-weather-intake-v1/tests",
+  "returncode": 1,
+  "reason": "SyntaxError in tests/test_intake.py line25:fixture return dictionary was not closed. Unit discovery stopped before any test body.",
+  "scientific_freeze_existed": false,
+  "source_response_body_acquired": false,
+  "response": "Correct the development fixture syntax before freeze and first source-body acquisition;preserve this first refusal."
+}

@@ -1,0 +1,12 @@
+{
+  "before_first_complete_corrected_audit": true,
+  "files_sha256": {
+    "deviation.md": "55108c1d4094325a488cf101c534856edea30b29d63112eb69efa6a1f133188b",
+    "reader.py": "05f21eeacd9ddca7a20af98fd46d460f6ddca5a3fd1c1535a610198c4d665ea7",
+    "source-binding.json": "252ff55586648bf4461e5d68d05b1feae15dd0f2c3d8513c3f399acc6fe64e9e",
+    "tests/unit/test_reader.py": "25d305876434abebf376d8ea702d7c0bbfc4516f19b95be3d4a11bcab0aefe42"
+  },
+  "primary_matrix_already_exposed": true,
+  "recorded_at": "2026-11-21T15:50:00.134397+00:00",
+  "version": "en01/constant-faiman-reader/1.0.1"
+}

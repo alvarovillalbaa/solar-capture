@@ -1,0 +1,26 @@
+{
+  "new_measurements": 0,
+  "owner_files": {
+    "AGENTS.md": "2242c78d0edf7ae0f154b6cd322ac24c485001645345c9cac3285349b0996dc5",
+    "docs/references/model.md": "8d0c7754e4f6c6d512301dc07af2bb3c184bb01c6723c3497ff46428f3463751",
+    "docs/results/2026/11-18/two-node-pv-v1-failure-diagnosis.json": "672d9e54abadb45d77f37b30d6010dda8939ca3bb91d2b8e47bde20dacb4d00e",
+    "docs/results/2026/11-18/two-node-pv-v1.0.1-failure-diagnosis.json": "d4288445a8ce8e49b9cc8b4fc74f706db4019f38ef0785acdfd72c6fcb0a1916",
+    "docs/results/2026/11-18/two-node-pv-v1.0.2-findings.md": "9cd83a0d9cd460fb127775e8f7bde3b4e2c0e8966f4ca28c3d91f8588796d22b",
+    "docs/sources/EN-01-solar-capture.md": "5cdb5cff1e897d005913a30e69f56964b0a1253f1da96ca7c107e2dbc2b980cb",
+    "protocols/study.json": "e0e981235934b08b656d986d99548c7855bc666fe0a665064e7c0e1e03c8f134",
+    "successors/radiative-transient-pv-v1.0.1/basecard.json": "17b25275970856989d08542f056fc62d3c206e870b5bc7ec5e149fc91a117eed",
+    "successors/radiative-transient-pv-v1.0.1/freeze.json": "22254d9218a48e325966efafc32912f717ae1f5394d3b3ec77c38e3de7f5b340",
+    "successors/radiative-transient-pv-v1.0.1/pv_thermal.py": "0a1fdfa1af2380b7dd3f824d8a462b46a897544522db099e7b15388cc3c4731b",
+    "successors/radiative-transient-pv-v1.0.1/reference.md": "eba915d7027c1c627965d02897062bec454c2deb76d18387abbebb37e8daddb7",
+    "successors/two-node-pv-v1.0.2/freeze.json": "2eed62fa02b1c84f4f8e1b506805d610f70c1db14e21dc90286b4d13e56d9cce",
+    "successors/two-node-pv-v1.0.2/model.py": "37f67394f07cc4dca5210a6ad3a781e7ab410420ec5e127810e75c6c78029ea6",
+    "successors/two-node-pv-v1.0.2/protocol.json": "197be0e984f09d2ef1855598d4d54346939124b7b0f37bd58b2822b05355f1eb",
+    "successors/two-node-pv-v1.0.2/reference.md": "06ae1aefe951378de49c2463deebc1631f95df654abf3eab494405e1cba175d4",
+    "successors/two-node-pv-v1.0.2/results/independent.json": "10faab81abf4ab24a3ba18b69febc7761abb163c2e90bf4450003b068a1a5656",
+    "successors/two-node-pv-v1.0.2/results/study.json": "955f3439973c6b22ef52851e6c0b17cf0e3f8aff5afe5011b093688f104cf975",
+    "successors/two-node-pv-v1.0.2/source-contract.json": "4f733b0342e1452f1b44ae535f0179a25b30b1f2ab0ae7f47443183b64c12544"
+  },
+  "primitive_card_and_view_factor_checked": true,
+  "scope": "Read-only equation/card lineage and preserved earlier failures. New authored steady allocations are not new empirical observations or old trajectory replays.",
+  "version": "en01/cooling-allocation/1.0.0"
+}

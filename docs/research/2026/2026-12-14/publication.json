@@ -1,0 +1,752 @@
+{
+  "scope": "Local source comparison. No assertion of physical validation or a complete independent historical replay.",
+  "remote_base": "92e0c1dbc49a9c027546f58abb17c41111065232",
+  "local_parent": "eebaac5c1755df886725ba93348b8f61a25c9d28",
+  "review": "Retain authored methods, protocols and evidence. External source bodies require documented reuse. Exclude machine-specific content. Keep failed attempts. Original frozen receipts remain at their historical paths.",
+  "omissions": {
+    "docs/results/2026/11-17/radiative-pv-event-baseline.json": {
+      "sha256": "3a79952f89a289fb31c07e63fa877926c9d43a18511b871c18e5226d96d0b324",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-17/radiative-pv-native-baseline.json": {
+      "sha256": "319b3918a2c7da87a78f8065e919ecb6d1822e81fe13f70c50f3e1a0a8261693",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/two-node-pv-development-first-checks.json": {
+      "sha256": "d33fde6c8208c0f96a1a07183c3f0670a673745fb02d76751ea86ebb5751218b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/two-node-pv-first-audit-command.json": {
+      "sha256": "0b634a494e10b86b044d8419cad746c81e2f3eded4ad584966386f904a56d2de",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/two-node-pv-first-capture-command.json": {
+      "sha256": "a252ce1d9c5811f9ee83e5abf14d6a4723b69b6dcc05c743fcfbece212c3a7d2",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/two-node-pv-native-checks.json": {
+      "sha256": "2ecabcd70e461f297798c8596047eb1848d521d2645e3c4d88c1ad1ac22b8185",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/two-node-pv-postcapture-checks.json": {
+      "sha256": "ee66cba9f150121e3bd9207d63191731638f1a8e429eb524ae38974252287a5d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/two-node-pv-v1-negative-audit-replay-312-command.json": {
+      "sha256": "ecac4c8346b29cd45eff5e35106e1a93ccdab0786a970a10aad9d56746da96f5",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/two-node-pv-v1-negative-replay-312-command.json": {
+      "sha256": "6b8728a8771e190db99c71505d3a2bc9ba517416780a6dbd18c90128f1688a9c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/two-node-pv-v1.0.1-development-checks.json": {
+      "sha256": "b2612644bd2b6fee7f7026c3d7edae6035d1e8b85656d8bf20b4e6a4abb8aee5",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/two-node-pv-v1.0.1-first-audit-command.json": {
+      "sha256": "3ce6b7461786e11ffc2cba14e75957a3464eb569d5c80efb52c3de43738da8bf",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/two-node-pv-v1.0.1-first-capture-command.json": {
+      "sha256": "4e7ac5b83e270a110f4d40e4e86c9b3c12f46c676ca563580956605089ba200b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/two-node-pv-v1.0.2-audit-replay-312-command.json": {
+      "sha256": "ee7954918adc7cae58de275d18c33c82113a1920d94ba88ca219542ec2718a5e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/two-node-pv-v1.0.2-development-checks.json": {
+      "sha256": "f090929aaab3d64b27c1fdfbc507823a3906e1c44d3b2b93b46060b4db9e3b7c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/two-node-pv-v1.0.2-first-audit-command.json": {
+      "sha256": "b63e4d971c026cf350c2d9c42a3aa7a743772838fc704531450d82d5cd13b0c8",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/two-node-pv-v1.0.2-first-capture-command.json": {
+      "sha256": "3da983a47ce121c1d05cbbc1b655b3034847287715c108f23220cb0fa07ef6cf",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/two-node-pv-v1.0.2-replay-312-command.json": {
+      "sha256": "4f505a21cc65c4fc4eebfd3cc564c4c2918faa8cbcc815199f73b7e9e98d1f1f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/cooling-allocation-development-controls.json": {
+      "sha256": "ffe7f1a482a8296604dc35f88562b01419f631fbdd61b370a59685f5da3fcaec",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/cooling-allocation-first-phases.json": {
+      "sha256": "9142a928f2a913b36e3b3ff2b7e91c32063194debe83f0e962b03e3953edd72c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/cooling-allocation-native-baseline.json": {
+      "sha256": "7f28b2939479e2437c003e5b4260b48bc781e30e95e87a6bc130e178cb1a4c27",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/cooling-allocation-replay-python311.json": {
+      "sha256": "a268560198f3acb16c87ff17f6c5aafb61d1e4022bcb47e387ef5053421dd79f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/cooling-allocation-replay-python312.json": {
+      "sha256": "df463b12c8b8334f6f6a5ec261dda2edc85650e2e702a645eee5fbc54cb983c7",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/cooling-allocation-runtime-readbacks.json": {
+      "sha256": "08f00e1b5e07cfeeb68b736dce21356afcde151ddd936d9590fcc935500c7201",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/iec-matrix-development-controls-v1.0.1.json": {
+      "sha256": "afbc029ddb22d06b70bd219e573bd7adf377e381a93bf87f41e97e999125bbc6",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/iec-matrix-development-controls.json": {
+      "sha256": "ce1961db9ab167e6dd59f4bf53c7b4b4331c1d0de4d1b8e768917103d9757d69",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/iec-matrix-first-phases.json": {
+      "sha256": "ebf92b6c90f8f4ae2064c7a0fd58261a99d88e8a8158fb961603b779b8c8382b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/iec-matrix-native.json": {
+      "sha256": "5fa1fe2c677c5d0b53249161ebaf340d076800488991d85aa69464549854085f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/iec-matrix-replay-python311.json": {
+      "sha256": "e344457a98c3c04d2a1ac728ff1918af996dcaedf09ae171515fe0111184168a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/iec-matrix-replay-python312.json": {
+      "sha256": "1a246b7c2272beb4d1c8b958b40a4481978688bae7222a5e97f9759d491c30ff",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/iec-matrix-runtime-readbacks.json": {
+      "sha256": "0e372a03b48d8172e0ff9d54ad9f4069694fb924e1212b1a082b0f33361404c4",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/iec-matrix-verification.json": {
+      "sha256": "6034003091b42f4ed18d669fb3b6fd9751daca0b529d1a3d9288406345bb9720",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/poa-bridge-development-benchmark.json": {
+      "sha256": "b93b15133d14d45fd71d18346da9ea07bd783bdc90d34562e12db06db9783fed",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/poa-bridge-development-controls.json": {
+      "sha256": "046d9a95cffceb7a00874ad90a40b81e5b8088c7a4c7cfd629d6b66ad55afd52",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/poa-bridge-first-phases.json": {
+      "sha256": "80c5932adaae56ebe54817c3dbe43d5c6ddd4e6899589317b82f957771c9d7b8",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/poa-bridge-native-baseline.json": {
+      "sha256": "19c5da1e743f6b5d8773468523fc4f3a8dabc1cf2b2cd3ebb1e54d0f1c539310",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/poa-bridge-replay-python311.json": {
+      "sha256": "c9d3e02ff5832b58ca5c37b8846be31f46841bc4626878a4b05d6ef2dc981818",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/poa-bridge-replay-python312.json": {
+      "sha256": "71b613b17d9154acbe9a7617739b906b995f80a0e303bc9120ad1bfc6202d3d1",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/poa-bridge-runtime-readbacks.json": {
+      "sha256": "c41aa9142a5d8789f737921cbb8d08130302e9a7271c5c0529b407b2dc70a9ab",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/pvgis-intake-corrected-development-controls.json": {
+      "sha256": "bd99d3fa592579102c160a327605c34d7bae5da3432cc65c8900f720988a2d03",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/pvgis-intake-corrected-first-phases.json": {
+      "sha256": "1e66b4da7deb72fe6e12b8994775e1ccaaa3094e557706fc68c99a2cfed86d38",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/pvgis-intake-corrected-replay-python311.json": {
+      "sha256": "65c87b085c62bfa2daf4b35873519f32be7b90edd2b289ea9b8a65d2373ee68d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/pvgis-intake-corrected-replay-python312.json": {
+      "sha256": "bde6596cfefc3782fabe7366f4faf504ec5326d5863850e9c08f0ebf20d566d2",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/pvgis-intake-development-controls.json": {
+      "sha256": "5a4fde758f034bf0f0a0b4e0a8ac12f16fd64a3562901839db338aedec6d689f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/pvgis-intake-first-phases.json": {
+      "sha256": "eb417ad80ff2ff0e61069bb1dc9d92e24477af353845ec276fe1144c5ab903fc",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/pvgis-intake-native-baseline.json": {
+      "sha256": "b3826c25ece3d74cbcb674577261c5516efdffa6afb166ed84786f8413481f1b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/pvgis-intake-runtime-readbacks.json": {
+      "sha256": "a832456df0507d94ae1c20dc6c852fbbdde3be3da4f6574ee520d30057183232",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/separable-error-development.json": {
+      "sha256": "0afc664d91030023eebcbe1e1bfaa4676d5bcb6b0dd4081457d5e9483df045f8",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/separable-error-first.json": {
+      "sha256": "9f452509daef311b546aeef6f23950b27e9332ed32f2c3af1b974d986ef49ae0",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/separable-error-native.json": {
+      "sha256": "e80360155f056044d2ff3ab5a7b6558224cae71b715acddaa473d53887e4bd89",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/separable-error-python311.json": {
+      "sha256": "5d197499f610234b527a12f8897bc6111eb3e7b9f8c2ef42a04c72a70880d1c6",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/separable-error-python312.json": {
+      "sha256": "50863e0c4d2e08374868acd1eb54356e03053a27ee3a21185e7b8561a41e659d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/separable-error-readbacks.json": {
+      "sha256": "c411b56a8a06ed4fdbf9060f8613a43a1a0d4f1e67f57d57c60b43bc95927ec0",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/separable-error-verification.json": {
+      "sha256": "3dac478e74379a23a4c66c09c3936c327ef22f05dd94d1f93d5edbbf314dba0c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/joint-wind-development.json": {
+      "sha256": "ba6201aa00696fb27616a0cae6b18a8d6196ce3b43e283ac3c134c4b3667a186",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/joint-wind-first.json": {
+      "sha256": "197246e01370ccf6d8bcab59c93b0886ac5d59557eb9924e32c5d663064cbdea",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/joint-wind-native-v1.0.1.json": {
+      "sha256": "529d5fa6b4095725f5f52c6addd7a45ac07807dbdc07481e31c2330d0a5fe43a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/joint-wind-native.json": {
+      "sha256": "3a38c9b472f212da02633243972123e152b5ee76ab9cd7f3f0ee19d1292f056b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/joint-wind-python311.json": {
+      "sha256": "617c8f64c44da6ded2c4e22c2c727167c8a0c3ca432e0a5ac02dae2b5ce6453e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/joint-wind-python312.json": {
+      "sha256": "606e7c720c5472219f6c9e7d16944357c407d74f36a0c6b2927b38d0202a80f2",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/joint-wind-readbacks.json": {
+      "sha256": "a7d7e3d52c6322f0142d20896829f42f70a70e182dabfa2348f7e6b6a4fa5022",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/joint-wind-verification.json": {
+      "sha256": "93aa974b05866d064047781bbb4f691d4347dd4cc413d2876f83515a8955262a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/mean-ambiguity-development.json": {
+      "sha256": "8f463cd890fe4eb3c8241da721c1deed1aa8f353bceb4f4e6fefd1a242490bd2",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/mean-ambiguity-first.json": {
+      "sha256": "b8f3afd4a612aae661da0f0e7d3ea6f02fcefead233fab71289e69e0f133980c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/mean-ambiguity-native-checks.json": {
+      "sha256": "5601e3cf3f11778a27859d41ff7c667e11239f3aeef49c7acafe1ff82bcfe38d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/mean-ambiguity-parent-replay.json": {
+      "sha256": "2fc3584713437b88fb28f7b13004f1c8d4faf936ec6a2ca4b5f6bc147ba72b89",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/mean-ambiguity-python311.json": {
+      "sha256": "b62157afb3cca72ba8349d0cc929ee43c12a41c5c9afcf8d800beef47b4d1665",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/mean-ambiguity-python312.json": {
+      "sha256": "40386b510ba22f1870493303b55190922a9312d90407b885b067ae8962a29a0e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/mean-ambiguity-readbacks.json": {
+      "sha256": "da578ff7f92a388cf3b73f56e740e7f6beaa919b8f855429b822f79534999ffb",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/mean-ambiguity-verification.json": {
+      "sha256": "b41d4a313360300477b9bac9ca3489f1c812a38fdae88862b3163b88ec89efc7",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/thermal-chronology-development.json": {
+      "sha256": "0b34a1438dd17edb888ed475bb02bb39d4e2f3d79ad901c8887f12709978d2a7",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/thermal-chronology-evidence-generation.json": {
+      "sha256": "e5616ab6a29af33eb51c49863faad673c8f6e550140af4065058127db73b4523",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/thermal-chronology-first.json": {
+      "sha256": "586140fd6edd78b29a482ccada80bb434904b2b0719aca17399f1093ab371e9b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/thermal-chronology-native.json": {
+      "sha256": "5f66ebab3f7d631c1fe35281c65e0cdf186d5d60c1bd7c5225456567d3967892",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/thermal-chronology-python311.json": {
+      "sha256": "c142d1262c8814e8545c5c104320f91f5da34d2fab7893908252cef54ad22472",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/thermal-chronology-python312.json": {
+      "sha256": "d8487fdd0652aeef35279f2e3130e64d805351a5f9868dd641c8c4788af11e35",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/thermal-chronology-readbacks.json": {
+      "sha256": "934a77d074fa74c7ec0384a26736fc780b96adf45c24578740eaa0069a99581f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/thermal-chronology-verification.json": {
+      "sha256": "dd527e0ecc30ae359f7b1678bfb71358c45890b8b36b232e0d89399a08a6a3a3",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/pv-classfit-correction-development.json": {
+      "sha256": "8319e8e88731ca6fe3dc8ae2d869728fa4de1dc07d0a3caa356b550100dedd9c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/pv-classfit-correction-first.json": {
+      "sha256": "62a36d6997bb234cda64e27a6d0cefe8845c9e0692ec68c662022bdd1aa9367d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/pv-classfit-development.json": {
+      "sha256": "5cd4ded315d29d82478f963d3b9544ab728fa5170a599cf4420e733944fb89cc",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/pv-classfit-exact-readback.json": {
+      "sha256": "4aac9b7e2115d6b0c50a9aaf92187f9f5fbc04c76dffd66fa65d1fa92db9f0f7",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/pv-classfit-first.json": {
+      "sha256": "4e49c579ea0a566c50b0cc5a1836c3788e802f27461c54a70ad9a7b610c10281",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/pv-classfit-native.json": {
+      "sha256": "03993d0b001e546da1dde5850911f1480936c5fc202d684b774cba2dcd83cfa3",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/pv-classfit-python311.json": {
+      "sha256": "51c5d8827b659ed49757801042a246a0e4d26ecf58dc73ef9eeb0d4b1f058205",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/pv-classfit-python312.json": {
+      "sha256": "041c797a612759c68d7f8bf38e433e21de80f749c0a4812933a99e557112d20b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/pv-classfit-readbacks.json": {
+      "sha256": "4a31402c18998f77705c55f74214d9befc2f1600860fff7085070745fda51ef6",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/pv-classfit-supporting.json": {
+      "sha256": "f7e9fbf41dfaec578ea8754077eca89f9b50008c70ce706044e8d1ec5c061d80",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/pv-classfit-verification.json": {
+      "sha256": "08db8eced49da04a222610c3c2942d979b3fb5e66fe1d9520c03db4ffc5bd3a7",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/pv-measured-source-development.json": {
+      "sha256": "a9f3e8cd1a1475513243a8998eade76c7733f93695b356f999ebda93921a2178",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/pv-measured-source-native.json": {
+      "sha256": "cce4404a8296806a58596b59e834d13241823b418c81ba97bc526f65b5cf5261",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/pv-measured-source-replays.json": {
+      "sha256": "697d089860fec5a1aad7ff174b12c56623256533beba80be6b48841960ae041c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/pv-measured-source-verification.json": {
+      "sha256": "6c3eedb04c345f1030e460a13ed95c3349fc7219e85e6030db8b64fbee8b1390",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/pv-memory-blend-replays.json": {
+      "sha256": "d2cf409e2ef8d58ca8ce6eb825eb7f85f5e23e1e76b3c5b717b4f0b592252b74",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/pv-memory-development-01.json": {
+      "sha256": "c54843ce85848655099353f818ba231edcd1bb9c0f252bb1a865b031a0d21fac",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/pv-memory-first.json": {
+      "sha256": "4d92c59c06a0211ea55227b22d93fcbf9c4447bcd65bae8460d0e09574f88f47",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/pv-memory-native.json": {
+      "sha256": "abc99f4bf24a4512a012059e9cd165e87905bc0370de0a09618e04ca925eb25b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/pv-memory-python311.json": {
+      "sha256": "b78b75cc65e4d33c54bbe2dd81d938090fe2970113c31287c1473671a78c7ec5",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/pv-memory-python312.json": {
+      "sha256": "d435670be90ea357319745697f07315533003cddae9df81bf495ffaab16ea50d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/pv-memory-transfer-development.json": {
+      "sha256": "f24db700b338792f4ad0e748cc0878c685b03237e3d009ce0f8e9ddd3ffb2dc0",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/pv-memory-transfer-first.json": {
+      "sha256": "9eb197ce8f650339ab9c75d66d314e931af319c992cfae749e9e739946d7bf4a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/pv-memory-transfer-native-import-path.json": {
+      "sha256": "4ba53133cbd96a17200cae0328e2c6cee12abe97b4d3cfecb3b2d2e2f0db58bf",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/pv-memory-transfer-native.json": {
+      "sha256": "685b3cbe715c1c788c704df1a3b4975109fbcc5923f6cf709e4d6b629acbd42a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/pv-memory-transfer-python311.json": {
+      "sha256": "5b87adb748a38ccaa02e4172f987c41dcb8f05ac926d85e3a206c66f93a12df4",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/pv-memory-transfer-python312.json": {
+      "sha256": "5ee3bda16d66125402d27aa6041eac5293f876a42ededbe4df4b93a8d5399333",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/pv-memory-verification.json": {
+      "sha256": "ec762113143b6c117419f38b089568e728e7cc7431099a5c1e87c3bbe62ae379",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/pv-shape-development-01.json": {
+      "sha256": "1c0e59d3b6ad6d4caea85d793311bf9f40920b30e6e3bbcfa48d301569623fb1",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/pv-shape-development-02.json": {
+      "sha256": "30cef5caef13fabcdf57dbcf28630c0984d52a9f1bc73ce39b0f7538ba8114ae",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/pv-shape-development-03.json": {
+      "sha256": "f07a09f012ede90e116b90f989f9d0c8edcd7b7f9395ae21d6caccaf096bf4ab",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/pv-shape-first.json": {
+      "sha256": "ff9606b84572c9d996341837c0c447521852cd1ad4924a8d84429a95bae6fcc2",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/pv-shape-native.json": {
+      "sha256": "ed1a6b8c645a56293907e4d5f87dc10c8c206e167e54192d25f4c64cb933bbca",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/pv-shape-python311.json": {
+      "sha256": "e37b559373e1b888176f4239e50c7fec78c6702600ce6bfea83e2d4c391f0454",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/pv-shape-python312.json": {
+      "sha256": "95d8a9f4a3a99ec511c3a18d83743a7a04cd77f15a35df278fa3981a8128809f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/pv-shape-v102-first.json": {
+      "sha256": "d2dfcd61cf9bf2cf5509e8bb143fa77a759a2f5e172c73b0adbb5fa79ae28655",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-24/pv-shape-verification.json": {
+      "sha256": "5786d49935b3b57036caa7943daba8e95ae9c30c75c4201580a6e2d2fcc064e3",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/pv-august-holdout-development.json": {
+      "sha256": "fbb66573967dcb4d6d2a67c6eb1795e58c3daf932c7e94b52b81bbb5f670c254",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/pv-august-holdout-first.json": {
+      "sha256": "b3666ba6a9aba1dc66183e9156d97f0a8d79d32be9133764eeb1843c3aec7724",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/pv-august-holdout-native.json": {
+      "sha256": "35b8ba7794b0f122ad74f93948ee57a3a84deb44aeea16139bb96e4a7ee9e3f3",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/pv-august-holdout-python311.json": {
+      "sha256": "82c87cb566fb7da7a65809ffb569ce5509082469d74e95d35c31e825848543c8",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/pv-august-holdout-python312.json": {
+      "sha256": "7529e0c58699e716fc83a4a2912c33b6e592d09830a10723b2d7c006eb074853",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/pv-august-holdout-workspace.json": {
+      "sha256": "58154128ee663257cc0dd673b0d4ccbde7b18a1d09dd61664481d9d7167bb72e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/pv-blend-frontier-development.json": {
+      "sha256": "78a9632f8b7573471f247f0f703c0f8634dcdaf52325057fbda1b1e0b05d9f75",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/pv-blend-frontier-first.json": {
+      "sha256": "79301c84c4a8961ecbea79c6e8f5be627b5e3a2cf755849cf5edfac1140d2d5c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/pv-blend-frontier-native.json": {
+      "sha256": "fb5b298ba0ee5f5d23bb20ba3d909a7a044bc57373138bd51a84803022139fd5",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/pv-blend-frontier-python311.json": {
+      "sha256": "c459da030572fbdae56208d9ca954ec46a2361bc2afce765e4e728347b9a3140",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/pv-blend-frontier-python312.json": {
+      "sha256": "f73355df34b5094df38dbf32350598d3cab4b715b4356ccd1644de1e7b4769d2",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/pv-blend-frontier-workspace.json": {
+      "sha256": "bbae280eee05fd202bd4b98829b0d5665c2c32f6a83eb274c0f7976e8121ab81",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/pv-forcing-timing-development.json": {
+      "sha256": "ab9f60cc6d1fb771bf6fa6497996b65c2cf70f00e4f5344133bdbe1a598f301e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/pv-forcing-timing-first.json": {
+      "sha256": "82eb16abd6120003a7fc95d5ea7845ac14cb81d7be4d3ae2d54342bfc0db8f5d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/pv-forcing-timing-native.json": {
+      "sha256": "483e5ce58569f665f28b8ef25a6fab9b41568c6b9c07e289b7ae75ad601be892",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/pv-forcing-timing-python311.json": {
+      "sha256": "c753dcf2a333b3dca00431e35d517b0c537e9076b963227ad1517fe95c51497a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/pv-forcing-timing-python312.json": {
+      "sha256": "88af8a96d06c6c029de74185b1c8c39b009d1eb6161a358b50402c532f45c8d7",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/pv-forcing-timing-workspace.json": {
+      "sha256": "510cc045bfc7bfcb783ac856a95d00f1021ecae17b8f89a5d8a09d7b2e152eb9",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/pv-lab-matrix-development.json": {
+      "sha256": "e8af3baa487f67c91f008cea99976bf9c702cd022ef650ce6aa4145ef215875b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/pv-lab-matrix-first.json": {
+      "sha256": "075c68258b36f1df541bd54ae77f1872a59d66865b61ee8fc495b075f21eafe2",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/pv-lab-matrix-native.json": {
+      "sha256": "e7527df580ce2e9c5c477d26e591e935be90422cd91b948705e5f78e5f8979a9",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/pv-lab-matrix-python311.json": {
+      "sha256": "987ec26af7fe82413ce91f8696ee925d60333691c407c2da6baf4e10059c1383",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/pv-lab-matrix-python312.json": {
+      "sha256": "b5f85e9ae7ce9498c34ab3f5e69b9c288d203398d2e2ad81c43bb5e1c68af8a2",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/pv-lab-matrix-workspace.json": {
+      "sha256": "66488cb357c2378dc360f7368bd10a2cc256727aa0325853c3f62dea5229d807",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/pv-power-attribution-development.json": {
+      "sha256": "acaa9d743ea68d9ba7ab7580839d4467714901087755dc3983b8efd8bd02a74a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/pv-power-attribution-first.json": {
+      "sha256": "537ce66ba85c5523b11dbda90d16bf4176d6acf244427fcbb464e9c5b44c101f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/pv-power-attribution-native.json": {
+      "sha256": "b48576b2783e31422273243cda105f88971377c6eccf7db2815cd24c7964e656",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/pv-power-attribution-python311.json": {
+      "sha256": "74f786fae0b45ee2073256fef455778e414ec0d2af20aea504d7cd6c1937e922",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/pv-power-attribution-python312.json": {
+      "sha256": "231f9d34137d280210991a00edb3720d28bad21256597aedf694f303b2d945cb",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-25/pv-power-attribution-workspace.json": {
+      "sha256": "bf54c488a390d310752a5566e0462eef86f4addc99915b8939e40c9ad929179a",
+      "reason": "host or secret pattern"
+    },
+    "successors/iec-matrix-v1/raw/LICENSE": {
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "reason": "third-party source"
+    },
+    "successors/iec-matrix-v1/raw/README.md": {
+      "sha256": "6f28a03d887e2848db878f7d6d7a67a7c11d4d1c60c5b058012d2782039ba374",
+      "reason": "third-party source"
+    },
+    "successors/iec-matrix-v1/raw/data-readme.md": {
+      "sha256": "1fe13677b9a0e0afb212aa397af83e99f7b70d76153c6f49bfd4686dcaa047e3",
+      "reason": "third-party source"
+    },
+    "successors/iec-matrix-v1/raw/modules__CIGS1-001.txt": {
+      "sha256": "a01bdc593985973c820bcb290004228764c85204de9af57dbd04f8f7a0fc2db2",
+      "reason": "third-party source"
+    },
+    "successors/iec-matrix-v1/raw/modules__CIGS39013.txt": {
+      "sha256": "7e981177b9ddef8973c51ab66989ff4152041141a23e947631cf2920dffcb57b",
+      "reason": "third-party source"
+    },
+    "successors/iec-matrix-v1/raw/modules__CIGS39017.txt": {
+      "sha256": "c245196a8f419353873464d5ddb07258878f9fc7fc01bf5329869d34a279fb56",
+      "reason": "third-party source"
+    },
+    "successors/iec-matrix-v1/raw/modules__CIGS8-001.txt": {
+      "sha256": "db0cd4a1a7cc8a922d14b352d1c43ccd2507148a6f67392fce42faba2d7edd39",
+      "reason": "third-party source"
+    },
+    "successors/iec-matrix-v1/raw/modules__CdTe75638.txt": {
+      "sha256": "dbd2a42f886784e289c79b01c210662e4502349b1dff7c80b08af803f0088e15",
+      "reason": "third-party source"
+    },
+    "successors/iec-matrix-v1/raw/modules__CdTe75669.txt": {
+      "sha256": "9c705c8fd19042bc822594e8bf2b0de88811f1127d1d995e3a74d9d778a4a4e5",
+      "reason": "third-party source"
+    },
+    "successors/iec-matrix-v1/raw/modules__HIT05662.txt": {
+      "sha256": "563b4ec4fd80deaf5d6e0ee0d636ff61904df7ce94bc829c08a626c85cb62ce0",
+      "reason": "third-party source"
+    },
+    "successors/iec-matrix-v1/raw/modules__HIT05667.txt": {
+      "sha256": "6504c2271cb170c253406e56470fb1a5f3ed473d6a362c9a540adcf128dfe6e1",
+      "reason": "third-party source"
+    },
+    "successors/iec-matrix-v1/raw/modules__aSiTandem72-46.txt": {
+      "sha256": "a8c6965a243980eb2c2602bf0eab7ffd7517a2adb8a5b534d56c360357aca799",
+      "reason": "third-party source"
+    },
+    "successors/iec-matrix-v1/raw/modules__aSiTandem90-31.txt": {
+      "sha256": "cae4a9ff628a54c4602249afe522e7a2b0f4c846d2480b4aea8f0b85eaf0d8ac",
+      "reason": "third-party source"
+    },
+    "successors/iec-matrix-v1/raw/modules__aSiTriple28324.txt": {
+      "sha256": "a9bfd4d0467b820a1b8e1357f766c9b7304d11cd04f19999799556112571157c",
+      "reason": "third-party source"
+    },
+    "successors/iec-matrix-v1/raw/modules__aSiTriple28325.txt": {
+      "sha256": "b2cd0a80de7ebcd72cbb6a08c6ce89bd21d797709883edef3b4c89febb2ad1c8",
+      "reason": "third-party source"
+    },
+    "successors/iec-matrix-v1/raw/modules__mSi0166.txt": {
+      "sha256": "d1870aa5f2c838ad7e7829ae8e0aad56b90af023a045dcd4674211e1ff6eb093",
+      "reason": "third-party source"
+    },
+    "successors/iec-matrix-v1/raw/modules__mSi0188.txt": {
+      "sha256": "e320e3d5aa2bf37f81b7c86f693fe39ad2ece5f6a9999372f12557d2f0719583",
+      "reason": "third-party source"
+    },
+    "successors/iec-matrix-v1/raw/modules__mSi0247.txt": {
+      "sha256": "0766e3516749b35792d1315f88fab555c7c1700937c6adc4f38c447d09e26e61",
+      "reason": "third-party source"
+    },
+    "successors/iec-matrix-v1/raw/modules__mSi0251.txt": {
+      "sha256": "59803255f0cc175c83778ef89ac3eb4b57de99e61b01063cd22dcf16974340e5",
+      "reason": "third-party source"
+    },
+    "successors/iec-matrix-v1/raw/modules__mSi460A8.txt": {
+      "sha256": "a793783714d5fde74179a3696e13b2921f20348fc4a34b5d638af9ea83a10740",
+      "reason": "third-party source"
+    },
+    "successors/iec-matrix-v1/raw/modules__mSi460BB.txt": {
+      "sha256": "bccc9ca9b9b193f93bc2070b62824862b2488f6fed699d3dccbc877edd4c1af5",
+      "reason": "third-party source"
+    },
+    "successors/iec-matrix-v1/raw/modules__xSi11246.txt": {
+      "sha256": "6020d3a3850b5a44a1d23729040a623f96c097299cfef7b0004e9f4a77a5d8fb",
+      "reason": "third-party source"
+    },
+    "successors/iec-matrix-v1/raw/modules__xSi12922.txt": {
+      "sha256": "ef31aa51f102a6a4d79b60489626e790b231bd37d676b6d82ebd34a8d48cc3d6",
+      "reason": "third-party source"
+    },
+    "successors/measured-module-intake-v1/annex-page164.png": {
+      "sha256": "c5d444f5a99eebffd43a8ebd83b377203a17287b76c4d4d16c3654f00d7100ea",
+      "reason": "source material"
+    },
+    "successors/measured-module-intake-v1/annex-page165.png": {
+      "sha256": "4b98e48d99b4ae69b76fce54c140207664c716a59737cf30fd8b37fe682dbfc5",
+      "reason": "source material"
+    },
+    "successors/measured-module-intake-v1/raw/2018_07.csv": {
+      "sha256": "40d84aaea31995b619dcd86fdd2a42d5ae0c35e75b53fe4bad3cd5369f858a4b",
+      "reason": "third-party source"
+    },
+    "successors/measured-module-intake-v1/raw/IEC61853_1-2.xlsx": {
+      "sha256": "22a6ae417ebda8738be107013aa0859fbda7f34d0e77ad9373a60d1a58c0780d",
+      "reason": "third-party source"
+    },
+    "successors/measured-module-intake-v1/raw/climatic-rating-report.pdf": {
+      "sha256": "21cf9b5a8e0c207dca3823756f87668b523de6343c42cf6709ac1168cd571c3e",
+      "reason": "third-party source"
+    },
+    "successors/measured-module-intake-v1/raw/index.html": {
+      "sha256": "a7aa42fac70930eb53b93537991107b99bd662adab13c2d72f537da18617ba9a",
+      "reason": "third-party source"
+    },
+    "successors/measured-module-intake-v1/report-text.txt": {
+      "sha256": "c63ea4438f23ace8a36bdaa2fceaf9ad9e4626ce1b982fd92849009ca7c4b0b2",
+      "reason": "data review"
+    },
+    "successors/measured-validation-v1/history/v1.0.0-source.tar.gz": {
+      "sha256": "b722d24f58f9f8b0800536fc7dd7a1b5311a1a9e10a56c0ca7b4ba918ebf73c0",
+      "reason": "source material"
+    },
+    "successors/poa-mean-bridge-v1/raw/athens.json": {
+      "sha256": "31df5df7d194665f9361f0b3a6a3614ba3f5b071912161d51bca84e51fb8c2e7",
+      "reason": "third-party source"
+    },
+    "successors/poa-mean-bridge-v1/raw/hamburg.json": {
+      "sha256": "ba6850d605e104bb19d19d6f76a6272aa4de7b8f03c4415ebb782d9ba493bc49",
+      "reason": "third-party source"
+    },
+    "successors/poa-mean-bridge-v1/raw/madrid.json": {
+      "sha256": "8034d688d0dae4072be5fefa2890e0433c7d0065b4609b1dc1c1503e70a61619",
+      "reason": "third-party source"
+    },
+    "successors/poa-mean-bridge-v1/results/transfer-plan.json": {
+      "sha256": "5079c79fea20675e2b6339d06ee313e168c925e130f150deef57f361ba58078f",
+      "reason": "host or secret pattern"
+    },
+    "successors/pv-august-holdout-v1/raw/2018_08.csv": {
+      "sha256": "7d60fef02c0ee3bc79fc45a8dccadf651410a40e5c69b5c376e9f322dd2c7078",
+      "reason": "third-party source"
+    },
+    "successors/pv-cyprus-transfer-v1/raw/cyprus-2015-2016.csv": {
+      "sha256": "19db4546dfd20e2ce6e43ddefac42efff1be8ac8d0b85e8519e337223eb7493a",
+      "reason": "third-party source"
+    },
+    "successors/pv-slew-capped-dispatch-v1/results/proposals.ndjson.gz": {
+      "sha256": "a27918244fd3b75a5d06dd8fa929625f7bceb8f81bc371001d005d44a73d9050",
+      "reason": "extended data review"
+    },
+    "successors/pv-ten-second-ramps-v1/power.csv.gz": {
+      "sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+      "reason": "source material"
+    },
+    "successors/pvgis-curl-transport-v1.0.1/results/plan.json": {
+      "sha256": "17f33d7279db936ad0d3e704a3908d692be376576be1991b9bbe889ca81cfb9c",
+      "reason": "host or secret pattern"
+    },
+    "successors/pvgis-weather-intake-v1.0.2/results/plan.json": {
+      "sha256": "823873e7198de6f4f2fb2bf7d020a7a664d720162256c6aed374ed17f551af41",
+      "reason": "host or secret pattern"
+    },
+    "successors/pvgis-weather-intake-v1/raw/madrid.curl-failure-body": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "source material"
+    }
+  }
+}

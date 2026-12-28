@@ -1,0 +1,19 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "0c4db9ac49ce74d8d76bde5c72febf2c9639e79cf50be83a321c2e94d026be0f",
+    "audit.py": "b319435406c79c247f3b62a666910d3f8401197b1edf44e6a48a8ff97f4e78b7",
+    "inputs.json": "90a7546ac5a930a06026b38e070cba0348bbb7c7cff36ee26e27fbb23fefb6e8",
+    "model.py": "91db375494e772c42f17021c84da2308192860eaa216e930d93339879740c970",
+    "protocol.json": "5af496dcf67fa527adfcabde29dd13ea6b292dc0c0e2540a7dacddfbef8cb6e7",
+    "records.py": "a278cd1c194280c85931d8c0a90499969729251a6f209b8b33241297b46cad99",
+    "reference.md": "537c90fc90fe9ed96777782accf18636a40f89a2f44e557ec72b74375fda4623",
+    "source-binding.json": "bf0121fef361adcf130bc95a19df1c0f8e22acdbe5c0828df67999a2ddaec15c",
+    "source-review.json": "fd371689962494fe83978bd70a6b2d58724866d6c5f4e84268b63b76eef062b3",
+    "study.py": "496c458e74c35fd059b983aca7e5814a85b10bf2c6d93d1d400f97b1a578979a",
+    "tests/test_separability.py": "848f06d0657c1717c1d309ee498666429218b469aec48656708386c033a302aa"
+  },
+  "recorded_at": "2026-11-19T13:06:57.415220+00:00",
+  "version": "en01/separable-error/1.0.0"
+}

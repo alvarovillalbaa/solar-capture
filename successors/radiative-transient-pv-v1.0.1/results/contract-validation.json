@@ -1,0 +1,15 @@
+{
+  "artifact_sha256": "1e1a7a74b194f5acf8d086eb6224df07570f4a548c36643f138a4e01fc78a139",
+  "existing_environment_read_only": true,
+  "fresh_installation": false,
+  "new_artifact_envelopes": 1,
+  "parent_failed_result_erased": false,
+  "payload_numerical_acceptance": "Established separately by frozen primary and independent checks",
+  "physical_validation": false,
+  "status": "PASS_ENVELOPE_INTEGRITY",
+  "tamper_refusals": [
+    "wrong_digest",
+    "traversal",
+    "missing_file"
+  ]
+}

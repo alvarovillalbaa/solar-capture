@@ -1,0 +1,173 @@
+{
+  "above_cap_receipt_sha256": "23afb20bc1e8cdcc40e3c169b98a4a0759590e0d8c50f56345bbe36932bf53ce",
+  "comparison": {
+    "19/20": {
+      "above_cap_loss_interval_Wh": [
+        "6329920451153893/4500000000000000",
+        "253208627/180000000"
+      ],
+      "additional_loss_interval_Wh": [
+        "254302386322132197197/351000000000000000",
+        "3260299900636346107/4500000000000000"
+      ],
+      "capped_loss_interval_Wh": [
+        "254796143144782197197/351000000000000000",
+        "261330385687/360000000"
+      ],
+      "capped_width_target_met": true
+    },
+    "81/100": {
+      "above_cap_loss_interval_Wh": [
+        "12855587018217061/900000000000000",
+        "1714089211/120000000"
+      ],
+      "additional_loss_interval_Wh": [
+        "604086169638493051583/203625000000000000",
+        "296666306069364771/100000000000000"
+      ],
+      "capped_loss_interval_Wh": [
+        "606994764768408676583/203625000000000000",
+        "1073140936657/360000000"
+      ],
+      "capped_width_target_met": true
+    },
+    "9/10": {
+      "above_cap_loss_interval_Wh": [
+        "6835657232449939/1800000000000000",
+        "273432071/72000000"
+      ],
+      "additional_loss_interval_Wh": [
+        "15900270684821750213/10687500000000000",
+        "2677945074957550061/1800000000000000"
+      ],
+      "capped_loss_interval_Wh": [
+        "1771206473095645857/1187500000000000",
+        "89492691073/60000000"
+      ],
+      "capped_width_target_met": true
+    }
+  },
+  "date": "2026-11-28",
+  "evidence_boundary": "Measured inverter means, fixed assumed efficiencies and run-level closing reserve. Field storage loss maps, meter export and prospective operation remain open.",
+  "files_sha256": {
+    "docs/results/2026/11-28/pv-slew-capped-dispatch-findings.md": "df3469436f006171583e3b0a2b0bc5844c2ddd241a4e8b5be04aa2aeabbea1f8",
+    "scripts/audit_capped_energy_ledger.py": "a36308451f7e69362c8f1e8c5930788e9561f84f7c299cc6529b45b8b1466ebc",
+    "scripts/verify_capped_dispatch_export.py": "bd2b2fce72a77afaf46442b7e3fa5ee88b9ae5ada19535f16be456eb52005045",
+    "successors/pv-slew-capped-dispatch-v1/README.md": "f3ffd96403ea23b8e0d2950dfd337568368093b37f559125cc521edb56c1144d",
+    "successors/pv-slew-capped-dispatch-v1/capture_capped.py": "ab9a2a6050b85b1ddf58ed35816c3d4da264c7301740d5198bf7205dc5d3f1dc",
+    "successors/pv-slew-capped-dispatch-v1/freeze.json": "fcc680a2a7b8d11078bcca46658d46057db5642b67c5019d887f75ed11afc615",
+    "successors/pv-slew-capped-dispatch-v1/protocol.json": "e49ac631eeb99696e7703a2e735683d10306630dc494dc0bf0b8561127bb653a",
+    "successors/pv-slew-capped-dispatch-v1/results/audit.json": "00c9d24640ca2c436f3d2536d698e5713b18c17bf2ca6476bab67f35d778e059",
+    "successors/pv-slew-capped-dispatch-v1/results/energy-ledger.json": "892c26b7c01377cb9cb81640996d830c1884ae9366d374dce5b4e6a6786c70f6",
+    "successors/pv-slew-capped-dispatch-v1/results/export-manifest.json": "801fede1b21b1813ec038d85e2872983fe846a5b50ea7919e14d982ccbf20ca1",
+    "successors/pv-slew-capped-dispatch-v1/results/first-attempt.json": "2171ca11154ad0c01727ba4c657eae611a95c6489d95cc4ef16b5b522ee824ac",
+    "successors/pv-slew-capped-dispatch-v1/results/proposals.ndjson.gz": "a27918244fd3b75a5d06dd8fa929625f7bceb8f81bc371001d005d44a73d9050",
+    "successors/pv-slew-capped-dispatch-v1/results/study.json": "d84417e28bab1a43521715f346c1a895ceec9d55c31c3346753e42581a0b391d",
+    "successors/pv-slew-capped-dispatch-v1/run_capped.py": "0768125a9192abbcf67b10dcc0656d4d0cd2f7b55a7fddbbe3d159005902f776"
+  },
+  "focused_controls": [
+    "Four inherited certificate tests passed.",
+    "Analytic three-bin capped dispatch and two independent dual evaluations attain 675 mW-bins with exact terminal stock. An extra mW per bin fails.",
+    "Clipping retains absent quarters and paired interval subtraction preserves worst bounds."
+  ],
+  "freeze_sha256": "fcc680a2a7b8d11078bcca46658d46057db5642b67c5019d887f75ed11afc615",
+  "independent_certificate_audit": {
+    "closing_profiles_checked": 288,
+    "closing_sample_positions_checked": 2306880,
+    "dual_certificates_checked": 288,
+    "paired_seasonal_comparisons_checked": 3,
+    "proposal_sha256": "a27918244fd3b75a5d06dd8fa929625f7bceb8f81bc371001d005d44a73d9050",
+    "status": "PASS",
+    "study_sha256": "d84417e28bab1a43521715f346c1a895ceec9d55c31c3346753e42581a0b391d",
+    "target_cases_checked": 288
+  },
+  "independent_closing_ledger_audit_sha256": "892c26b7c01377cb9cb81640996d830c1884ae9366d374dce5b4e6a6786c70f6",
+  "minimum_optimal_conversion_share_by_efficiency": {
+    "19/20": "4829231307182/4965277328053",
+    "81/100": "168082114203517/173848831738434",
+    "9/10": "4691305926781/4832605317942"
+  },
+  "native_verification": {
+    "CLI": "PASS",
+    "annual_traces_independently_integrated": 18,
+    "fnd01_envelopes": 17,
+    "max_normalized_integration_discrepancy": 0.0,
+    "runtime": "Python 3.11.8",
+    "scheduled_rows_replayed": 254,
+    "table_and_figure": "PASS",
+    "tamper_rejection": "PASS",
+    "unit_tests": 20
+  },
+  "proposal_archive_sha256": "a27918244fd3b75a5d06dd8fa929625f7bceb8f81bc371001d005d44a73d9050",
+  "proposal_capture": {
+    "numpy": "2.0.1",
+    "proposal_attempts_with_fallback": [
+      [
+        "2023-06-10",
+        0,
+        "9/10"
+      ],
+      [
+        "2023-06-17",
+        0,
+        "19/20"
+      ]
+    ],
+    "runtime": "Python 3.11.8",
+    "scipy": "1.16.3",
+    "successful_final_methods": {
+      "highs-ds": 2,
+      "highs-ipm": 286
+    },
+    "workers": 6
+  },
+  "registered_paired_efficiencies": {
+    "19/20": {
+      "all_exclusions": 96,
+      "all_full_recoveries": 4,
+      "new_full_recovery": 0,
+      "open": 0,
+      "prior_full_recovery": 4,
+      "seasonal_loss_lower_Wh": "254796143144782197197/351000000000000000",
+      "seasonal_loss_upper_Wh": "261330385687/360000000"
+    },
+    "81/100": {
+      "all_exclusions": 96,
+      "all_full_recoveries": 4,
+      "new_full_recovery": 0,
+      "open": 0,
+      "prior_full_recovery": 4,
+      "seasonal_loss_lower_Wh": "606994764768408676583/203625000000000000",
+      "seasonal_loss_upper_Wh": "1073140936657/360000000"
+    },
+    "9/10": {
+      "all_exclusions": 96,
+      "all_full_recoveries": 4,
+      "new_full_recovery": 0,
+      "open": 0,
+      "prior_full_recovery": 4,
+      "seasonal_loss_lower_Wh": "1771206473095645857/1187500000000000",
+      "seasonal_loss_upper_Wh": "89492691073/60000000"
+    }
+  },
+  "replay": {
+    "byte_identical": true,
+    "denial_probes_per_execution": 8,
+    "gitless": true,
+    "isolated_manifest_sha256": "801fede1b21b1813ec038d85e2872983fe846a5b50ea7919e14d982ccbf20ca1",
+    "negative_pin_controls": [
+      "wrong freeze",
+      "wrong proposals"
+    ],
+    "payload_bytes_copied": 0,
+    "runtimes": {
+      "audit": "Python 3.12.14",
+      "replay": "Python 3.11.16"
+    },
+    "staged_files": 106
+  },
+  "scope": "Exact export loss enclosures for 100 TalTech native runs, clipped input versus access to above-cap PV.",
+  "source_projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+  "status": "PASS",
+  "study_sha256": "d84417e28bab1a43521715f346c1a895ceec9d55c31c3346753e42581a0b391d"
+}

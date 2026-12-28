@@ -1,0 +1,11 @@
+{
+  "study": "en01/pv-hakadi-august-retune/1.0.0",
+  "threshold_receipt_sha256": "1a9efa359385e2d57a53c87801850e1c0f0467ab32d627ac570f9fbb8177645e",
+  "stock_cut_receipt_sha256": "411313be876874df50d682c43ed437240f2848c76419ca3c3e206632751170f7",
+  "receiver_increases_W": [0, 1, 2, 5, 10, 20, 50, 100, 250, 500, 1000],
+  "donor_search_step_mW": 1,
+  "primary": "At the globally necessary June 22 charge rating, retain its attaining path and retune August 29 around the previously certified stock-deficit interval. Recompute the common cyclic capacity across all 100 runs. The other 98 full export paths remain fixed. Check feasibility at the exact previously reported 54.302 Wh capacity and compare with the necessary capacity of the unchanged 98 alone.",
+  "family": "Reconstruct the maximum ramp-feasible August 29 export that preserves the archived stock increments clipped at the tested charger. In the bound interval, uniformly reduce its per-bin export ceiling with clipping at zero. Outside that interval, permit a registered increase only in positive-stock bins, bounded by local generation. Apply both ramps to the new ceilings. In each family, search the milliwatt grid for the last donor reduction that preserves the export floor, then blend with its next neighbor to meet the floor exactly when bracketed. Check every candidate and choose the least required common capacity among cyclic candidates, breaking ties in registered order.",
+  "controls": "Check the reconstructed stock-equivalent reference, the archived stock-cut requirement at the same charger, unchanged June 22 weighted optimality, all candidate pointwise power and slew constraints, all run-level export floors and cyclic stock, and literal stock closure at the two common opening endpoints.",
+  "scope": "Retrospective perfect-preview dispatch at fixed charger and conversion, empirical PV inputs, and a trace-based sodium-ion ceiling. Simultaneous recharge and state-dependent pack capability are outside the model."
+}

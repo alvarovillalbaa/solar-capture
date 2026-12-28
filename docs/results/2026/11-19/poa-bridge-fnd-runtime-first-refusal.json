@@ -1,0 +1,10 @@
+{
+  "status": "RETAINED_RUNTIME_REFUSAL",
+  "command": ["python3", "-B", "docs/results/2026/11-19/check_poa_bridge.py", "contracts"],
+  "returncode": 1,
+  "reason": "ModuleNotFoundError: No module named 'jsonschema'",
+  "stage": "Importing the unchanged separately owned research_contracts validator before any new envelope was written",
+  "resolution": "Use the existing Python3.12 runtime already used by native FND verification;no dependency or environment installation",
+  "scientific_inputs_changed": false,
+  "new_source_GETs": 0
+}

@@ -1,0 +1,99 @@
+{
+  "study": "en01/pv-cyprus-gamma-profile/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "240e91343acfbb4ef52648a2f301bef8d70f081a7a28909b3a678854d501cc79",
+  "source": {
+    "dataset": "https://zenodo.org/records/15779578",
+    "doi": "10.5281/zenodo.15779578",
+    "parent_receipt": "docs/results/2026/11-27/pv-cyprus-gamma-drift-verification.json",
+    "parent_receipt_sha256": "d7d5493f8c9d1d6b8c76dce8117dbac2d2c03ab398f5ea0970c7f2a88da17b3c",
+    "archived_episodes": 48
+  },
+  "primary": {
+    "excluded_and_feasible_drift_per_K_per_15_min_by_W_m2": {
+      "20": [
+        "130840941/134217728000",
+        "693888633449247209580193609748172799401191042329136380404404752266875610293084625/686002086695699837104163217462821044408886749342700132273380877765527185967282925929"
+      ],
+      "21": [
+        "78136769/134217728000",
+        "17268443762854807762610186152292873902745520552838178663141639821349165852502625/26934459429026872067532387904377017821284719368500339981208692667588776410762276001"
+      ]
+    },
+    "rounded_outward": {
+      "20": [
+        0.00097484,
+        0.001011497
+      ],
+      "21": [
+        0.000582164,
+        0.000641129
+      ]
+    },
+    "interval_width_reduction_percent": {
+      "20": 41.6,
+      "21": 14.4
+    },
+    "shared_irradiance_bias_cap_W_m2": 60,
+    "coefficient_domain_per_K": [
+      -0.006,
+      -0.002
+    ],
+    "desired_width_per_K_per_15_min": 1.5625e-05,
+    "rate_enclosures_meeting_desired_width": 0,
+    "relaxed_profile_candidates_missing_incumbent_cap": 6
+  },
+  "checks": {
+    "focused_tests_per_runtime": 4,
+    "focused_runtimes": [
+      "3.11.16",
+      "3.12.14"
+    ],
+    "capture_python": "3.12.14",
+    "literal_episode_witnesses": 96,
+    "strict_pair_exclusions": 2,
+    "isolated_stage": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "file write",
+        "directory creation"
+      ],
+      "duplicated_payload_bytes": 0,
+      "file_count": 94,
+      "gitless": true,
+      "independent_audit": true,
+      "logical_bytes": 8239657,
+      "method": "Same-volume hard links under a write-denying Python audit hook",
+      "replay_runtime": "3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin",
+        "false excluded margin",
+        "out-of-domain thermal witness"
+      ]
+    },
+    "native_unit_tests": 20,
+    "native_verifier_python": "3.14.7",
+    "native_synthetic_replays": 254,
+    "native_independent_annual_integrals": 18,
+    "native_fnd01_envelopes": 17,
+    "native_cli_figures_and_tamper": "PASS",
+    "fresh_installation": false,
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/pv-cyprus-gamma-profile-v1/freeze.json": "240e91343acfbb4ef52648a2f301bef8d70f081a7a28909b3a678854d501cc79",
+    "successors/pv-cyprus-gamma-profile-v1/results/first-attempt.json": "4b7e1bdabb9924920e7a3b62ecf3cb168a9397c0187ba481ddfa859c76f52ac9",
+    "successors/pv-cyprus-gamma-profile-v1/results/study.json": "0ac5e6666c98dc8db1c24dfea9b6113b44ef07e2ba123cb6c294fcb1252221b2",
+    "successors/pv-cyprus-gamma-profile-v1/results/audit.json": "00e676cf3c3c1cd0536bf4b3a07f719ccfc4308600bab7abc2ccc9ed2c19d5be",
+    "successors/pv-cyprus-gamma-profile-v1/results/export-manifest.json": "9f8c9dff75731a0be58795a6674bfc9682040b03b1db7a63544003a11c472da8",
+    "docs/results/2026/11-27/pv-cyprus-gamma-profile-findings.md": "f226619f570bf155ae9d26bb01a9baeac962a2fc0f04329b7595f5fc5ce59404"
+  },
+  "evidence_boundary": "Retrospective fit on the same 48 episodes with inherited physical-variable boxes. Both brackets remain wider than the desired resolution. Physical coefficient drift and instrument calibration remain open."
+}

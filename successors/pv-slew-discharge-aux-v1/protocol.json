@@ -1,0 +1,8 @@
+{
+  "study": "en01/pv-slew-discharge-aux/1.0.0",
+  "standby_receipt_sha256": "028491aa4c3f5e4d9cfc0c1044e8ef296be449afec0b61d626b30cdf14efd57a",
+  "activation": "Consume a fixed stock-side auxiliary power for a whole ten-second interval exactly when AC export exceeds measured PV. Ignore wake transients and consume zero in charging or idle intervals. Keep converter ratings, efficiency, cyclic stock, and per-run service floors.",
+  "primary": "Find the exact cycle upper bound with fixed exports. Construct an attainable auxiliary level with retuned exports by using no less stock than the archived schedules at every interval. Find the largest passing integer microwatt in this construction by binary search.",
+  "necessary_bound": "Bound discharge intervals that must activate from the ramp-cone export loss when one interval is forced off, and from the summed cone influence needed to reach the no-storage export shortfall. Subtract the minimum unavoidable discharge conversion loss and use the minimum active count to bound auxiliary power for any retuned schedule.",
+  "controls": "Verify the binding fixed run, reconstruct projected export with a separate ramp-envelope implementation, audit the two adjacent microwatt proposals, close the stock at the archived common opening endpoints, and rebuild the retuned bounds from literal traces and separate cone arithmetic."
+}

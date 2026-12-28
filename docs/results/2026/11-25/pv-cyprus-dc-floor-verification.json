@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "version": "en01/pv-cyprus-dc-floor/1.0.0",
+  "source": {
+    "doi": "10.5281/zenodo.15779578",
+    "publisher_csv_sha256": "19db4546dfd20e2ce6e43ddefac42efff1be8ac8d0b85e8519e337223eb7493a",
+    "parent_receipt_sha256": "fc5960fbe4f1bf6f9a123f1f1a5dd6153a27dc73230c54651c182eb354aa6aa5",
+    "source_label_cadence_s": 900
+  },
+  "files_sha256": {
+    "successors/pv-cyprus-dc-floor-v1/freeze.json": "982b91903c4078cc1872270d77b67fd85849d66252c05af5ab5cbfbe1ab336b7",
+    "successors/pv-cyprus-dc-floor-v1/results/first-attempt.json": "17b2af257cfc5fc08b30a9da1cfa0b1fbd2903e134090ef490e0eea2b4e7418c",
+    "successors/pv-cyprus-dc-floor-v1/results/calibration.json": "9f094f6250cefc0bbe6f26d4e32bed0bb151e150a6e8095c3a9c8ea06813fb06",
+    "successors/pv-cyprus-dc-floor-v1/results/study.json": "5067b06af520579ee43458722ddaab762a2abd552d7a5964f99fcf1933009aa6",
+    "docs/results/2026/11-25/pv-cyprus-dc-floor-findings.md": "18f3b9003f077fc1b5cd789cd8fdac336be9835f3e44c8186729f43160c2bfb0"
+  },
+  "primary": {
+    "criterion_met": true,
+    "calibration_links": 1306,
+    "calibration_days": 31,
+    "evaluation_links": 1246,
+    "evaluation_days": 31,
+    "ramp_scaled_days_covered": 29,
+    "constant_day_days_covered": 28,
+    "linkwise_days_covered": 4,
+    "measured_dc_persistence_days_covered": 28,
+    "ramp_minus_constant_mean_lower_W_rounded": 49.624
+  },
+  "checks": {
+    "parent_irradiance_tape_and_selected_dc_metrics_exact": true,
+    "july_calibration_persisted_before_august_floor_scoring": true,
+    "independent_archived_links": 2552,
+    "independent_calibration_units": 1399,
+    "independent_august_point_bounds": 4984,
+    "capture_python": "3.12.14",
+    "replay_python": "3.11.16",
+    "same_checkout_byte_identical_replay": true,
+    "socket_creation_and_dns_probes_denied": 2,
+    "wrong_freeze_pin_and_duplicate_capture_refused": true,
+    "successor_tests_per_python": 5,
+    "owner_baseline_python": "3.14.7",
+    "owner_unit_tests": 20,
+    "owner_baseline_replayed_rows": 254,
+    "owner_baseline_annual_traces_independently_integrated": 18,
+    "owner_baseline_fnd01_envelopes": 17,
+    "workspace_unit_tests": 18,
+    "owner_git_diff_check": "PASS"
+  },
+  "verification_attempts": [{
+    "check": "workspace unit fixtures",
+    "first": "Temporary Git fixtures failed with ENOSPC during setup.",
+    "resolved": "After free space was available again, all 18 fixtures passed with TMPDIR=/private/tmp."
+  }],
+  "scope": "Retrospective one-sided point-DC forecasts at one test installation, on previously screened June-trained summer forecasts. Whole-day evaluation refers to admitted 15-minute labeled points. Archive timing semantics, other seasons and sites, prospective calibration and AC energy remain open."
+}

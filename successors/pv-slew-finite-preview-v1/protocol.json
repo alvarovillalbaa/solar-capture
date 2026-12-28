@@ -1,0 +1,13 @@
+{
+  "study": "en01/pv-slew-finite-preview/1.0.0",
+  "parent_receipt_sha256": "a2af55eb4dd57383c6c1fe0b5177965877b9dd0e08610ec7749960d071f2f15c",
+  "native_seconds": 10,
+  "cap_W": 2100,
+  "slew_W_per_min": 420,
+  "support": "All 785610 ten-second inverter AC means in the 100 runs from the pinned no-storage export study. Preserve quarter admission, gaps, and calendar boundaries.",
+  "information": "The run length and current interval mean are given at the decision. An exact rolling window reveals H subsequent interval means. Every unrevealed value in the run can independently be anywhere from zero to the export cap. Endpoint levels are free and there is no constraint across gaps.",
+  "design": "Compare symmetric, downward-only, and upward-only slew under the same cap and support without storage or load. Enumerate every integer H from zero through ceil(cap/step)-1. Select the greatest export path that is feasible for every continuation under the declared information.",
+  "primary": "Retain exact integer per-run and seasonal energy and ordered export hashes at every horizon. Report the first horizons retaining at least 90%, 95%, 99%, and 100% of each direction's own perfect-preview seasonal export, and the distribution of per-run exact horizons. Use the upward-only case as an information-insensitive control.",
+  "audit": "Decode source timestamps separately and compare the rolling implementation against a full suffix cone clipped by the worst unseen value, with a separate prefix affine minimum for the up constraint. Check the cap, directed ramp, and robust envelope at every position. Reconcile cap-only, upward-only, and symmetric perfect-preview totals and corresponding ordered exports to the pinned study.",
+  "limits": "Exact native means and known run ends define a deterministic information benchmark. The result measures neither forecast error nor live controller behavior and has no within-bin or interconnection interpretation."
+}

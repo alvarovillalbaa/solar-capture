@@ -1,0 +1,13 @@
+{
+  "corrected_model_sha256": "0fb7606cebdb49d4aa5998f26e9a91e0f4020ea61757654870d3ba04f78e3a13",
+  "correction": "Source files have two row permutations of the same18unique coordinates. Require complete unique coordinate coverage while preserving each source row order,seqno and date;do not require identical order across files.",
+  "failure_path": "docs/results/2026/11-19/iec-matrix-development-controls.json",
+  "failure_sha256": "ce1961db9ab167e6dd59f4bf53c7b4b4331c1d0de4d1b8e768917103d9757d69",
+  "first_model_sha256": "437fba1cd65e7460a5aa86c0d69e5ae3bfa1e47a2604a1fdaffb46afd652503d",
+  "numeric_fit_model_qualification_or_threshold_changed": false,
+  "original_test_and_failed_model_preserved": true,
+  "recorded_at": "2026-11-19T09:46:11.709297+00:00",
+  "scientific_freeze_or_complete_matrix_existed_at_correction": false,
+  "source_bytes_changed": false,
+  "version": "parser-control/1.0.1"
+}

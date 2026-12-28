@@ -1,0 +1,7 @@
+{
+  "study": "en01/pv-slew-hakadi-threshold/1.1.0",
+  "parent_receipt_sha256": "2eaa12803d8cd12991741b68d4220886cc4bc0e98e7f08318dd687f74c9d604b",
+  "headroom_anchor": ["2023-06-22", 0],
+  "capacity_quantum_Wh": "0.001",
+  "deviation": "The original centered opening did not yield a witness for 55 strings. Keep the 2C capacity target and lower the common opening to reserve the headroom needed by the retained June 22 schedule. Retry only runs that fail a stock cut."
+}

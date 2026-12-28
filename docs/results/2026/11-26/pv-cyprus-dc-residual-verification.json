@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "version": "en01/pv-cyprus-dc-residual/1.0.0",
+  "freeze_sha256": "2de0a1fd0bf755d54b0caa3fb231e75ef23f720ca295784a0d2711f82f7fbd99",
+  "source": {
+    "doi": "10.5281/zenodo.15779578",
+    "publisher_csv_sha256": "19db4546dfd20e2ce6e43ddefac42efff1be8ac8d0b85e8519e337223eb7493a",
+    "parent_receipt_sha256": "dafebf9be19c8ca3295d30b42a5e4f35a30c2a1b5bb08232dab04e9ccc0dcb25",
+    "source_label_cadence_s": 900
+  },
+  "files_sha256": {
+    "successors/pv-cyprus-dc-residual-v1/freeze.json": "2de0a1fd0bf755d54b0caa3fb231e75ef23f720ca295784a0d2711f82f7fbd99",
+    "successors/pv-cyprus-dc-residual-v1/results/first-attempt.json": "cbc38e4b6dd9122cc1da6deb7b2a5ca7fbe7c2d0713160e08b6ac7c7297786cb",
+    "successors/pv-cyprus-dc-residual-v1/results/calibration.json": "65306d57e476e069b1391b54009f8a53c97b8fb2f5b37ac840f5ba4f5667bf62",
+    "successors/pv-cyprus-dc-residual-v1/results/study.json": "2d0945e775cb5885073174bf8c3aa1e1ff22783d5d7c3e4dcea1f53078358f75",
+    "docs/results/2026/11-26/pv-cyprus-dc-residual-findings.md": "2b47928516d11fe0a7d1cc050daeb6e0dd999009bf0c8845858b476808da96b0"
+  },
+  "primary": {
+    "criterion_met": true,
+    "selected_family": "relative_scale",
+    "selected_weight": "3/4",
+    "calibration_links": 419,
+    "candidates": 10,
+    "evaluation_links": {"2015-07": 1306, "2015-08": 1246},
+    "pooled_profile_mae_W_rounded": {"absolute": 44.598, "selected": 37.211, "persistence": 55.572},
+    "pooled_flat_irradiance_mae_W_rounded": {"absolute": 50.064, "selected": 57.768},
+    "days_improved_over_absolute": 58,
+    "days_improved_over_persistence": 62,
+    "days_total": 62
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "calibration_written_before_scoring_evaluation": true,
+    "parent_irradiance_tape_recursive_dc_and_both_thermal_controls_exact": true,
+    "gitless_replay_python": "3.11.16",
+    "gitless_audit_python": "3.12.14",
+    "gitless_read_set_sha256": "7a10015f2534ebfb574dcb7074a54e24529a4d90c772ec0394031382ac588336",
+    "gitless_read_set_files": 94,
+    "gitless_read_set_logical_bytes": 8879295,
+    "content_hashes_checked_in_original_and_staging": true,
+    "denial_probes": ["socket creation", "DNS", "original checkout read", "file write", "directory creation"],
+    "exact_replay_of_three_capture_files": true,
+    "independently_reconstructed_unique_held_out_point_errors": 51040,
+    "isolated_tamper_refusals": ["wrong external pin", "changed correction source", "changed parent study", "changed publisher CSV", "changed exclusive marker", "changed held-out criterion"],
+    "new_unit_tests_per_python": 4,
+    "native_unit_tests": 20,
+    "native_verifier_python": "3.11.8",
+    "native_baseline_rows_replayed": 254,
+    "native_baseline_annual_integrals": 18,
+    "native_baseline_fnd01_records": 17,
+    "workspace_unit_tests": 18,
+    "owner_git_diff_check": "PASS"
+  },
+  "verification_attempts": [
+    {"check": "native units", "first": "Owner package import failed without the documented src path.", "resolved": "All 20 passed with PYTHONPATH=src."},
+    {"check": "gitless staging", "first": "The temporary trace collector reused its set variable as a list.", "resolved": "Separate variables allowed all 94 paths and their hashes to be staged and checked."},
+    {"check": "changed publisher CSV", "first": "The predecessor receipt rejected the change before the expected direct Zenodo byte check.", "resolved": "The negative check now expects the earlier exact predecessor rejection."}
+  ],
+  "scope": "The audit decodes the publisher channels and independently reimplements the clock profile, DC response and signed scoring. It reuses the frozen thermal predictions. The complete-case test cohort has prior use in related studies. Sensor release timing, independent sites and seasons, AC energy and prospective operation remain open."
+}

@@ -1,0 +1,14 @@
+{
+  "study": "en01/pv-export-slew/1.0.0",
+  "cap_study_receipt_sha256": "c58c5453ad44b234d5270631f9f031f2e2cdb47ddd9823fd4fd72d35311f0bc8",
+  "compact_exchange_receipt_sha256": "0555d0fa85a086d5becc00b43668cdf795a2f6ed8e4428056d6900f1e57e66c0",
+  "native_seconds": 10,
+  "resolution_seconds": [10, 60, 300, 900],
+  "export_caps_W": [2100, 4200],
+  "slew_W_per_min": [42, 210, 420, 840],
+  "support": "Use all 8729 accepted quarters in the compact exchange, with every admitted ten-second value and the right-hand label required by the source rule. Use only the 90 nonoverlapping native means in each accepted quarter, preserve the original dates, and split at gaps and at every date boundary. The last quarter of each date remains outside the source roster.",
+  "design": "Clip nonnegative available AC to each fixed export cap before averaging. At each resolution constrain export to the corresponding availability mean, with free endpoint levels and no battery. Compare an upward-only slew constraint with a symmetric slew constraint between adjacent means. Upward-only export uses the current mean retrospectively on each bin; symmetric export is an offline maximum with future availability.",
+  "primary": "At 2100 W and 420 W per minute, report exact total and monthly export energy and curtailment at 10 seconds, 1 minute, 5 minutes and 15 minutes. Retain the full grid and per-date energies, the largest daily 15-minute optimism, and a digest of each ordered optimum. Compare symmetry with the one-direction control under the same cap and support.",
+  "audit": "Read the source projection by literal timestamps separately, recover every compact summary's support and extrema and compute the optimal paths with one-sided affine cone minima. Reconcile capped baseline totals with the clipping study and verify all ordered digests.",
+  "limits": "Modeled export of inverter-side AC means with no household load or storage. Endpoint levels reset only outside observed runs. Symmetric envelopes quantify anticipatory curtailment under perfect future availability; they are not a dispatch rule or physical interconnection requirement. No claims about sub-bin transients or other sites."
+}

@@ -1,0 +1,13 @@
+{
+  "study": "en01/pv-cyprus-channel-delay/1.0.0",
+  "parent_receipt_sha256": "cdebd64748e7d5713fb714a776fee3580236458dd9b4686280a1afc9366f31b8",
+  "shift_seconds": [-900, -600, -300, 0, 300, 600, 900],
+  "calibration_month": "2015-06",
+  "discovery_months": ["2015-07", "2015-08"],
+  "evaluation_months": ["2015-09", "2015-10", "2015-11", "2015-12", "2016-01", "2016-02", "2016-03", "2016-04", "2016-05"],
+  "relative_error_ticks_per_unit": 1000000,
+  "around_discovery_ending_label_offsets_s": [-1800, -900, 0, 900, 1800],
+  "selection": "Minimize summed quantized symmetric absolute effective-scale change across both electrical channels on the matched June cohort. Break ties by smallest absolute offset then smaller signed offset. Persist the selection before applying it to the later months.",
+  "evaluation": "Compare the June-selected lag and all seven fixed grid arms to zero lag on identical, separately reported calendar months. Report mean and 95th percentile symmetric relative change. Improvement requires a strict reduction of mean on every September-May month.",
+  "primary_diagnostic": "Find the exact continuous set of one common irradiance offset within plus or minus 900 seconds that admits scale continuity within five percent for all 18 predecessor-discovered anomalies simultaneously. Also require the five consecutive link endings centered on each discovery. Report maximal simultaneous compatibility if intersections are empty."
+}

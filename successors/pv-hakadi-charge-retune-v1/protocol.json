@@ -1,0 +1,11 @@
+{
+  "study": "en01/pv-hakadi-charge-retune/1.0.0",
+  "join_receipt_sha256": "a249e549ec31df978be1957583ce63ddeddb3ed111d82c7a97a2082a9a258c17",
+  "string_counts": [55,56],
+  "reoptimize_run": ["2023-06-22",0],
+  "power_tick_mW": 1,
+  "maximum_dual_probes": 128,
+  "primary": "At a charge ceiling enclosed by the nearest lower and upper milliwatt, compute the exact maximum cyclic export for the troubling June 22 run with both ramps and the inherited discharge and export power limits. An upper-charge exclusion applies throughout the charge enclosure. Lower-charge constructive schedules may be used for feasibility.",
+  "stock": "For each count, retain the other 99 export profiles. Clip charge under the lower milliwatt ceiling and compare the common deliverable stock required by the retained and replacement paths with all registered smaller-count cutoff settings. Cyclic reserve, ten-second bins, 90 percent efficiency each way, and a 1 mWh tolerated loss per case are preserved.",
+  "controls": "Verify each weighted support maximum using local concave supergradients and the signed ramp-edge multipliers. Replay cyclic stock independently at both common opening endpoints. Retain the rounded-up and rounded-down reports." 
+}

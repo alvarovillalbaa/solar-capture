@@ -1,0 +1,14 @@
+{
+  "before_first_calculation": true,
+  "files_sha256": {
+    "README.md": "f62dee07ee34d65924e1df1f419f7d6a6d35c52ddc351fa6fbd70fb4ecd0ba96",
+    "protocol.json": "67e48ef439ce76b17db2e1d47748f2a1058c6d3456a48d49bf3d95bf88aeb7ff",
+    "run.py": "5eb4b037975e3eec8c79d71974135504d54a6a405cb8a78dd8b18ff2203ddafb",
+    "tests/test_timing.py": "a1bb0a37ebef3a457bc6a303e3088aba024e222367fdf3dff858ac1070bbf8fe",
+    "timing_audit.py": "9e5305c2b733d7374a3e79e91ec1f846824e478565fecdb21517175d1ccd50fa",
+    "timing_metrics.py": "22c3c4d929c917c15888f7d5b1014f53105e5e95d80c0574321d0fc83531d394",
+    "timing_source.py": "1c7134e72a4a01dea21c5429fe85a751e7c6161fe8ac88d6185a3c5388e333b1"
+  },
+  "recorded_at": "2026-11-25T03:12:28.508373+00:00",
+  "version": "en01/pv-forcing-timing/1.0.0"
+}

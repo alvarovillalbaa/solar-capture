@@ -1,0 +1,37 @@
+{
+  "artifact_id": "EN-01:c0fa4965d69f9bc9001c7817dd36f618891c36955eb3f079a35c0c738ff2a1ea",
+  "artifact_type": "RadiativeTransientPVEventCorrection",
+  "evidence_class": "synthetic_fixture",
+  "limitations": [
+    "Post-outcome numerical correction on reused32conditions; no new independent confirmation or physical campaign.",
+    "Physical equations/cards/forcing/maximum outer steps/numerical tolerances unchanged; all256runs/256balances/128refinement checks pass in this version.",
+    "Independent fixed0.25sHeun comparison is numerical evidence, not physical calibration, empirical error bound, annual gain or operating authority.",
+    "Original1.0.0 failed result and false numerical acceptance remain immutable.",
+    "No new installation or code-export execution; storage reserve remains unmet."
+  ],
+  "payload_path": "study.json",
+  "payload_schema": "en01-radiative-transient-pv-study/1.0.1",
+  "payload_sha256": "c0fa4965d69f9bc9001c7817dd36f618891c36955eb3f079a35c0c738ff2a1ea",
+  "producer_version": "en01-radiative-transient-pv-study/1.0.1",
+  "project_id": "EN-01",
+  "provenance": {
+    "created_at": "2026-11-17T03:30:46.617180Z",
+    "parent_artifact_ids": [
+      "EN-01:8be5d7cd7344ae7d339fee4699698600a9a7d6646629ed44994d759413f202b9"
+    ],
+    "producer_revision": "0a1fdfa1af2380b7dd3f824d8a462b46a897544522db099e7b15388cc3c4731b",
+    "source_refs": [
+      "Numerical correction of parent artifact; prior failed acceptance remains false",
+      "matrix.json SHA256 48222399b54a065c2804b15f37fdb677b613e7d1ab815095037344d17995f598",
+      "protocol.json SHA256 ab5a7f01dd46b452960d171cecc43b040f41fa58369bc90eef48c6730a577993",
+      "deviation.md SHA256 5906839c7479c0a54869cac40340e7c3ee0b82235d1f7ffcf8098a01a6de98ae"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "energy": "J",
+    "irradiance": "W/m2",
+    "temperature": "K",
+    "time": "s"
+  }
+}

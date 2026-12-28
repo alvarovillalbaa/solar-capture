@@ -58,3 +58,12 @@ If any required pair fails or is incomplete, the primary effect is not reported;
 a labelled complete-case diagnostic cannot promote that arm. With only three
 invented sites, intervals demonstrate bookkeeping only. The full trace is retained
 for the executable example; annual study summaries bind regenerated inputs by hash.
+
+## Successor observation comparison
+
+The [net-AC comparison successor](../../successors/measured-validation-v1/README.md)
+adds exact-window matching, duration-weighted residuals/energy, explicit
+coverage and deterministic meter-uncertainty bounds. It preserves this frozen
+model and all original results. A synthetic comparison or unverified measurement
+declaration cannot establish empirical acceptance; representative independent
+measured weather/output and physical applicability remain unresolved.

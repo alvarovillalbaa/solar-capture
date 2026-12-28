@@ -1,0 +1,12 @@
+{
+  "study": "en01/pv-slew-local-stock/1.0.0",
+  "converter_freeze_sha256": "353d371f045d32712c61097f66710d22d373f5f5e1c015e04e2e685e59f1396f",
+  "converter_study_sha256": "8103a6951fdced9aa967af0051edc27f0e50c526d7156afdd63ca4cc44be22c9",
+  "converter_audit_sha256": "0d903f75a34b2874fd66ab8d05425641be943d7ffdaa377c2bc9a72106ba0f9a",
+  "source_case": "2100/420/10",
+  "guide_half_width_bins": 15,
+  "registration": "Successor registered after the exact common-power study and before evaluating the local stock witnesses.",
+  "design": "Keep all 100 admitted primary runs and the exact minimum common converter rating. Test a reflected centered 30-bin mean with exact energy-neutral adjustment under the same export cap, slew and converter constraints.",
+  "primary": "Report both a necessary usable-capacity lower bound and the sufficient shared usable capacity of the local schedules with one common initial stock. Each run closes on that stock.",
+  "scope": "Ideal lossless stock at ten-second boundaries. No gap dispatch, sub-bin export, costs, lifetime, reactive power, efficiency losses or physical interconnection design."
+}

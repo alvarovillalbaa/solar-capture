@@ -1,0 +1,19 @@
+{
+  "version": "en01/pv-cyprus-dc-residual/1.0.0",
+  "source_doi": "10.5281/zenodo.15779578",
+  "floor_receipt_sha256": "dafebf9be19c8ca3295d30b42a5e4f35a30c2a1b5bb08232dab04e9ccc0dcb25",
+  "question": "Does carrying the origin DC modeling discrepancy improve a 15-minute causal DC point forecast, and how does the improvement depend on the forecast irradiance?",
+  "calibration_origin_start": "2015-06-21",
+  "calibration_origin_end_exclusive": "2015-07-01",
+  "test_months": ["2015-07", "2015-08"],
+  "weights": ["0", "1/4", "1/2", "3/4", "1"],
+  "families": ["additive", "relative_scale"],
+  "score_ticks_per_W": 1000,
+  "cohort": "Use the inherited complete same-day 900-second daylight links with origin irradiance at least 200 W/m2. Use the same source admission on the June selection period and all 2552 legacy July-August evaluation links. The June electrical scale, gamma, selected irradiance forecast and Swiss thermal model are fixed.",
+  "temperature": "For each comparison use the frozen ending-calibrated right-memory one-step temperature with a fresh measured origin Tmod, including the absolute center. Use the same origin Tmod and measured Gpoa in the origin-model response. Check legacy recursive controls separately without using them in selection.",
+  "candidate_formula": "At origin let M0 be the modeled DC power at measured G and T and let Y0 be the measured Pdc. At the ending label let M1 be the frozen modeled forecast. The additive family predicts M1 + weight*(Y0-M0). The relative-scale family predicts M1*(1+weight*(Y0/M0-1)). Require positive M0, floor all fitted forecasts at zero, and report clipping. Use point values in watts.",
+  "selection": "On June 21-30 choose family and weight minimizing summed absolute error for the selected irradiance forecast. Round each forecast and observation to the nearest milliwatt with ties to even before scoring. Prefer a smaller weight, then the earlier registered family. Save the selection card before computing July-August scores.",
+  "comparisons": "Use the same selected family and weight under four input views. Use selected irradiance and fresh temperature for the primary view. Also score origin irradiance, realized ending irradiance, and both realized ending irradiance and temperature. The last two are retrospective diagnostics. For each view compare absolute model, chosen correction, full additive and full relative corrections, and measured origin DC persistence.",
+  "primary": "Require the selected correction to reduce point DC MAE versus both the matched absolute center and measured origin DC persistence in each test month. Report metrics, paired daily signs, and failures. Report whether the best correction changes the relative benefit of better irradiance on the same cases.",
+  "limits": "Retrospective complete-case point forecasts at one installation. An origin discrepancy bundles sensor and model errors and does not identify physical conversion losses. Prospective release timing, other sites, AC energy and plant control remain outside the evidence."
+}

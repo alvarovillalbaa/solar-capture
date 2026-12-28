@@ -1,0 +1,52 @@
+{
+  "doi": "10.48726/6hayh-x0h25",
+  "paper_doi": "10.1038/s41597-025-04747-w",
+  "publication_version": "v1",
+  "rights": "CC BY 4.0",
+  "source_record": "https://data.taltech.ee/records/6hayh-x0h25",
+  "publisher_bundle": {
+    "name": "Dataset 2023.zip",
+    "bytes": 2584307371,
+    "md5": "fb5330177a302960737eeae22b333752",
+    "whole_bundle_downloaded": false
+  },
+  "data_members": [
+    {
+      "member": "Processed/1.PV (L1) [Missing Datapoint]/06_2023_PV.csv",
+      "bytes": 16780288,
+      "publisher_crc32": 185338687,
+      "sha256": "366384917c19ff3b4086eef79640c804b203d93ef1a08d82f84a3d1f64643abd",
+      "url": "https://data.taltech.ee/api/records/6hayh-x0h25/files/Dataset%202023.zip/container/Processed/1.PV%20(L1)%20%5BMissing%20Datapoint%5D/06_2023_PV.csv"
+    },
+    {
+      "member": "Processed/1.PV (L1) [Missing Datapoint]/07_2023_PV.csv",
+      "bytes": 17335860,
+      "publisher_crc32": 2217569610,
+      "sha256": "ac1d6d63ce9375af0b89839c8b377f0166eaed6e7f6b41a50e8171e28051f831",
+      "url": "https://data.taltech.ee/api/records/6hayh-x0h25/files/Dataset%202023.zip/container/Processed/1.PV%20(L1)%20%5BMissing%20Datapoint%5D/07_2023_PV.csv"
+    },
+    {
+      "member": "Processed/1.PV (L1) [Missing Datapoint]/08_2023_PV.csv",
+      "bytes": 17265413,
+      "publisher_crc32": 3297945452,
+      "sha256": "781b1569068f519741fe90072e1ebe53a55c2f5d08c4d8c1f820209b6c5655db",
+      "url": "https://data.taltech.ee/api/records/6hayh-x0h25/files/Dataset%202023.zip/container/Processed/1.PV%20(L1)%20%5BMissing%20Datapoint%5D/08_2023_PV.csv"
+    }
+  ],
+  "read_only_author_method_members": [
+    {
+      "member": "Scripts/SC1_PV_auto_sort.py",
+      "bytes": 2033,
+      "publisher_crc32": 2041477618,
+      "sha256": "3f0e447d78a10a0984e7d90b7a8f5dd58480a8050a91de4a64d4a5a4818de165",
+      "url": "https://data.taltech.ee/api/records/6hayh-x0h25/files/Dataset%202023.zip/container/Scripts/SC1_PV_auto_sort.py"
+    },
+    {
+      "member": "Scripts/SC5_Final_data_gen.py",
+      "bytes": 3771,
+      "publisher_crc32": 1795697881,
+      "sha256": "b2ccd5cfc24d9ad42c65b2c3fff5220cba014cea833f8a9545fea778006e95f7",
+      "url": "https://data.taltech.ee/api/records/6hayh-x0h25/files/Dataset%202023.zip/container/Scripts/SC5_Final_data_gen.py"
+    }
+  ]
+}

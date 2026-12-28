@@ -1,0 +1,21 @@
+{
+  "before_first_complete_matrix": true,
+  "files_sha256": {
+    "README.md": "8be9e0e20780340e43568a30348b734f2c9365ddc6f03e6fb5a5989e62b1bd51",
+    "blend_audit.py": "3f1e6aa9990bb20870dd9b91d40b99d34fd53ed15a84f408f5071bf42ee8f6ed",
+    "blend_source.py": "cefc5b85ac9f12d302320f4f309cdbc6b5abe17443af79c5717e997692583918",
+    "frontier.py": "d8a133d1d666a293e0157629f79bb80df051e08d9962bd0b1536e0ab40859022",
+    "protocol.json": "e326abddbcf2b3b3424b23e001eddd43204b1e956d589cea0fbf52589bfd044f",
+    "run.py": "7a8b822e61d657b6929a67e3d668efb9ab9c9e5927d7d1d5f0d5c466fd69c9d9",
+    "tests/test_blend.py": "884b2eebeb11ee08b43ea561b66500156572ab5f9028fc5af6c00a8ad3d9f2ac"
+  },
+  "recorded_at": "2026-11-25T01:25:18.639306+00:00",
+  "source_and_parent_exposed": true,
+  "source_files_sha256": {
+    "successors/pv-memory-transfer-v1/freeze.json": "ab7a53c171f9e70e09b03a35454a413b793c8942b2ae856e4d04a69a8be69d6b",
+    "successors/pv-memory-transfer-v1/protocol.json": "ee17fc6939a972573c6cc1d6c414805971cfb901052a460017057cbb064c0801",
+    "successors/pv-memory-transfer-v1/results/audit.json": "076ae4c1845d440054d1fbfff9b28f649b11453b028917fde34711b2ed7674c0",
+    "successors/pv-memory-transfer-v1/results/study.json": "e98aea21a94af5b51720e6bb3d1124d224b419118895a25e83aac600570fcd19"
+  },
+  "version": "en01/pv-blend-frontier/1.0.0"
+}

@@ -1,0 +1,779 @@
+{
+  "bound_file_bytes": 10659003,
+  "bound_file_count": 291,
+  "bound_file_map_excludes_this_receipt_itself": true,
+  "checks": {
+    "AST_files": 9,
+    "CSV_cells_matched": 5376,
+    "CSV_rows_matched": 576,
+    "all24_head_tree_branch_remotes_unchanged": 24,
+    "findings_table_rows_matched": 8,
+    "frozen_new_files_sha256_bytes_mtime_preserved": 12,
+    "git_diff_checks": [
+      {
+        "repository": "research-contracts",
+        "returncode": 0
+      },
+      {
+        "repository": "decision-runtime",
+        "returncode": 0
+      },
+      {
+        "repository": "solar-capture",
+        "returncode": 0
+      },
+      {
+        "repository": "storage-density",
+        "returncode": 0
+      },
+      {
+        "repository": "energy-orchestration",
+        "returncode": 0
+      },
+      {
+        "repository": "thermal-efficiency",
+        "returncode": 0
+      },
+      {
+        "repository": "demand-flexibility",
+        "returncode": 0
+      },
+      {
+        "repository": "sensing-aircraft",
+        "returncode": 0
+      },
+      {
+        "repository": "civilian-air-taxi",
+        "returncode": 0
+      },
+      {
+        "repository": "propulsion-architectures",
+        "returncode": 0
+      },
+      {
+        "repository": "drone-coordination",
+        "returncode": 0
+      },
+      {
+        "repository": "propulsion-durability",
+        "returncode": 0
+      },
+      {
+        "repository": "coupled-flight-validation",
+        "returncode": 0
+      },
+      {
+        "repository": "reflight-inspection",
+        "returncode": 0
+      },
+      {
+        "repository": "propellant-management",
+        "returncode": 0
+      },
+      {
+        "repository": "evaluation-lab",
+        "returncode": 0
+      },
+      {
+        "repository": "factuality-uncertainty",
+        "returncode": 0
+      },
+      {
+        "repository": "data-feedback",
+        "returncode": 0
+      },
+      {
+        "repository": "objectives-oversight",
+        "returncode": 0
+      },
+      {
+        "repository": "context-memory",
+        "returncode": 0
+      },
+      {
+        "repository": "photonic-agents",
+        "returncode": 0
+      },
+      {
+        "repository": "nanochat",
+        "returncode": 0
+      },
+      {
+        "repository": "low-level-code-exploration",
+        "returncode": 0
+      },
+      {
+        "repository": "distilroberta-finetuned-financial-news-sentiment-analysis",
+        "returncode": 0
+      }
+    ],
+    "largest_example_temperature_display_outward": true,
+    "local_markdown_targets_checked": 174,
+    "new_evidence_bytes_before_final_receipts": 1530838,
+    "new_source_tree_or_proof_archive_copies": 0,
+    "non_owner_statuses_unchanged": 23,
+    "owner_non_navigation_sha256_bytes_mtime_preserved": 251,
+    "prior_navigation_binding_exclusions": [
+      "README.md",
+      "research-workspace.json",
+      "solar-capture/README.md"
+    ],
+    "prior_raw_bindings_reopened": 6529,
+    "prior_raw_bindings_unchanged": 6526,
+    "registry_evidence_targets_checked": 393,
+    "root_test_stderr": "..................\n----------------------------------------------------------------------\nRan 18 tests in 1.389s\n\nOK\n",
+    "root_unit_tests": 18,
+    "status": "PASS",
+    "strict_JSON_files": 28
+  },
+  "commits_branches_publication_or_infrastructure": false,
+  "complete_report_tamper_refusals": 12,
+  "continuous_minimum_is_conditional_on_declared_equations_and_checked_hypotheses": true,
+  "current_goal_complete": false,
+  "current_goal_turn_classification": "PROGRESS",
+  "development_controls_per_runtime": 26,
+  "exact_phase_replays": 4,
+  "files_sha256": {
+    ".gitignore": "91ef4b33c5665f51e9763ef4926d12b0d654665e420babb4ea14c183e38c60b5",
+    "AGENTS.md": "2242c78d0edf7ae0f154b6cd322ac24c485001645345c9cac3285349b0996dc5",
+    "README.md": "ee7d1d6e4060c94a1a03198d3f914e76f1c8a31ab75632785f495ecefc6ea19d",
+    "configs/designs.json": "a88d103352f2b881f08156957dc58e4a9c2a16ab12ab33142accee7749ce1629",
+    "data/manifests/weather.json": "3041b7b65674561fa515670b34b0c5a5c3cffad582a6d5fac614a490f3bc02ac",
+    "docs/references/acceptance.md": "55fb8e6737d1547348f5c1ec994ea3dead95afafb8aec8b5770380f688e3199b",
+    "docs/references/model.md": "8d0c7754e4f6c6d512301dc07af2bb3c184bb01c6723c3497ff46428f3463751",
+    "docs/references/pilot.md": "dab72f20e4119eec06ac8a98602940010bb479602f4f9ae625ed9a01d2cc4005",
+    "docs/release-status.json": "1a12802142a2a54f39fb160733bcb13ac82587d1c0e3871132a6bd66403b2e86",
+    "docs/results/2026/10-31/completion-audit.json": "0441cc47e8d9ad5f29f18228e52c055f1d508d0aa97a30233280eddee0b41a0f",
+    "docs/results/2026/10-31/execution.md": "7376756980bedca8bcf5198c61ad72d018a116c4a29a10475743fba88b969454",
+    "docs/results/2026/10-31/initial-verification-failure.json": "f89138325ade91bd4d8fdec37f32d43de3b02910e1b86439313773606e9cc299",
+    "docs/results/2026/10-31/runtime.json": "ca97720e23c0b3748f60d8d46a1cdc435990a38538add3da1ba737dd344746da",
+    "docs/results/2026/10-31/source-export.json": "59d146ac988f895faffcf329868ba9f760b9d6cfeb9b26620aee3da9023ef64a",
+    "docs/results/2026/10-31/source-history.json": "fe37503ee92b32b3fc2db97a901181071d786d26af0e51f0689ac2193a5898b6",
+    "docs/results/2026/10-31/verification.json": "1c351cf443cedc16c0fd65d6b48225912ba379916433203e04535d4d13aedc50",
+    "docs/results/2026/11-16/measured-validation-v1-verification.json": "58d4fd7763c5f154109dcf79900bd81fd2b8a337d60c1969cdf432659fef2ab7",
+    "docs/results/2026/11-16/measured-validation-v1.0.1-verification.json": "9055d55ed7d26c71d34de31b69136a18542b6c027a0323b978ac04f8a3b80071",
+    "docs/results/2026/11-17/radiative-pv-development-events.json": "85b17a7269fadbd479d09e7c7d3db305019e8122f964d153b962c43c99dcf7b6",
+    "docs/results/2026/11-17/radiative-pv-event-baseline.json": "3a79952f89a289fb31c07e63fa877926c9d43a18511b871c18e5226d96d0b324",
+    "docs/results/2026/11-17/radiative-pv-event-implementation-scope.json": "dfe6ebd57d8246000fe11a1c2ad073578d9dd69641d84869071c3fe5547ef919",
+    "docs/results/2026/11-17/radiative-pv-event-input-equality-v1.0.1.json": "c2d95718edccc40c28afcbdd1ca8ee5a125cf7a38045b3bd7e38e283953e8de5",
+    "docs/results/2026/11-17/radiative-pv-event-input-equality.json": "002b69f3b16b806010162419d386bde4453f14efc74d64a1d6be6a11a319e6de",
+    "docs/results/2026/11-17/radiative-pv-native-baseline.json": "319b3918a2c7da87a78f8065e919ecb6d1822e81fe13f70c50f3e1a0a8261693",
+    "docs/results/2026/11-17/radiative-transient-pv-v1-findings.md": "3dc38d9d38f890553f611b35afb5a700727541468a208bdd8f6af7ebe8e83b13",
+    "docs/results/2026/11-17/radiative-transient-pv-v1-verification.json": "b896b438d277329ec2f0139d9bd52d62b7823743e163a1f9e7f15d70515d0186",
+    "docs/results/2026/11-17/radiative-transient-pv-v1.0.1-findings.md": "2e4410a9eb9c5ed188b5a8eb3d9f8e66238334cd04379c6ba5d7ef69f2929a6b",
+    "docs/results/2026/11-17/radiative-transient-pv-v1.0.1-verification.json": "4fad6ef61b2f394bd8abc863c38b10bb7f37b27669c7420a03f18ed900c28de7",
+    "docs/results/2026/11-18/check_two_node_pv.py": "411cd9b4ac88ffaf90a813e7e78e6585aa44487df50616778c353e23f20d0e47",
+    "docs/results/2026/11-18/two-node-pv-binding-count-addendum.json": "1765f3e10adb37c2d0823ec06dd2a8d7ce25ce9bb7cfeecab7c7d103878a840a",
+    "docs/results/2026/11-18/two-node-pv-contrasts.csv": "b1c77a9f670c49668e88e2d0dc6338d722780e6f1c0d30b1813232d46cbfa108",
+    "docs/results/2026/11-18/two-node-pv-development-first-checks.json": "d33fde6c8208c0f96a1a07183c3f0670a673745fb02d76751ea86ebb5751218b",
+    "docs/results/2026/11-18/two-node-pv-first-audit-command.json": "0b634a494e10b86b044d8419cad746c81e2f3eded4ad584966386f904a56d2de",
+    "docs/results/2026/11-18/two-node-pv-first-audit.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/results/2026/11-18/two-node-pv-first-audit.stdout.txt": "affc8a7eb0e5cf298e0a74c596e5c02b6c90569e5e37277332a8fc7277bc6718",
+    "docs/results/2026/11-18/two-node-pv-first-capture-command.json": "a252ce1d9c5811f9ee83e5abf14d6a4723b69b6dcc05c743fcfbece212c3a7d2",
+    "docs/results/2026/11-18/two-node-pv-first-capture.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/results/2026/11-18/two-node-pv-first-capture.stdout.txt": "cd3554f929ad420bbcf304dbdc4293c711079ec8e8e07111f99cb417c0bf2e4b",
+    "docs/results/2026/11-18/two-node-pv-fnd.json": "055fdb425bf98ea2426dd019b87e66ec8d15a1c3aa090264b2474318ca8a22aa",
+    "docs/results/2026/11-18/two-node-pv-native-checks.json": "2ecabcd70e461f297798c8596047eb1848d521d2645e3c4d88c1ad1ac22b8185",
+    "docs/results/2026/11-18/two-node-pv-native-fnd.json": "7b539b86d0d8daba3652ae062e06879c9ebc2a57f171d898753c8466d2c808d5",
+    "docs/results/2026/11-18/two-node-pv-numerical-summary.json": "cfc57f9e8a3738e868e186c0b4b292c01c3d1f21961f2a58f72a43690079d96f",
+    "docs/results/2026/11-18/two-node-pv-postcapture-checks.json": "ee66cba9f150121e3bd9207d63191731638f1a8e429eb524ae38974252287a5d",
+    "docs/results/2026/11-18/two-node-pv-prefreeze-setup-failure.json": "92b13dd122f442d6535e230d32cbd2da47439cd2ec3e99afa842b0a0b38aa514",
+    "docs/results/2026/11-18/two-node-pv-refusals.json": "b7b7fc66c25b4ed5c7582a53ea2ddd7a562297900ce43184e7c82683acd97764",
+    "docs/results/2026/11-18/two-node-pv-runs.csv": "9ca5dff9ef5d6625b38374ca3fb7e9d08612d736f8c12a1706e2c38f47e0c9a5",
+    "docs/results/2026/11-18/two-node-pv-static-preservation.json": "88dc8ef49fdeabe80d470735b16b8b555bb8aa6b379f39f3f17767d15c23b999",
+    "docs/results/2026/11-18/two-node-pv-v1-audit.artifact.json": "93e1afad173cb8bb2d96e3ddb0be5e0fb0aecb6f9580c55638c955d2140bd2ac",
+    "docs/results/2026/11-18/two-node-pv-v1-failure-diagnosis.json": "672d9e54abadb45d77f37b30d6010dda8939ca3bb91d2b8e47bde20dacb4d00e",
+    "docs/results/2026/11-18/two-node-pv-v1-negative-audit-replay-311-command.json": "728c6b95c8dcc4ce1b849e2ae02e826a7e2f9fc2dc85b0b72c15544472710292",
+    "docs/results/2026/11-18/two-node-pv-v1-negative-audit-replay-311.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/results/2026/11-18/two-node-pv-v1-negative-audit-replay-311.stdout.txt": "affc8a7eb0e5cf298e0a74c596e5c02b6c90569e5e37277332a8fc7277bc6718",
+    "docs/results/2026/11-18/two-node-pv-v1-negative-audit-replay-312-command.json": "ecac4c8346b29cd45eff5e35106e1a93ccdab0786a970a10aad9d56746da96f5",
+    "docs/results/2026/11-18/two-node-pv-v1-negative-audit-replay-312.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/results/2026/11-18/two-node-pv-v1-negative-audit-replay-312.stdout.txt": "affc8a7eb0e5cf298e0a74c596e5c02b6c90569e5e37277332a8fc7277bc6718",
+    "docs/results/2026/11-18/two-node-pv-v1-negative-replay-311-command.json": "315d2418e7a295c0f3cd58d684622a22c30b4aabdb316d9367329199bcd58b8e",
+    "docs/results/2026/11-18/two-node-pv-v1-negative-replay-311.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/results/2026/11-18/two-node-pv-v1-negative-replay-311.stdout.txt": "cd3554f929ad420bbcf304dbdc4293c711079ec8e8e07111f99cb417c0bf2e4b",
+    "docs/results/2026/11-18/two-node-pv-v1-negative-replay-312-command.json": "6b8728a8771e190db99c71505d3a2bc9ba517416780a6dbd18c90128f1688a9c",
+    "docs/results/2026/11-18/two-node-pv-v1-negative-replay-312.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/results/2026/11-18/two-node-pv-v1-negative-replay-312.stdout.txt": "cd3554f929ad420bbcf304dbdc4293c711079ec8e8e07111f99cb417c0bf2e4b",
+    "docs/results/2026/11-18/two-node-pv-v1-study.artifact.json": "8443a18f24c7db0831985fa1e2f6bde44069d204147a6e3493c7c730db78d451",
+    "docs/results/2026/11-18/two-node-pv-v1.0.1-audit.artifact.json": "bcbd7e6c4c3279fe593bc8039ddb32a1372a2c817a0f8f1e9e30c99aabda82d8",
+    "docs/results/2026/11-18/two-node-pv-v1.0.1-development-checks.json": "b2612644bd2b6fee7f7026c3d7edae6035d1e8b85656d8bf20b4e6a4abb8aee5",
+    "docs/results/2026/11-18/two-node-pv-v1.0.1-failure-diagnosis.json": "d4288445a8ce8e49b9cc8b4fc74f706db4019f38ef0785acdfd72c6fcb0a1916",
+    "docs/results/2026/11-18/two-node-pv-v1.0.1-first-audit-command.json": "3ce6b7461786e11ffc2cba14e75957a3464eb569d5c80efb52c3de43738da8bf",
+    "docs/results/2026/11-18/two-node-pv-v1.0.1-first-audit.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/results/2026/11-18/two-node-pv-v1.0.1-first-audit.stdout.txt": "efd9a078972e93300a51e7e2af1ffd85050642ce980485f44f5c50d577691ef8",
+    "docs/results/2026/11-18/two-node-pv-v1.0.1-first-capture-command.json": "4e7ac5b83e270a110f4d40e4e86c9b3c12f46c676ca563580956605089ba200b",
+    "docs/results/2026/11-18/two-node-pv-v1.0.1-first-capture.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/results/2026/11-18/two-node-pv-v1.0.1-first-capture.stdout.txt": "e4f587d86d41786bce820968a40f59309b21eadcb410e79c8e09a3d16ff12cc0",
+    "docs/results/2026/11-18/two-node-pv-v1.0.1-negative-audit-replay-311-command.json": "a8bea22fed56e71ed44788e5c0a29b130f0ebcfadd01491c4ec12650d40330f7",
+    "docs/results/2026/11-18/two-node-pv-v1.0.1-negative-audit-replay-311.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/results/2026/11-18/two-node-pv-v1.0.1-negative-audit-replay-311.stdout.txt": "efd9a078972e93300a51e7e2af1ffd85050642ce980485f44f5c50d577691ef8",
+    "docs/results/2026/11-18/two-node-pv-v1.0.1-negative-replay-311-command.json": "5f5823923e423ba0df191388ac467f0a5d321aaccf5b15f35e99b874b0254986",
+    "docs/results/2026/11-18/two-node-pv-v1.0.1-negative-replay-311.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/results/2026/11-18/two-node-pv-v1.0.1-negative-replay-311.stdout.txt": "e4f587d86d41786bce820968a40f59309b21eadcb410e79c8e09a3d16ff12cc0",
+    "docs/results/2026/11-18/two-node-pv-v1.0.1-study.artifact.json": "3bfa7896c54e3678bc898e742399a45c37cc9eb2aebd62f65ce93ca12cd6eca1",
+    "docs/results/2026/11-18/two-node-pv-v1.0.2-audit-replay-311-command.json": "2ad39cc2192848f3d19f03fad665d6a21ec88deb6577d06df79af7069c0a2f2b",
+    "docs/results/2026/11-18/two-node-pv-v1.0.2-audit-replay-311.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/results/2026/11-18/two-node-pv-v1.0.2-audit-replay-311.stdout.txt": "525c6fada85e26fe97eb05dc5e0720cd939a98df6a90cda792b74abc0fbcd777",
+    "docs/results/2026/11-18/two-node-pv-v1.0.2-audit-replay-312-command.json": "ee7954918adc7cae58de275d18c33c82113a1920d94ba88ca219542ec2718a5e",
+    "docs/results/2026/11-18/two-node-pv-v1.0.2-audit-replay-312.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/results/2026/11-18/two-node-pv-v1.0.2-audit-replay-312.stdout.txt": "525c6fada85e26fe97eb05dc5e0720cd939a98df6a90cda792b74abc0fbcd777",
+    "docs/results/2026/11-18/two-node-pv-v1.0.2-audit.artifact.json": "857de54a75cc672dfaf1aa02cbdd0e44d26b7a2a732f0775dab977f5e00c4641",
+    "docs/results/2026/11-18/two-node-pv-v1.0.2-development-checks.json": "f090929aaab3d64b27c1fdfbc507823a3906e1c44d3b2b93b46060b4db9e3b7c",
+    "docs/results/2026/11-18/two-node-pv-v1.0.2-findings.md": "9cd83a0d9cd460fb127775e8f7bde3b4e2c0e8966f4ca28c3d91f8588796d22b",
+    "docs/results/2026/11-18/two-node-pv-v1.0.2-first-audit-command.json": "b63e4d971c026cf350c2d9c42a3aa7a743772838fc704531450d82d5cd13b0c8",
+    "docs/results/2026/11-18/two-node-pv-v1.0.2-first-audit.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/results/2026/11-18/two-node-pv-v1.0.2-first-audit.stdout.txt": "525c6fada85e26fe97eb05dc5e0720cd939a98df6a90cda792b74abc0fbcd777",
+    "docs/results/2026/11-18/two-node-pv-v1.0.2-first-capture-command.json": "3da983a47ce121c1d05cbbc1b655b3034847287715c108f23220cb0fa07ef6cf",
+    "docs/results/2026/11-18/two-node-pv-v1.0.2-first-capture.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/results/2026/11-18/two-node-pv-v1.0.2-first-capture.stdout.txt": "dd3ffca3c7250faec24fd08b7db32944592611e4c0e14a6ac7b2cc209041be5b",
+    "docs/results/2026/11-18/two-node-pv-v1.0.2-replay-311-command.json": "9cb2de406031734031a17b45f3407fbb76539f75e99fe24647ffc579951d0fcc",
+    "docs/results/2026/11-18/two-node-pv-v1.0.2-replay-311.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/results/2026/11-18/two-node-pv-v1.0.2-replay-311.stdout.txt": "dd3ffca3c7250faec24fd08b7db32944592611e4c0e14a6ac7b2cc209041be5b",
+    "docs/results/2026/11-18/two-node-pv-v1.0.2-replay-312-command.json": "4f505a21cc65c4fc4eebfd3cc564c4c2918faa8cbcc815199f73b7e9e98d1f1f",
+    "docs/results/2026/11-18/two-node-pv-v1.0.2-replay-312.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/results/2026/11-18/two-node-pv-v1.0.2-replay-312.stdout.txt": "dd3ffca3c7250faec24fd08b7db32944592611e4c0e14a6ac7b2cc209041be5b",
+    "docs/results/2026/11-18/two-node-pv-v1.0.2-study.artifact.json": "2858ad9e8dbb9eee6cf7300d23c152abaa5403e4d0f302ea0460a4f42a082c61",
+    "docs/results/2026/11-18/two-node-pv-verification.json": "8918cab1a50779522393865ab4516e815a700d16df2680f3827d86c8b93ba2f0",
+    "docs/results/2026/11-19/analyze_cooling_allocation.py": "57c4a9e581daf57bc85d87c36df6d30ba7510b536874104c36b58e4a3c830b69",
+    "docs/results/2026/11-19/check_cooling_allocation.py": "94cafb74c80199dd23c02e0193e884e8a87e4a02f8ee5f61e4d5fba2763ffb18",
+    "docs/results/2026/11-19/cooling-allocation-analysis.artifact.json": "2cb3905180942063a416cebf70be0941715d2e5e9d6ba4ee93308a50e676552b",
+    "docs/results/2026/11-19/cooling-allocation-analysis.json": "57eaeaa218df1e7aa542b49c8566969791698d0281cd6cbe9373632b350f2a01",
+    "docs/results/2026/11-19/cooling-allocation-audit.artifact.json": "02ac8d4a32d3540438cf79e5910e1a60cf48349127a16b4fea6266ce0f678bcc",
+    "docs/results/2026/11-19/cooling-allocation-cases.csv": "1c74d26a4842ec34a9d92d82983d4b39b59c73462d6c29c48d8196c15292e486",
+    "docs/results/2026/11-19/cooling-allocation-control-binding-correction.json": "73be220caa31777d6ab2adbe7a95334279758e07db8c2bbc4f48261eaa776cd8",
+    "docs/results/2026/11-19/cooling-allocation-development-controls.json": "ffe7f1a482a8296604dc35f88562b01419f631fbdd61b370a59685f5da3fcaec",
+    "docs/results/2026/11-19/cooling-allocation-equilibria.csv": "492e13bd7cc3d5c9f815277876b3b7836ab165b844c75d381b54a935ee0977fb",
+    "docs/results/2026/11-19/cooling-allocation-findings.md": "b515c57c67c236397ffe86889e59680f858980c49b82893308c7461a54c61244",
+    "docs/results/2026/11-19/cooling-allocation-first-phases.json": "9142a928f2a913b36e3b3ff2b7e91c32063194debe83f0e962b03e3953edd72c",
+    "docs/results/2026/11-19/cooling-allocation-fnd.json": "e71f4912d38b868d094a7b134a5f8e577975de639d443a82b52994f885c01b0a",
+    "docs/results/2026/11-19/cooling-allocation-freeze.artifact.json": "23837d824f6f28f09ad204958f4c38ca60e777e0c42ac0cb04d13b8fe98a9129",
+    "docs/results/2026/11-19/cooling-allocation-frozen-snapshot.json": "2852a92309146ae9681b8b4fa07d682cbae044652bd1869448279c67bb59253e",
+    "docs/results/2026/11-19/cooling-allocation-native-baseline.json": "7f28b2939479e2437c003e5b4260b48bc781e30e95e87a6bc130e178cb1a4c27",
+    "docs/results/2026/11-19/cooling-allocation-native-integrity.json": "a082e8c88d6486a1b19a39ddabd3eeaea874c803bc6bd40d7aef985c7e59d316",
+    "docs/results/2026/11-19/cooling-allocation-negative-reports-v1.0.1.json": "8e62728db44544bee6684d36f748d9725f1239d46a531d33a97804b6690150b2",
+    "docs/results/2026/11-19/cooling-allocation-negative-reports.json": "2179031d7270a5a7c383362f5aa9e98da12abfc1d5906f4227a9a1456929b21a",
+    "docs/results/2026/11-19/cooling-allocation-readback-first-refusal.json": "2025845b88af8690bb3e28542ae3bf08eae6306e348c0f9701a342935a5adb12",
+    "docs/results/2026/11-19/cooling-allocation-replay-python311.json": "a268560198f3acb16c87ff17f6c5aafb61d1e4022bcb47e387ef5053421dd79f",
+    "docs/results/2026/11-19/cooling-allocation-replay-python312.json": "df463b12c8b8334f6f6a5ec261dda2edc85650e2e702a645eee5fbc54cb983c7",
+    "docs/results/2026/11-19/cooling-allocation-runtime-readbacks.json": "08f00e1b5e07cfeeb68b736dce21356afcde151ddd936d9590fcc935500c7201",
+    "docs/results/2026/11-19/cooling-allocation-source-binding.artifact.json": "58abfc89500640183d2ec9828200c6ff49da3112a74614c4b20d7b29d09a6407",
+    "docs/results/2026/11-19/cooling-allocation-storage-end.json": "d14407eecf5f2293271e38f929e47371ab98e0bcca85180417f39d708b0c6886",
+    "docs/results/2026/11-19/cooling-allocation-study.artifact.json": "af6842070745962c1564b56532f578cd17237a72cd91ffe1dbd614f2955351de",
+    "docs/sources/01-research-method.md": "4b81599ed7548e9200e8efd3319737c00a8a6ad8f9478b28cfb0787c1cd59d8e",
+    "docs/sources/02-interface-contracts.md": "0f63455ea2dc622dcb3ea37f90b3dc419acb79120f09c9a920577dc908d68499",
+    "docs/sources/03-execution-plan.md": "53847ec5dfab0ce285f18b45ec6d4ddf0dfa150ff4a448a9abf910d7a1d08945",
+    "docs/sources/EN-01-solar-capture.md": "5cdb5cff1e897d005913a30e69f56964b0a1253f1da96ca7c107e2dbc2b980cb",
+    "docs/sources/README.md": "449cf36de5eccfe96e079994665e43ebc728b819da1f7d2d588aa2ceb759ff4d",
+    "docs/sources/package-provenance.json": "9dd39dd09ec5d409c1c8770d55c48b29e13ccc521670e045a99e1978ed0aebd0",
+    "environment.json": "6bee51a1ed4e0eb9264b2ac9721bb661382ebc9cd2a3c09aa763da23bf6337cf",
+    "examples/design.json": "d89dda4b2419a594bfd49c0674bc1bc2788e6f5720e8fcff7cf3cc5f737eff95",
+    "examples/scenario.json": "e1d563edbe3637a2ee489684fe25bb44054ddc1160d91f05ae4321574142b912",
+    "examples/trace.json": "84ade5c3ff8be3655afab83dbedc40992333f5c5858ec2d2f0ad9ca2b326e6aa",
+    "protocols/freeze.json": "1f6c80751f293f97078aace790087df7a402fb9fbc5daea798fef7b331849d8a",
+    "protocols/study.json": "e0e981235934b08b656d986d99548c7855bc666fe0a665064e7c0e1e03c8f134",
+    "reports/comparison.csv": "7d8beb1138266cb2d462f40ce2a143fbca33f45ab913ee2e95370d99dafc0ef0",
+    "reports/sensitivity.svg": "887012ea7e9317e2d4eb041995b3d21cb7c2f6d4e5abfc943a150e3b5ad3430d",
+    "reports/thesis.md": "a3b912ba334736cc8811fdb5b1fec8c4411d73abc89e0a74309daa4d291aa842",
+    "results/contracts/baseline-result.json": "0903c71c3432951fbace99dca567ea87c5952e97533a168008e02b6028070134",
+    "results/contracts/dataset.json": "d4213acfdebb7d877c66017edfb1936f4123d19634e7fe2a006a68b8f039fbb1",
+    "results/contracts/experiment.json": "1509d3f3cddab454c7113ebdcec4c085335a28fa374e39ca4c66ee315f15ef70",
+    "results/contracts/study-artifact.json": "26c01e12f33c7b8cf2a695088cf954bb7f49972a09c169daed75162cbd9fb015",
+    "results/contracts/tilt15-opt0-cool0-result.json": "6188390c7c5df469e8d9ad89e711bef3c047be56db9cbb0bdf7b3af102dcdee0",
+    "results/contracts/tilt15-opt0-cool1-result.json": "56cf9e845c76509ccfb445fe1c700d7f2178761565fabd32d17e9b3e88f0b6ab",
+    "results/contracts/tilt15-opt1-cool0-result.json": "977923aa9c83c80b934ac08a093866fbd49341e6fc95ebbe701d6e86faf18fe6",
+    "results/contracts/tilt15-opt1-cool1-result.json": "d116b73c6530f5def443798396b7fb4f94a2a30e3288dc3c54988cb9a1795576",
+    "results/contracts/tilt30-opt0-cool1-result.json": "36511cb34256e47fbc5e23966e80493f690424fb23265159c5962b48c53f5eef",
+    "results/contracts/tilt30-opt1-cool0-result.json": "597505059924c8450471b5555caff0d90876934a6daa1054e967fd6dfd53c5e8",
+    "results/contracts/tilt30-opt1-cool1-result.json": "ad3407a8176297fd8263fc812bab2e1e7e7ac1e47fe055c91c5ead592b5a124b",
+    "results/contracts/tilt45-opt0-cool0-result.json": "3932cc56f40ae89aeb5f1c0ae15fad2c049a634c53c8385db5ba6cff1ba3be6c",
+    "results/contracts/tilt45-opt0-cool1-result.json": "295c575db697279fcb72bc41f4550b0a20acf9425c4634dffede0ef27ec9c1db",
+    "results/contracts/tilt45-opt1-cool0-result.json": "37658fe73cc04e47ac4ae0cb4d6ad3e3d9ec5f0706625c7583eb54f9627aac45",
+    "results/contracts/tilt45-opt1-cool1-result.json": "f64d02f4b60e68ee2cbc3a31676e561625b6a51f5f9660e36b627f452cb5635e",
+    "results/contracts/trace-artifact.json": "557d21c7e192d5853dc8603c134671aab54dd66a6fe41ddac97f259c9977ba3d",
+    "results/contracts/weather-artifact.json": "15eacc9a72297082e65b1a28a3601bc964d270b2ad365ef41f9173408fe04f4b",
+    "results/contracts/weather-index.json": "f813aeed77918007f0c9319f452ea4de3c91adc957359224a54fa179b4db155b",
+    "results/main/resources.json": "d5a77d6363269e677296057ce2504845084b6dca50d73652363560107ed56ed5",
+    "results/main/study.json": "3d013fa71b4d575acc896084db1916fc29ec74a5b8dedffc383aa397f829b384",
+    "results/pilot/resources.json": "c4c2f90de2cf3a8f7667871c765b6e03365c077705a3ca87074d00b0dc6afaf1",
+    "results/pilot/study.json": "743bb3dbd9276385390637f720cf12581aa60206c226360dbd09195e6906c470",
+    "scripts/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "scripts/check_source_export.py": "7a1089df25ef65e7e12fbf7231cf6ce6105a414ef1fd8c2a5f945e5f801f20be",
+    "scripts/export_contracts.py": "108d9ba321bfa1ba2ed2259532fb4c0496ab4a55490b4fc8001e0b2e563da91f",
+    "scripts/isolated.py": "46c1ba52137470f10d4e5221f5c65bfe9afc11b61512888c0f4c4296751efc0f",
+    "scripts/render_report.py": "0aa875705e5c072a171d1e17dc6b6ceae6aa92c0d4600b73c4e4b2b8e92ff23c",
+    "scripts/study.py": "bd4aeca572e2cee1d330b181b579975e47d463833e90b3741e5a987743028f69",
+    "scripts/verify.py": "53e20fb4703878c3a254f8bf9a29b328a183a4d428357fce69e3280caf6fd6b6",
+    "src/solar_capture/__init__.py": "61dbe26383a1ffdf8ed0d310e4c39aa489038414762b6ed11647c75b2756563e",
+    "src/solar_capture/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "src/solar_capture/cli.py": "e1108d308a10583c9af1e429e7a351d7554318a5a5e0ef97ac9becf88e00eaa7",
+    "src/solar_capture/comparison.py": "3bd0dc957e926522dcca88deb00bfad2cccf24148db5c78f38e0d751c75c23c1",
+    "src/solar_capture/fixtures.py": "ca1c167866cdbaf9a1d08ec09587f663f355746d14b182a9dad05009d7e649e4",
+    "src/solar_capture/model.py": "0424715e191fb96f4ee735e61175d084614fbad916dccd524c4b5d97e70de92d",
+    "successors/cooling-allocation-v1/README.md": "5834842caf9ab5fb5dc2d725c77609c79d1d68e72fa3f88374cfb8c20e876cda",
+    "successors/cooling-allocation-v1/audit.py": "6774f3db67eaeb8c7c4a34c0afe440a3e19f9a5ccd580606da5c5095c1cecc16",
+    "successors/cooling-allocation-v1/common.py": "bf1e182060a0257ffe641b50897b602d676f2b1593700ec4ea7970652261ea1a",
+    "successors/cooling-allocation-v1/freeze.json": "d969ce81f2b33a4194c971125f7d5ef8e9298b27ed7c8e29aeaea765d4b8415a",
+    "successors/cooling-allocation-v1/inputs.json": "726471869b89b4f00d31c3d9e8a83c715cee57626f2978f238dbc56f629a0196",
+    "successors/cooling-allocation-v1/kernel.py": "c3c050c3cdb4d5aef50fe44eec79ff99056410b1ce6607d3f7f81f5b33b8e1b9",
+    "successors/cooling-allocation-v1/protocol.json": "a24f81f06289c6feb4950232194b49fa2405265dc33018738444648fa4796750",
+    "successors/cooling-allocation-v1/reference.md": "b383825f22c7e33388407c6f257f7c9b41e18dd749e9295201ce40a539b64a57",
+    "successors/cooling-allocation-v1/results/audit.json": "5abeb2c5ce77d914b2ed0bb445886e50b7a08237cb4aac21036075b03b219d91",
+    "successors/cooling-allocation-v1/results/study.json": "ee6b333bb3468ad3c7a2cc4cbea4c0085df27d3e8d81b3b20bc15dd6b909532a",
+    "successors/cooling-allocation-v1/source-binding.json": "d0c39c2143f50277539575c7cbefe6b1d8e1d0a6444e3e65285167d56a595560",
+    "successors/cooling-allocation-v1/source-review.json": "648612d5267cd12eadc37276c8f498a8eab18d803ae0f029a545def8ed57734c",
+    "successors/cooling-allocation-v1/study.py": "48d0af54e252145dc986df68184beaeb3429870964d515006a0a653257cf9d37",
+    "successors/cooling-allocation-v1/tests/test_allocation.py": "d8a0a98c25fc1222e11a1a6711d2ec5571efeffed8837fcbe54598fd95b7b6d1",
+    "successors/measured-validation-v1/README.md": "829cda5aa3e15be659742d0fa28102088523a2fd6ed8503246005031ee13805c",
+    "successors/measured-validation-v1/assess.py": "21435da16b8ab2f811d95c6be6569d3ab21f76eb82091a79c6ca297aab43165d",
+    "successors/measured-validation-v1/examples/request.json": "ef6f143160163f888de70781e8160d56422165fd557b6ff34ff43175828cd9a9",
+    "successors/measured-validation-v1/fixtures.py": "517c617cf84f31640298a2020f1dd5e01f7e552f8c1403b0ec9058dbab013880",
+    "successors/measured-validation-v1/history/v1.0.0-manifest.json": "42b48d40c82f90730cd4c13f2150ebc9307205a301cd3dd429e876c51459f947",
+    "successors/measured-validation-v1/history/v1.0.0-source.tar.gz": "b722d24f58f9f8b0800536fc7dd7a1b5311a1a9e10a56c0ca7b4ba918ebf73c0",
+    "successors/measured-validation-v1/pv_validation.py": "4ff0ee40cfa59367a13ddc5718ec14ebcb9682a67a7e7df984472d356fae8b4c",
+    "successors/measured-validation-v1/results/example-v1.0.1.json": "7ad51c76cbef9758598c4c0c4237211ac502ce9a0c4418dd74498e538996a841",
+    "successors/measured-validation-v1/results/example.json": "99bbf099878fdbd920a228e3fd93835567140541c9e319c4bab400e60cdbd0e3",
+    "successors/measured-validation-v1/tests/test_validation.py": "f0c75e3b92b071be36cd2991294f9e543ccca1e2f53ff8086dda47bce59e97de",
+    "successors/radiative-transient-pv-v1.0.1/README.md": "98b3a5a54fccf1ef1e85b44637b7c24c7b9e9a983f346aaaa9d31103d38eb7b6",
+    "successors/radiative-transient-pv-v1.0.1/basecard.json": "17b25275970856989d08542f056fc62d3c206e870b5bc7ec5e149fc91a117eed",
+    "successors/radiative-transient-pv-v1.0.1/deviation.md": "5906839c7479c0a54869cac40340e7c3ee0b82235d1f7ffcf8098a01a6de98ae",
+    "successors/radiative-transient-pv-v1.0.1/freeze.json": "22254d9218a48e325966efafc32912f717ae1f5394d3b3ec77c38e3de7f5b340",
+    "successors/radiative-transient-pv-v1.0.1/independent_check.py": "adf1ff084fce020dc6f6da437663e643219f59833b53bf21dcb55bce3e1d1683",
+    "successors/radiative-transient-pv-v1.0.1/matrix.json": "48222399b54a065c2804b15f37fdb677b613e7d1ab815095037344d17995f598",
+    "successors/radiative-transient-pv-v1.0.1/protocol.json": "ab5a7f01dd46b452960d171cecc43b040f41fa58369bc90eef48c6730a577993",
+    "successors/radiative-transient-pv-v1.0.1/pv_thermal.py": "0a1fdfa1af2380b7dd3f824d8a462b46a897544522db099e7b15388cc3c4731b",
+    "successors/radiative-transient-pv-v1.0.1/reference.md": "eba915d7027c1c627965d02897062bec454c2deb76d18387abbebb37e8daddb7",
+    "successors/radiative-transient-pv-v1.0.1/results/contract-validation.json": "be94b8e9af56b0312adef1c37c78fefce43f8a1db8736eb8011457164941b43a",
+    "successors/radiative-transient-pv-v1.0.1/results/correction-comparison.json": "22f37e89a1ea410227e07aa50bea4abf2febf8857d4507e467e8c757c68fd849",
+    "successors/radiative-transient-pv-v1.0.1/results/independent.json": "000023e6a3b13af07943f81eeae5b1ac5dfc76d0b9c353fbe6043a0ddabc6c67",
+    "successors/radiative-transient-pv-v1.0.1/results/replay.json": "8fa2853296112f1599aaddb361be200b089b607e2a2612cbd3c0d1a89735513f",
+    "successors/radiative-transient-pv-v1.0.1/results/study.artifact.json": "1e1a7a74b194f5acf8d086eb6224df07570f4a548c36643f138a4e01fc78a139",
+    "successors/radiative-transient-pv-v1.0.1/results/study.json": "c0fa4965d69f9bc9001c7817dd36f618891c36955eb3f079a35c0c738ff2a1ea",
+    "successors/radiative-transient-pv-v1.0.1/study.py": "b2380bdb92b00a60502f95cc4ae35a31b9f844c0433946fc22921e5727df057f",
+    "successors/radiative-transient-pv-v1.0.1/tests/test_pv_thermal.py": "72b421076b787d262e3c50e8ccd27ee58942ee53f53d20e4737131679f280e2b",
+    "successors/radiative-transient-pv-v1/README.md": "11e49ba98d7b1098fcbb1d35b52722b4a2dbd7488cda93495245a203a5591d49",
+    "successors/radiative-transient-pv-v1/basecard.json": "17b25275970856989d08542f056fc62d3c206e870b5bc7ec5e149fc91a117eed",
+    "successors/radiative-transient-pv-v1/freeze.json": "b2d18e21b077ec87ded3588b68eeb3668c4567e47042a6748225344668bcf98f",
+    "successors/radiative-transient-pv-v1/independent_check.py": "e2547b005e4cb4ce3e7b861e34441baa9c75603f315231a5753b5f0c8d93a49e",
+    "successors/radiative-transient-pv-v1/matrix.json": "05a7d4b3bdc4684855ffbee87079b2550358bf5aba6c7780f94a6e32fbdcbd5e",
+    "successors/radiative-transient-pv-v1/protocol.json": "aec02aeb07e807772dc119df0786910f83a43dbceefbfc75e22e1f6d4a409364",
+    "successors/radiative-transient-pv-v1/pv_thermal.py": "992f1ab5d938d841bcb320fb3d60d630defdaca98d3d2e2c71d50c3c8bff1e85",
+    "successors/radiative-transient-pv-v1/reference.md": "00cbf34b4661597c01bff54aaaee08515708dab6338c17eb410ae4a19204679e",
+    "successors/radiative-transient-pv-v1/results/contract-validation.json": "9f607108d196664237b1f4f30716003c01bd78c8e925b20003638899f281a5a4",
+    "successors/radiative-transient-pv-v1/results/contrast-audit.json": "1146d8627197f89f1fd1681cb4bf56b15e7fa988ad9a593b7f2ff461ddd29d30",
+    "successors/radiative-transient-pv-v1/results/independent.json": "78c7358bb3d7afefa8e91ab7f3d02ef4ee2a1a8f7a4296e18bac68a883a0be3d",
+    "successors/radiative-transient-pv-v1/results/numeric-summary.json": "4c9b4cf9a92c9f4f573eeabe1b3e0081ae2b11b8de6873fa173e03500786df0d",
+    "successors/radiative-transient-pv-v1/results/refinement-failure.json": "bccbad8ef9798fc07b9a399af799eacbb0de9ab3f36c44c712e71936a02c9687",
+    "successors/radiative-transient-pv-v1/results/replay.json": "5e0f1e723cf9c1511ec5c1d72d20209d9a81329fbac4bb706afe807744c18c0f",
+    "successors/radiative-transient-pv-v1/results/study.artifact.json": "48f3b26a7f968a7f97d68f999a30193b895bcc7e33109e45b6ac4441b1500a4a",
+    "successors/radiative-transient-pv-v1/results/study.json": "8be5d7cd7344ae7d339fee4699698600a9a7d6646629ed44994d759413f202b9",
+    "successors/radiative-transient-pv-v1/study.py": "10755d9957eac68a774f5b79d7cf2b8e4091879ca2ba17c67c4867630657b2ea",
+    "successors/radiative-transient-pv-v1/tests/test_pv_thermal.py": "d377f99515b1f2e698b510637adfa6213e21e91bfca87ff9e652ebc5743b4d8c",
+    "successors/two-node-pv-v1.0.1/README.md": "50bad85bc4c40af321258bec322cc30c1f3aa1b29884fd3bb93b9b060a2aef23",
+    "successors/two-node-pv-v1.0.1/audit.py": "82ac40dadc10793f38292af9ab48091504dd92f776463b3b3b304e9e5f7f0f5e",
+    "successors/two-node-pv-v1.0.1/development.json": "4f8552c2ea2e2a2006fe53fea5692dad3b8a5a5035a050a31d21f315f7c00f5d",
+    "successors/two-node-pv-v1.0.1/deviation.json": "0ff1029e771b076372c649088458b19ab5030b89f07ce771d04ea7c8b93ab685",
+    "successors/two-node-pv-v1.0.1/freeze.json": "f4997cb222470b7d1497425b6d61fab245b452140f37c40b66af0c0d614aeddd",
+    "successors/two-node-pv-v1.0.1/model.py": "a5ca6be5172a1eb6a229e5bb10bbefa50716d4cc50fd61257d3dbd26c22ad05e",
+    "successors/two-node-pv-v1.0.1/protocol.json": "e87add0e39fa4ee5bdf018296caba4bc9779fd587b679c7d05f6b01aebfdd16b",
+    "successors/two-node-pv-v1.0.1/reference.md": "03fe38467df8fdfcb4448fcb5f541dd2e0b385f366e4607f2f7707de169da449",
+    "successors/two-node-pv-v1.0.1/reference.py": "56fe33c34373f02ed3ef49e5a7ac19837d40c7a45093965aa6979d988f57c1c1",
+    "successors/two-node-pv-v1.0.1/results/first-audit-attempt.json": "a85cc313650bc07a431dc5bd1b16c060aab629cf1daa49c1c1516abcb4b2761c",
+    "successors/two-node-pv-v1.0.1/results/first-capture-attempt.json": "5b59631975d5155a1204787acffb9a93c28360c5eedb29c086f9fc46c00b1bba",
+    "successors/two-node-pv-v1.0.1/results/independent.json": "bea5ce32e10be51648271504b05eb443ed591d70b31f311765ba5c3169408066",
+    "successors/two-node-pv-v1.0.1/results/study.json": "cc4d853506ad456c8b13dd6c43a25ff5d7bc34e8bcce6306f43833534af61253",
+    "successors/two-node-pv-v1.0.1/source-contract.json": "d290aecd565ce7e70a3766d213b4b01a339abbe0feb7e56da63cc419d1c49a03",
+    "successors/two-node-pv-v1.0.1/source-review.json": "8442c459f20554f1b2ecebf443a5e5d1d1d7225f3ba1f990eb748cdc3a0b9718",
+    "successors/two-node-pv-v1.0.1/study.py": "c02a57e249611b4f8d35f035dc3eedab23fa3af97caa36da4b948b040d19fcab",
+    "successors/two-node-pv-v1.0.1/tests/unit/test_two_node.py": "d32fb17701d1ee6b1b2f0f6a493c08148f3aca059663f692e30e1b46f95a399f",
+    "successors/two-node-pv-v1.0.1/upstream.py": "d0b584fbfc5e50700df7b12509bf4631bc43daf9407913853b0af455bb06ebd0",
+    "successors/two-node-pv-v1.0.2/README.md": "7edf0bb86eba2f4b610dea025a2ff72683180628a738cfce60628b43cf4c466a",
+    "successors/two-node-pv-v1.0.2/audit.py": "08d8740363eb55cc89b6c713f75b69e2b897456fa307a7393b7b4ee3832e4cc7",
+    "successors/two-node-pv-v1.0.2/development.json": "1a9e01165ee278456fb7862fdce1dc37dfe0c875ed245c27181e786fd023f6a5",
+    "successors/two-node-pv-v1.0.2/deviation.json": "d337f36eea8f89b55a874216065b0182245d46d373e5c4ad67cab3341a3ecdab",
+    "successors/two-node-pv-v1.0.2/freeze.json": "2eed62fa02b1c84f4f8e1b506805d610f70c1db14e21dc90286b4d13e56d9cce",
+    "successors/two-node-pv-v1.0.2/model.py": "37f67394f07cc4dca5210a6ad3a781e7ab410420ec5e127810e75c6c78029ea6",
+    "successors/two-node-pv-v1.0.2/protocol.json": "197be0e984f09d2ef1855598d4d54346939124b7b0f37bd58b2822b05355f1eb",
+    "successors/two-node-pv-v1.0.2/reference.md": "06ae1aefe951378de49c2463deebc1631f95df654abf3eab494405e1cba175d4",
+    "successors/two-node-pv-v1.0.2/reference.py": "2cedae9b0641e3ee0b54942cdf64cbd631461e40f83c337d3be358828ae0be27",
+    "successors/two-node-pv-v1.0.2/results/first-audit-attempt.json": "1408d0f49a006e4400cb71cb4da2d8fe32114d0788666ecf01731469f0ea3b74",
+    "successors/two-node-pv-v1.0.2/results/first-capture-attempt.json": "fe344c6c4a2b8f0844abb2fac61e874c535ffbf4cd3110839c6a9b239c8345c0",
+    "successors/two-node-pv-v1.0.2/results/independent.json": "10faab81abf4ab24a3ba18b69febc7761abb163c2e90bf4450003b068a1a5656",
+    "successors/two-node-pv-v1.0.2/results/study.json": "955f3439973c6b22ef52851e6c0b17cf0e3f8aff5afe5011b093688f104cf975",
+    "successors/two-node-pv-v1.0.2/source-contract.json": "4f733b0342e1452f1b44ae535f0179a25b30b1f2ab0ae7f47443183b64c12544",
+    "successors/two-node-pv-v1.0.2/source-review.json": "513a5b7f60b41c08608f89490fadb9d631c2af2bc538d7bbfd0f5fe383cf9248",
+    "successors/two-node-pv-v1.0.2/study.py": "8d66c9bfea1aaa4b5a20f0f141cf49a1db223760027bb9bda71b23c580124c05",
+    "successors/two-node-pv-v1.0.2/tests/unit/test_two_node.py": "3033927d6a122234b72d8383d1f632e9b0d9f9b556c7b7fe6379684b66d93b96",
+    "successors/two-node-pv-v1.0.2/upstream.py": "1c79290e33777b88e2959082ece91d61a244f62510f9fbbfd9255ee1c4bb424b",
+    "successors/two-node-pv-v1/README.md": "42f15339596ec7b7dda242aded9605cbea3e78ea125fb45a46634c26c2dcf2e5",
+    "successors/two-node-pv-v1/audit.py": "1df22e71a1971e2291fe7b2c2022161c18c70b5412fd2ed5b0db38073a65cd40",
+    "successors/two-node-pv-v1/development.json": "9e69661670de9e56876074f05a764fee5caacd0f3483de9dbf8d592f5b730210",
+    "successors/two-node-pv-v1/deviation.json": "c19748ad3dec2a04eee1880b604947a7cc2e20f60f3a68ece979bf6793146e82",
+    "successors/two-node-pv-v1/freeze.json": "a887c7b0c4a75dd007564cf8ffc011c2fc00509bf8a48761560863d9b455d62f",
+    "successors/two-node-pv-v1/model.py": "162738313bc4c1961b3155d1aaec5f362d64602f1bd4bec2cd16aabd7cbcfad5",
+    "successors/two-node-pv-v1/protocol.json": "70909065a8ddd5af8e25bd32455e5ebf5056335d0979886d8d4518a407288006",
+    "successors/two-node-pv-v1/reference.md": "dffc0e6a7b49aed62119fb4820d4e7baafa6b718c67b23d99b55007e98605494",
+    "successors/two-node-pv-v1/reference.py": "c1c5248b056ddbbe6bcb7a0d7e18f73ea761f260e9d117833b2d9aa71330471e",
+    "successors/two-node-pv-v1/results/first-audit-attempt.json": "96e0dbfe81dda82da7fcd47df119a934fd8b2f05ad41fbcc541e5bab259d0eb6",
+    "successors/two-node-pv-v1/results/first-capture-attempt.json": "f29a80c501ba27a49eab158b054857967a82c0cc921098bc532c3f03be1da9f3",
+    "successors/two-node-pv-v1/results/independent.json": "ecfe53d6336554ddfd79fcdd53c7495ee96926fa9f6c2759af65954f32300ac3",
+    "successors/two-node-pv-v1/results/study.json": "c46d46474d4464d6db949e2f1292bac090f1a5ec8742346f7e56e17fadaf19dd",
+    "successors/two-node-pv-v1/source-contract.json": "2af8abebdb5ae2eddc17bcdbf6ea7ae45439088bd88996b29081c1035b4d0314",
+    "successors/two-node-pv-v1/source-review.json": "26e89960acab621f9f578aed2c0974b7d9a1e6e66ae774e2cb861fc246c8b996",
+    "successors/two-node-pv-v1/study.py": "18d9766091a8150db851a5ff55a47236f736525272862730f9244784b49b6ec1",
+    "successors/two-node-pv-v1/tests/unit/test_two_node.py": "5a70d060ad2206b60624babe6434db69c9c5371080342a1b1b11af54d6ab6722",
+    "successors/two-node-pv-v1/upstream.py": "35557b640bd2ffa977fb66071145fe846e038fb6daa5a67a73ce9f2f2cf7031d",
+    "tests/unit/test_comparison.py": "4a0f8366777eba842284dc362738a6b1352478d78fe79489e29bc4017382a9b3",
+    "tests/unit/test_model.py": "6a93369ec318a3f820f4ecc0599df8679a19d606c30a6e93f5b9d38345094d19"
+  },
+  "first_postcapture_source_binding_readback_refusal_retained": true,
+  "formal_proof_assistant": false,
+  "goal_status": "active",
+  "hardware_experiment_or_operating_authority": "none",
+  "independent_audit": {
+    "counts": {
+      "DC_interval_certificates": 480,
+      "Decimal80_roots_inside_boxes": 480,
+      "continuous_endpoint_certificates": 96,
+      "domain_certificates": 96,
+      "night_all_splits_zero_DC": 12,
+      "quartic_box_certificates": 480
+    },
+    "formal_proof_assistant": false,
+    "freeze_sha256": "d969ce81f2b33a4194c971125f7d5ef8e9298b27ed7c8e29aeaea765d4b8415a",
+    "minimum_uniform_front_slope_margin_W_m2K": {
+      "$q": "3872255181466308715106958215610432965566576799440558259796083024174646053570959/3705346855594118253554271520278013051304639509300498049262642688253220148477952"
+    },
+    "operating_authority": "none",
+    "physical_validation": false,
+    "primary_physics_modules_imported": false,
+    "shared_written_equations": true,
+    "status": "PASS",
+    "study_sha256": "ee6b333bb3468ad3c7a2cc4cbea4c0085df27d3e8d81b3b20bc15dd6b909532a",
+    "temperature_endpoint_counts": {
+      "front": 48,
+      "rear": 48,
+      "unresolved": 0
+    },
+    "version": "en01/cooling-allocation/1.0.0"
+  },
+  "largest_DC_gain_example": {
+    "case": {
+      "G_W_m2": 1000,
+      "H_W_m2K": 30,
+      "K_W_m2K": 20,
+      "id": "G1000-S10-K020-H30",
+      "sky_below_air_K": 10
+    },
+    "domain": {
+      "DC_floor_factor_min": {
+        "$q": "178702833214061279/288230376151711744"
+      },
+      "DC_min_W_m2": {
+        "$q": "80480601307289831682972808413970375/649037107316853453566312041152512"
+      },
+      "absorbed_minus_DC_min_W_m2": {
+        "$q": "14432328668642666971495862500862526768824602486375/22835963083295358096932575511191922182123945984"
+      },
+      "faces": [
+        {
+          "hf_W_m2K": {
+            "$q": "0"
+          },
+          "high_high_W_m2": [
+            {
+              "$q": "-3958668403180242787202997756248551471640930002586477216047678160578902324399970836410967910375/130370302485407109521180524058200202307293977194619920040712988758680403184853549195737432064"
+            },
+            {
+              "$q": "-478382481111573343765732406392902900658837182807162563280864293535074375710460404928321964975525/130370302485407109521180524058200202307293977194619920040712988758680403184853549195737432064"
+            }
+          ],
+          "low_low_W_m2": [
+            {
+              "$q": "451221979109444585989623482315239492833910947691626185634896250252199627382495230061618543347681/521481209941628438084722096232800809229175908778479680162851955034721612739414196782949728256"
+            },
+            {
+              "$q": "1483343552403242688313516351907917835664631710904135548545799230628229690349630510700373535287461/521481209941628438084722096232800809229175908778479680162851955034721612739414196782949728256"
+            }
+          ]
+        },
+        {
+          "hf_W_m2K": {
+            "$q": "30"
+          },
+          "high_high_W_m2": [
+            {
+              "$q": "-375514030486590504922567491322119128047428765007253249332079696122818051401232586044262649292775/130370302485407109521180524058200202307293977194619920040712988758680403184853549195737432064"
+            },
+            {
+              "$q": "-106827119028163081630367912827032324083049347802495791164832275572835226633627789720470283593125/130370302485407109521180524058200202307293977194619920040712988758680403184853549195737432064"
+            }
+          ],
+          "low_low_W_m2": [
+            {
+              "$q": "1780999064460596658464042156414691129855727081715183213493427619530973828350878841471722533046241/521481209941628438084722096232800809229175908778479680162851955034721612739414196782949728256"
+            },
+            {
+              "$q": "153566467052090615839097677808466198642815576880578520687267861349455489381246899290269545588901/521481209941628438084722096232800809229175908778479680162851955034721612739414196782949728256"
+            }
+          ]
+        }
+      ],
+      "front_slope_minus_feedback_W_m2K": {
+        "$q": "3872255181466308715106958215610432965566576799440558259796083024174646053570959/3705346855594118253554271520278013051304639509300498049262642688253220148477952"
+      },
+      "rear_outward_radiation_at_air_W_m2": {
+        "$q": "449243073652141856533579940823842163652415470782814402891866388434644553227683585204020553125/130370302485407109521180524058200202307293977194619920040712988758680403184853549195737432064"
+      },
+      "rear_slope_W_m2K": {
+        "$q": "7324856427794575677726578063889790618509798088710709713579927191559182914381539/3705346855594118253554271520278013051304639509300498049262642688253220148477952"
+      }
+    },
+    "equilibria": [
+      {
+        "DC_W_m2": [
+          {
+            "$q": "976538633702940301193398680522123307945473839125/5708990770823839524233143877797980545530986496"
+          },
+          {
+            "$q": "976538633736968537885492529465762334266955567125/5708990770823839524233143877797980545530986496"
+          }
+        ],
+        "box": {
+          "front_K": [
+            {
+              "$q": "183802087097393/549755813888"
+            },
+            {
+              "$q": "183802087101489/549755813888"
+            }
+          ],
+          "rear_K": [
+            {
+              "$q": "342018387276397/1099511627776"
+            },
+            {
+              "$q": "342018387284589/1099511627776"
+            }
+          ]
+        },
+        "front_share": {
+          "$q": "0"
+        },
+        "status": "ENCLOSED"
+      },
+      {
+        "DC_W_m2": [
+          {
+            "$q": "1018329968795341202588054092462428980888312262125/5708990770823839524233143877797980545530986496"
+          },
+          {
+            "$q": "1018329968829369439280147941406068007209793990125/5708990770823839524233143877797980545530986496"
+          }
+        ],
+        "box": {
+          "front_K": [
+            {
+              "$q": "357543276235989/1099511627776"
+            },
+            {
+              "$q": "357543276244181/1099511627776"
+            }
+          ],
+          "rear_K": [
+            {
+              "$q": "340068975654935/1099511627776"
+            },
+            {
+              "$q": "340068975663127/1099511627776"
+            }
+          ]
+        },
+        "front_share": {
+          "$q": "1/4"
+        },
+        "status": "ENCLOSED"
+      },
+      {
+        "DC_W_m2": [
+          {
+            "$q": "1042320464626293412658846586166373356344854231125/5708990770823839524233143877797980545530986496"
+          },
+          {
+            "$q": "1042320464660321649350940435110012382666335959125/5708990770823839524233143877797980545530986496"
+          }
+        ],
+        "box": {
+          "front_K": [
+            {
+              "$q": "175883887224149/549755813888"
+            },
+            {
+              "$q": "175883887228245/549755813888"
+            }
+          ],
+          "rear_K": [
+            {
+              "$q": "339492777772339/1099511627776"
+            },
+            {
+              "$q": "339492777780531/1099511627776"
+            }
+          ]
+        },
+        "front_share": {
+          "$q": "1/2"
+        },
+        "status": "ENCLOSED"
+      },
+      {
+        "DC_W_m2": [
+          {
+            "$q": "1057053591768396151110658979777494235831878851125/5708990770823839524233143877797980545530986496"
+          },
+          {
+            "$q": "1057053591802424387802752828721133262153360579125/5708990770823839524233143877797980545530986496"
+          }
+        ],
+        "box": {
+          "front_K": [
+            {
+              "$q": "174110451553059/549755813888"
+            },
+            {
+              "$q": "174110451557155/549755813888"
+            }
+          ],
+          "rear_K": [
+            {
+              "$q": "339988358426315/1099511627776"
+            },
+            {
+              "$q": "339988358434507/1099511627776"
+            }
+          ]
+        },
+        "front_share": {
+          "$q": "3/4"
+        },
+        "status": "ENCLOSED"
+      },
+      {
+        "DC_W_m2": [
+          {
+            "$q": "1065706068225889483573154644941087608721695267125/5708990770823839524233143877797980545530986496"
+          },
+          {
+            "$q": "1065706068259917720265248493884726635043176995125/5708990770823839524233143877797980545530986496"
+          }
+        ],
+        "box": {
+          "front_K": [
+            {
+              "$q": "173068947584147/549755813888"
+            },
+            {
+              "$q": "173068947588243/549755813888"
+            }
+          ],
+          "rear_K": [
+            {
+              "$q": "85472503996021/274877906944"
+            },
+            {
+              "$q": "85472503998069/274877906944"
+            }
+          ]
+        },
+        "front_share": {
+          "$q": "1"
+        },
+        "status": "ENCLOSED"
+      }
+    ],
+    "optimum": {
+      "DC_maximizers": "front",
+      "balanced_minus_min_front_K": [
+        {
+          "$q": "1407469817953/274877906944"
+        },
+        {
+          "$q": "1407469822049/274877906944"
+        }
+      ],
+      "continuous_min_front_K": [
+        {
+          "$q": "173068947584147/549755813888"
+        },
+        {
+          "$q": "173068947588243/549755813888"
+        }
+      ],
+      "continuous_scope": "all hf in [0,H],conditional endpoint theorem",
+      "max_minus_balanced_DC_W_m2": [
+        {
+          "$q": "730800111423994819444194057221100814229978375/178405961588244985132285746181186892047843328"
+        },
+        {
+          "$q": "730800113550759612700059616198539959322586375/178405961588244985132285746181186892047843328"
+        }
+      ],
+      "temperature_minimizing_endpoint": "front"
+    }
+  },
+  "native_FND_envelopes": 17,
+  "native_linked_result_bundles": 12,
+  "native_unit_tests_per_runtime": 20,
+  "net_AC_annual_yield_or_hardware_feasibility_established": false,
+  "new_FND_envelopes": 5,
+  "new_FND_tamper_refusals": 15,
+  "new_measurements": 0,
+  "new_untouched_empirical_holdout": false,
+  "old_annual_trajectories_recomputed_this_turn": false,
+  "original_frozen_outcomes_and_negatives_preserved": true,
+  "physical_calibration": false,
+  "physical_parameter_confidence": false,
+  "physical_validation": false,
+  "postcapture_binding_correction_did_not_change_any_mutation_outcome": true,
+  "recorded_at": "2026-11-19T00:37:37.683923+00:00",
+  "recovered_laptop_data_merged": false,
+  "runtime_versions": {
+    "python311": "Python 3.11.16",
+    "python312": "Python 3.12.14"
+  },
+  "schema_version": "en01-cooling-allocation-verification/1.0.0",
+  "scientific_binding": {
+    "audit": "5abeb2c5ce77d914b2ed0bb445886e50b7a08237cb4aac21036075b03b219d91",
+    "freeze": "d969ce81f2b33a4194c971125f7d5ef8e9298b27ed7c8e29aeaea765d4b8415a",
+    "study": "ee6b333bb3468ad3c7a2cc4cbea4c0085df27d3e8d81b3b20bc15dd6b909532a"
+  },
+  "scientific_counts": {
+    "DC_interval_certificates": 480,
+    "Decimal80_roots_inside_boxes": 480,
+    "continuous_endpoint_certificates": 96,
+    "domain_certificates": 96,
+    "night_all_splits_zero_DC": 12,
+    "quartic_box_certificates": 480
+  },
+  "source_export_or_fresh_installation": "NOT_EXECUTED_storage_guard_failed",
+  "status": "PASS",
+  "storage_at_end": {
+    "override": false,
+    "returncode": 2,
+    "stderr": "",
+    "stdout": "Free: 15.0 GiB; required including reserve: 34.0 GiB\n"
+  },
+  "storage_at_start": {
+    "override": false,
+    "returncode": 2,
+    "stderr": "",
+    "stdout": "Free: 15.0 GiB; required including reserve: 34.0 GiB\n"
+  },
+  "temperature_endpoint_counts": {
+    "front": 48,
+    "rear": 48,
+    "unresolved": 0
+  },
+  "temporary_resources": "Small in-memory exact/Decimal systems and forged reports;two unit-test temporary JSON files removed by context managers. No environments,archives or source copies.",
+  "version": "en01/cooling-allocation/1.0.0"
+}

@@ -1,0 +1,30 @@
+{
+  "files": {
+    "deviation.md": {
+      "bytes": 1170,
+      "mtime_ns": "1795276197044788807",
+      "sha256": "55108c1d4094325a488cf101c534856edea30b29d63112eb69efa6a1f133188b"
+    },
+    "freeze.json": {
+      "bytes": 590,
+      "mtime_ns": "1795276200138457557",
+      "sha256": "f6f1ad5175e2a4e1c5bcaf46ce20617c5e466ffdfde3100ef4165eb2b4608cca"
+    },
+    "reader.py": {
+      "bytes": 3616,
+      "mtime_ns": "1795276196880421272",
+      "sha256": "05f21eeacd9ddca7a20af98fd46d460f6ddca5a3fd1c1535a610198c4d665ea7"
+    },
+    "source-binding.json": {
+      "bytes": 1268,
+      "mtime_ns": "1795276200133750244",
+      "sha256": "252ff55586648bf4461e5d68d05b1feae15dd0f2c3d8513c3f399acc6fe64e9e"
+    },
+    "tests/unit/test_reader.py": {
+      "bytes": 1358,
+      "mtime_ns": "1795276197323070118",
+      "sha256": "25d305876434abebf376d8ea702d7c0bbfc4516f19b95be3d4a11bcab0aefe42"
+    }
+  },
+  "freeze_sha256": "f6f1ad5175e2a4e1c5bcaf46ce20617c5e466ffdfde3100ef4165eb2b4608cca"
+}

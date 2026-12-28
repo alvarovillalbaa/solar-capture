@@ -1,0 +1,23 @@
+{
+  "primitive_binary64_literals": {
+    "absorptance": 0.9,
+    "efficiency": 0.2,
+    "gamma_per_K": -0.004,
+    "emissivity_front": 0.84,
+    "emissivity_back": 0.9,
+    "sigma_W_m2K4": 5.670374419e-8,
+    "reference_K": 298.15,
+    "air_K": 298.15,
+    "lower_K": 213.15,
+    "upper_K": 393.15,
+    "low_irradiance_factor": 0.008
+  },
+  "front_sky_view_exact": "4201915656573739/4503599627370496",
+  "irradiance_W_m2": [0, 25, 50, 100, 125, 200, 500, 1000],
+  "sky_below_air_K": [10, 30],
+  "internal_conductance_W_m2K": [20, 100, 500],
+  "combined_convection_W_m2K": [10, 30],
+  "front_convection_fractions_exact": ["0", "1/4", "1/2", "3/4", "1"],
+  "ground_temperature": "equal to air",
+  "primitive_semantics": "Convert each listed binary64 literal once to an exact rational, then perform exact real algebra. Products are not rounded binary64 intermediates. The fixed view factor is the source tilt30 binary64 (1+cos(tilt))/2 result, treated as exact. This equation study does not claim bitwise identity with old trajectory code."
+}

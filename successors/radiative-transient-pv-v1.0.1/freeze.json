@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-17T03:26:24.912607+00:00",
+  "files": {
+    "README.md": "98b3a5a54fccf1ef1e85b44637b7c24c7b9e9a983f346aaaa9d31103d38eb7b6",
+    "basecard.json": "17b25275970856989d08542f056fc62d3c206e870b5bc7ec5e149fc91a117eed",
+    "deviation.md": "5906839c7479c0a54869cac40340e7c3ee0b82235d1f7ffcf8098a01a6de98ae",
+    "independent_check.py": "adf1ff084fce020dc6f6da437663e643219f59833b53bf21dcb55bce3e1d1683",
+    "matrix.json": "48222399b54a065c2804b15f37fdb677b613e7d1ab815095037344d17995f598",
+    "protocol.json": "ab5a7f01dd46b452960d171cecc43b040f41fa58369bc90eef48c6730a577993",
+    "pv_thermal.py": "0a1fdfa1af2380b7dd3f824d8a462b46a897544522db099e7b15388cc3c4731b",
+    "reference.md": "eba915d7027c1c627965d02897062bec454c2deb76d18387abbebb37e8daddb7",
+    "study.py": "b2380bdb92b00a60502f95cc4ae35a31b9f844c0433946fc22921e5727df057f",
+    "tests/test_pv_thermal.py": "72b421076b787d262e3c50e8ccd27ee58942ee53f53d20e4737131679f280e2b"
+  },
+  "first_corrected_main_result_absent": true,
+  "method": "RK4 matched state/quadrature internal substeps at convection/electrical boundaries; original maximum outer steps; unchanged independent Heun0.25",
+  "physical_measurement_datasets": 0,
+  "physical_or_numerical_support_changes": false,
+  "prefreeze_checks": {
+    "authored_driver_checks_per_runtime": 8,
+    "core_event_authored_crossruntime_outputs": 8,
+    "core_units_per_runtime": 26,
+    "independent_adapter_energy_fields": 672,
+    "independent_adapter_temperature_fields": 104,
+    "independent_new_authored_adapter_arms": 8,
+    "independent_self_checks_per_runtime": 64
+  },
+  "registration": "After prior v1 outcomes and authored event-fixture development, before first corrected full-matrix capture. All conditions/outcomes are reused, not independent confirmation.",
+  "scheduled_cases": 32,
+  "scheduled_logical_arms": 128,
+  "scheduled_run_slots": 256,
+  "schema": "en01-radiative-transient-freeze/1.0.1",
+  "source_parent_first_result_sha256": "8be5d7cd7344ae7d339fee4699698600a9a7d6646629ed44994d759413f202b9",
+  "source_parent_freeze_sha256": "b2d18e21b077ec87ded3588b68eeb3668c4567e47042a6748225344668bcf98f",
+  "study_id": "EN01-radiative-transient-pv-v1.0.1"
+}

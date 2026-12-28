@@ -1,0 +1,12 @@
+# Historical CSV files have byte-bound CRLF digests.
+/docs/results/2026/11-18/two-node-pv-contrasts.csv -text
+/docs/results/2026/11-18/two-node-pv-runs.csv -text
+/docs/results/2026/11-19/separable-error-budgets.csv -text
+/docs/results/2026/11-19/separable-error-cycles.csv -text
+/docs/results/2026/11-19/separable-error-feasible-points.csv -text
+/docs/results/2026/11-19/separable-error-modules.csv -text
+/docs/results/2026/11-19/separable-error-rectangles.csv -text
+/docs/results/2026/11-20/joint-wind-budgets.csv -text
+/docs/results/2026/11-20/joint-wind-critical.csv -text
+/docs/results/2026/11-20/joint-wind-groups.csv -text
+/docs/results/2026/11-20/joint-wind-profiles.csv -text

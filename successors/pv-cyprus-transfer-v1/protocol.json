@@ -1,0 +1,25 @@
+{
+  "version": "en01/pv-cyprus-transfer/1.0.0",
+  "question": "Do the frozen Swiss five-minute thermal fits keep their ranking on a 15-minute record from a different PV installation?",
+  "registration": "Freeze after inspecting catalogue, headers and archive cadence, before screening measurements or evaluating errors. Swiss fits and their same-site results were already exposed. No Cyprus data enter calibration.",
+  "august_owner_receipt_sha256": "d2d76029f9dfc09297ea15f54f73e4a3661f46f41c13f5843c9001c4a4acc4c8",
+  "training_implementation_freeze_sha256": "ab7a53c171f9e70e09b03a35454a413b793c8942b2ae856e4d04a69a8be69d6b",
+  "start_label": "2015-06-01T00:00:00",
+  "end_label_exclusive": "2016-06-01T00:00:00",
+  "source_seconds": 900,
+  "fit_seconds": 300,
+  "fields": ["Gpoa", "WS", "Tamb", "Tmod"],
+  "screens": {
+    "Gpoa": [0, 2000],
+    "WS": [0, 60],
+    "Tamb": [-60, 65],
+    "Tmod": [-60, 120]
+  },
+  "clock_and_units": "Use the timezone-free labels literally. Channel semantics are an authored interpretation of the supplied fields: W/m2 plane-of-array radiation, m/s wind, degrees C ambient and module temperature. Neither timestamp-window semantics nor exact sensor position is documented by the Zenodo catalogue.",
+  "admission": "Score consecutive eligible 900 s rows within the same source-labeled day. Keep all invalid/missing/out-of-range and midnight counts. Start a new forecast segment after a gap, excluded row or day boundary. Future field values select retrospective eligible links and enter scoring only; no endpoint measurements enter predictors.",
+  "bridge": "Hold weather from each left label constant for three original updates. With scaled rise increment d, use rho_15=rho_5^3 and d_15=(1+rho_5+rho_5^2)*d; the steady case is invariant. Use only the original fitted July ordered rise envelopes, coefficients and caps. Include a diagnostic arm retaining the ending-calibrated memory at its original 5-minute coefficients on the 15-minute step.",
+  "controls": "Use segment-start persistence and a fixed Faiman estimate from left weather with U0=25 and U1=6.84. All recursive arms use the same first observed module temperature per segment. Run a separate one-step evaluation giving every arm the current module observation on each matched link.",
+  "primary": "On July–August links with left-label Gpoa >= 200 W/m2, compare the two recursively carried memory fits on pooled MAE and maximum error. Both must be strictly lower for the ending-calibrated model to transfer the earlier ranking. Keep bias, matched counts, one-step results, each month and the all-year population. Keep the number of above-support extension queries per arm.",
+  "limits": "Observations from two weather archives, separate modules, mounting and instruments, and different label cadences. Retrospective origin timing, held-input approximation and complete cases. Model comparison does not identify the cause of any transfer gap, cell temperature, useful electrical yield, or operating control.",
+  "tick_scale_per_K": 281474976710656
+}

@@ -1,0 +1,9 @@
+{
+  "study": "en01/pv-slew-losses/1.0.1",
+  "parent_freeze_sha256": "0729b41504ac172e2f8ae5625bd6df7c6d5d480b42a84ff3353268c146a65b23",
+  "parent_study_sha256": "ac2145e8cdadd248f6a50aabe53b234de06b3ff827c670f22c7cdabe83842aa0",
+  "parent_audit_sha256": "5b41218ecb15eed17432ff46f0a8cccd27e2ffc11aea82dcc031d64954b649c8",
+  "deviation": "The 1.0.0 summary treated coefficient equal to one as equivalent to full cap-only export. If the unbuffered and full local profiles have equal energy, this rule undercounts successful runs.",
+  "correction": "Classify full recovery by verified witness loss equal to zero. Check actual export energy independently from the coefficient and run totals. Carry all energy magnitudes, coefficients and exclusions forward without changes.",
+  "evidence_boundary": "This version corrects the summary on the same frozen proof. No new observations or independent confirmation runs."
+}

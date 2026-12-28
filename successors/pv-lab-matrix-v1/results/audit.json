@@ -1,0 +1,1 @@
+{"counts":{"all_thermal_links":3523,"matched_parent_links":3152,"matrix_excluded":989,"parent_excluded":371,"residuals":38934,"scored_links":2163},"freeze_sha256":"6b007c93563b64d33b0e23d946078f54e822ab42826d004ddb5edb3e9eedac0e","literal_matrix_cells":28,"recomputed_residuals":38934,"status":"PASS","verified_calendar_month":"2018-08"}

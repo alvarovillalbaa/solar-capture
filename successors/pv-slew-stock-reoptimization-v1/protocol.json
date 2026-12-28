@@ -1,0 +1,13 @@
+{
+  "study": "en01/pv-slew-stock-reoptimization/1.0.0",
+  "parent_receipt_sha256": "f562841777ecad7539e3a3b9fc12cd70aef2426536a201b51572a366e603cb9b",
+  "target_shortfall_Wh_per_run": "0.001",
+  "proposal_rounding_reserve_Wh_per_run": "0.0001",
+  "capacity_bracket_goal_Wh": "0.02",
+  "dual_integer_scale": 1000000000,
+  "export_integer_scale_per_mW": 1000,
+  "candidate_rounds": 4,
+  "solver_time_limit_s": 45,
+  "proposal_solver": {"scipy": "1.18.1", "numpy": "2.5.3", "method": "highs-ipm"},
+  "scope": "One common opening and capacity at the inherited symmetric converter rating. Keep all frozen runs, PV, export limits, efficiencies and a 1 mWh per-run energy floor."
+}

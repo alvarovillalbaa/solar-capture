@@ -1,0 +1,92 @@
+{
+  "files": {
+    "README.md": {
+      "bytes": 1717,
+      "mtime_ns": "1795061826497897530",
+      "sha256": "f15018ce4304c9ceac7a56d7d1852afeb80cf8219c5525a6a039d12068154318"
+    },
+    "bridge.py": {
+      "bytes": 1618,
+      "mtime_ns": "1795061728013067556",
+      "sha256": "ee4bb72c3fe4c6977c7fddd716bcd136bf2397fb67f637e6b2df69d59ca76543"
+    },
+    "common.py": {
+      "bytes": 1129,
+      "mtime_ns": "1795061727925883396",
+      "sha256": "3f7b8c352ae61159e4fc7588ad0b300a09a282ebd4ffbb500b761bf233ed1c83"
+    },
+    "deviation.json": {
+      "bytes": 2080,
+      "mtime_ns": "1795061727954651598",
+      "sha256": "86ee6b9283c060d88a58e6244576854f46adc1e294a6b167e33f39ba6633f2b4"
+    },
+    "freeze.json": {
+      "bytes": 2228,
+      "mtime_ns": "1795061883689846116",
+      "sha256": "0bc02705bde5e66421cb4123bda99919951917c2fb220fb09ef02968c3e36113"
+    },
+    "independent.py": {
+      "bytes": 6725,
+      "mtime_ns": "1795061826467422219",
+      "sha256": "34069890bcaea827262a1bd86470a6cf3b13ecc56cf6420cbbfda130292e7334"
+    },
+    "protocol.json": {
+      "bytes": 2908,
+      "mtime_ns": "1795061727983204129",
+      "sha256": "b64663cb47871ff2befbc152a343947ea3981c9e620164f0df5e7e7e349480a9"
+    },
+    "study.py": {
+      "bytes": 3573,
+      "mtime_ns": "1795061728070723586",
+      "sha256": "0b91dfe91160b8f845618128f441ecf6233bd40068ac5a567161ab21171d20cd"
+    },
+    "tests/test_projection.py": {
+      "bytes": 3405,
+      "mtime_ns": "1795061826584027757",
+      "sha256": "25055e6055d2339f6a384704bca661028f31a6d0b71a8f2a7f4f58bcae5fabcb"
+    },
+    "transfer.py": {
+      "bytes": 4459,
+      "mtime_ns": "1795061728041831757",
+      "sha256": "dc8fee5d09fed715b9e6015e424f7a7f488257cf2216e619bec6ebfa92c71e0b"
+    }
+  },
+  "freeze_sha256": "0bc02705bde5e66421cb4123bda99919951917c2fb220fb09ef02968c3e36113",
+  "parent_files": {
+    "successors/pvgis-curl-transport-v1.0.1/freeze.json": {
+      "bytes": 477,
+      "mtime_ns": "1795061355025548016",
+      "sha256": "cca0c89ae9f1947317392a073ae03f599b982a76b4ac4f6efaa73d635918e14b"
+    },
+    "successors/pvgis-weather-intake-v1/freeze.json": {
+      "bytes": 1279,
+      "mtime_ns": "1795061225751834314",
+      "sha256": "e5e7d6540e9fde6869bf650b04d2fd569bfbb30020bfb65b92194efd209a9e9a"
+    },
+    "successors/pvgis-weather-intake-v1/raw/athens.json": {
+      "bytes": 2913772,
+      "mtime_ns": "1795061533260234330",
+      "sha256": "4cf6bfb4ef9677792f9e2b2cbbc90fcbfaf7855b84fe51c6f450308fbd773dd1"
+    },
+    "successors/pvgis-weather-intake-v1/raw/hamburg.json": {
+      "bytes": 2895993,
+      "mtime_ns": "1795061484080561147",
+      "sha256": "728d1b9bbe77d6e7da1eefb5d0f76c9470b0e475e730b673a60995173d572c67"
+    },
+    "successors/pvgis-weather-intake-v1/raw/madrid.curl-failure-body": {
+      "bytes": 0,
+      "mtime_ns": "1795061441893607442",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "successors/pvgis-weather-intake-v1/results/acquisition.json": {
+      "bytes": 3682,
+      "mtime_ns": "1795061533399170238",
+      "sha256": "ffbee7d5e272f926bad76e0780a2817dff4b5b31c45525ef815e271a92885fd1"
+    },
+    "successors/pvgis-weather-intake-v1/results/study.json": {
+      "bytes": 1394,
+      "mtime_ns": "1795061533819195181",
+      "sha256": "224a63f0b91d81c32b0e57f122f8b755320fad87d180d5cae096c5eb8ac8bb61"
+    }
+  }
+}

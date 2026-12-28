@@ -1,0 +1,19 @@
+{
+  "study": "en01/pv-slew-losses/1.0.0",
+  "parent_receipt_sha256": "943ca41a896f68e7fedc528f8a77e94a57c1f4e1df56fc89b9468d49f0382cee",
+  "efficiency_reference": {
+    "path": "energy-orchestration/successors/pv-cyclic-resolution-v1/protocol.json",
+    "sha256": "6140edb3f9f46b795b5d9aa86f6899418701b737ae9a92ef613ebb8abc3ae36b",
+    "round_trip_efficiency": "81/100"
+  },
+  "source_case": "2100/420/10",
+  "run_count": 100,
+  "capacity_Wh": "11379/100",
+  "fixed_initial_stock_Wh": "57207/1000",
+  "efficiencies": ["81/100", "9/10", "19/20", "1"],
+  "grid": 65536,
+  "registration": "Successor registered after the lossless converter and stock studies and before the lossy replay.",
+  "primary": "At the inherited native converter power and rounded common capacity and reserve, test whether full cap-only export is possible with capped PV and with access to measured above-cap PV. Report exact feasible coefficient brackets on the inherited local-path family and universal loss lower bounds on every run.",
+  "audit": "Use literal timestamps, independent affine cone envelope and direct reflected prefix sums. Verify the disjoint-window lower witness and the two coefficient endpoints with backward required stock, then reconstruct exact closing charge, discharge, and curtailment.",
+  "scope": "No export above the cap-only energy target on a run, no grid purchases, simultaneous charge and discharge, standby loss, or cross-gap operations. Parameters and export schedules are retrospective sensitivity models."
+}

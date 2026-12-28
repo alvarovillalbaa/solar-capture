@@ -1,0 +1,15 @@
+{
+  "reviewed_at": "2026-11-19",
+  "publisher": "European Commission Joint Research Centre",
+  "acknowledgment": "Photovoltaic Geographic Information System (PVGIS) of the European Commission Joint Research Centre",
+  "main_source_url": "https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis_en",
+  "api_documentation_url": "https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis/using-pvgis-5/api-non-interactive-service_en",
+  "manual_url": "https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis/using-pvgis-5/pvgis-5-user-manual_en",
+  "field_documentation_url": "https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis/using-pvgis-5/pvgis-5-tools/hourly-radiation_en",
+  "usage_conditions_url": "https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis/general-information/usage-conditions-data-protection_en",
+  "inspected_scope": "Official API sections1and2.5,manual sections3and9.3,hourly output descriptions and current usage conditions. ERA5 coverage through2023,hourly means atHH:30 and UTC fields are documented. HEAD204only verifies function existence.",
+  "rights": {"status": "permission_confirmed", "redistribution": "allowed", "basis": "Publisher-specific PVGIS usage conditions permit free reuse without use restrictions and request source acknowledgment. Retain the publisher attribution and source links. No SPDX licence or public-domain status is inferred."},
+  "source_semantics": "PVGIS-ERA5 is a reanalysis-derived solar/weather resource,not a locally measured irradiance/module-output campaign. Geographic/year groups share source/model lineage and are not assumed independent statistical replicates.",
+  "new_primary_measurements": 0,
+  "empirical_PV_validation": false
+}

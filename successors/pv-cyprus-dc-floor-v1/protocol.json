@@ -1,0 +1,20 @@
+{
+  "version": "en01/pv-cyprus-dc-floor/1.0.0",
+  "question": "Does a July-calibrated causal lower DC forecast protect whole August days, and does scaling by the recent irradiance change yield higher lower bounds at comparable day coverage?",
+  "parent_receipt_sha256": "fc5960fbe4f1bf6f9a123f1f1a5dd6153a27dc73230c54651c182eb354aa6aa5",
+  "source_doi": "10.5281/zenodo.15779578",
+  "calibration_month": "2015-07",
+  "evaluation_month": "2015-08",
+  "coverage_target": "9/10",
+  "ramp_scale_W_m2": 100,
+  "centers": "Reproduce the frozen irradiance forecast tape and voltage-temperature point DC metrics. Use the June-trained clock profile, frozen selected irradiance weights, recursive ending-calibrated temperature and the June-fitted primary DC scale. Also score measured origin DC persistence. Exact inherited screened links and printed 15-minute source labels are retained.",
+  "arms": {
+    "profile_point": "Uniform scale with a quantile across July links.",
+    "profile_day": "Uniform scale with a quantile across July daily maxima.",
+    "profile_ramp_day": "Day maxima with scale 1 + abs(G at origin minus the previous same-day G) / 100. Use scale 1 when the exact previous screened label is missing. The denominator is in W/m2. No future measurement enters the scale.",
+    "measured_dc_day": "Uniform scale and July daily maxima, using measured origin DC as the center."
+  },
+  "method": "For each arm, calculate max(0, center minus observed ending DC) divided by its scale on each calibration link. For day calibration use each printed day's maximum over admitted links. Sort the registered scores and use one-based rank ceil((n+1)*0.9). Out-of-range rank gives the nonnegative trivial lower bound of 0 W. Otherwise subtract the quantile times the causal scale and floor at 0 W. Persist all July scores and ranks before August scoring. A day is covered if every admitted ending DC point is at least its respective lower forecast.",
+  "primary": "Against profile_day, require profile_ramp_day to cover at least 90 percent and at least as many August days and have a strictly higher mean lower forecast. Preserve issue and day coverage, worst and mean positive shortfall in W, mean lower bounds, paired-day outcomes and zero lower bounds. The linkwise fit and measured-origin DC are secondary controls. No tuning from August.",
+  "limits": "Retrospective calibration and evaluation on published complete cases from one installation, with June forecasts and earlier point scores already exposed. Day exchangeability is unverified, so the rank is a calibration rule and the August fraction is descriptive. Lower bounds cover scored point-label DC over the inherited support, without interpretation as delivered interval energy, AC service or operating authority."
+}

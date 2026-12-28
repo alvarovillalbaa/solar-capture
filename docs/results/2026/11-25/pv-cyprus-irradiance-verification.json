@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "version": "en01/pv-cyprus-irradiance/1.0.0",
+  "parent_receipt_sha256": "360a0e4024399098476514e1149466ac65a083ce43cfc8fbd1f8cbe408860b7e",
+  "source_doi": "10.5281/zenodo.15779578",
+  "primary_criterion_met": true,
+  "artifacts_sha256": {
+    "successors/pv-cyprus-irradiance-v1/freeze.json": "f5d94035c27555202055769a3b8f79707579931a6c879d2789e5cba9259f7681",
+    "successors/pv-cyprus-irradiance-v1/results/first-attempt.json": "cf7a2ceea65a6bb2669fd24ec9ca08a102d01d1b54a10b19a04a92cc755410fd",
+    "successors/pv-cyprus-irradiance-v1/results/study.json": "23578e27a6509e54947240351f6ef38f7f413281526671ec068ef0eaa03c3bc4",
+    "successors/pv-cyprus-irradiance-v1/audit.py": "be9bb0be2cf551bee8bf1f48cdcb31d246690fe606ec6366ef946050e5ce27c1",
+    "docs/results/2026/11-25/pv-cyprus-irradiance-findings.md": "9b0326783a86af34279423c1315f7d9c9f9552c10b6c740163d161cc5ee82360"
+  },
+  "checks": {
+    "independent_irradiance_reconstruction": {
+      "clock_bins": 96,
+      "exact_tape_irradiance_values": 12760,
+      "exact_tape_links": 2552,
+      "literal_rows": 35136,
+      "selection_candidate_predictions": 6285,
+      "status": "PASS"
+    },
+    "exact_parent_dc_metric_controls": 4,
+    "exact_parent_recursive_thermal_summaries": true,
+    "paired_dc_forecast_values": 25520,
+    "capture_python": "3.12.14",
+    "focused_unit_tests_per_python": 4,
+    "owner_unit_tests": 20,
+    "owner_core_replayed_rows": 254,
+    "owner_independent_annual_integrals": 18,
+    "owner_fnd01_envelopes": 17,
+    "owner_git_diff_check": "PASS",
+    "workspace_unit_tests": 18,
+    "isolated_source_replay": {
+      "python": "3.11.16",
+      "files": 70,
+      "bytes": 8676862,
+      "network_socket_and_dns_probes_denied_per_invocation": 2,
+      "byte_identical": true,
+      "rejected": [
+        "wrong freeze pin",
+        "repeat capture",
+        "changed source bytes"
+      ]
+    }
+  },
+  "verification_attempts": [
+    {
+      "check": "owner core verifier",
+      "first": "Default Python 3.12 reached the FND-01 package but lacked jsonschema.",
+      "resolved": "The existing Python environment with jsonschema replayed the native study and envelope validations."
+    },
+    {
+      "check": "changed source control",
+      "first": "The archive edit was rejected by the parent artifact check before reaching the later CSV-specific check expected by the harness.",
+      "resolved": "The corrected isolated verification asserted the earlier parent rejection. The frozen capture and study were reproduced byte for byte."
+    }
+  ],
+  "scope": "Same-site 15-minute retrospective complete-case point forecasts. Sensor timing, other sites and seasons, AC energy yield and fresh installation remain unverified."
+}

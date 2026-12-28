@@ -1,0 +1,25 @@
+{
+  "endpoint": "https://re.jrc.ec.europa.eu/api/v5_3/seriescalc",
+  "api_version": "5.3",
+  "common_query": {
+    "raddatabase": "PVGIS-ERA5",
+    "startyear": "2021",
+    "endyear": "2023",
+    "pvcalculation": "0",
+    "components": "1",
+    "usehorizon": "0",
+    "trackingtype": "0",
+    "angle": "0",
+    "aspect": "0",
+    "optimalinclination": "0",
+    "optimalangles": "0",
+    "outputformat": "json",
+    "browser": "0"
+  },
+  "sites": [
+    {"id": "madrid", "latitude_exact": "40.417", "longitude_exact": "-3.704"},
+    {"id": "hamburg", "latitude_exact": "53.551", "longitude_exact": "9.994"},
+    {"id": "athens", "latitude_exact": "37.984", "longitude_exact": "23.728"}
+  ],
+  "selection": "Three geographically separated declared locations and three complete calendar years,selected before any source response body. No climate-population sampling claim or independent-replicate assumption. All acquired data become exposed resource intake,not a protected empirical holdout."
+}

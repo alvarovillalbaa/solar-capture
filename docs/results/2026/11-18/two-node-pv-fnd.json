@@ -1,0 +1,73 @@
+{
+  "base_python311_FND_executed": false,
+  "envelopes": [
+    {
+      "path": "two-node-pv-v1-study.artifact.json",
+      "payload_numerical_status": "RETAINED_NUMERICAL_FAILURE",
+      "sha256": "8443a18f24c7db0831985fa1e2f6bde44069d204147a6e3493c7c730db78d451"
+    },
+    {
+      "path": "two-node-pv-v1-audit.artifact.json",
+      "payload_numerical_status": "RETAINED_NUMERICAL_FAILURE",
+      "sha256": "93e1afad173cb8bb2d96e3ddb0be5e0fb0aecb6f9580c55638c955d2140bd2ac"
+    },
+    {
+      "path": "two-node-pv-v1.0.1-study.artifact.json",
+      "payload_numerical_status": "RETAINED_NUMERICAL_FAILURE",
+      "sha256": "3bfa7896c54e3678bc898e742399a45c37cc9eb2aebd62f65ce93ca12cd6eca1"
+    },
+    {
+      "path": "two-node-pv-v1.0.1-audit.artifact.json",
+      "payload_numerical_status": "RETAINED_NUMERICAL_FAILURE",
+      "sha256": "bcbd7e6c4c3279fe593bc8039ddb32a1372a2c817a0f8f1e9e30c99aabda82d8"
+    },
+    {
+      "path": "two-node-pv-v1.0.2-study.artifact.json",
+      "payload_numerical_status": "PASS",
+      "sha256": "2858ad9e8dbb9eee6cf7300d23c152abaa5403e4d0f302ea0460a4f42a082c61"
+    },
+    {
+      "path": "two-node-pv-v1.0.2-audit.artifact.json",
+      "payload_numerical_status": "PASS",
+      "sha256": "857de54a75cc672dfaf1aa02cbdd0e44d26b7a2a732f0775dab977f5e00c4641"
+    }
+  ],
+  "physical_validation": false,
+  "runtime": "3.12.14 (main, Aug 12 2026, 13:57:54) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "status": "PASS",
+  "tamper_denials": [
+    {
+      "denied": true,
+      "errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "mutation": "payload_sha256"
+    },
+    {
+      "denied": true,
+      "errors": [
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload_path"
+        }
+      ],
+      "mutation": "payload_path"
+    },
+    {
+      "denied": true,
+      "errors": [
+        {
+          "code": "schema.const",
+          "message": "'0.1.0' was expected",
+          "path": "/schema_version"
+        }
+      ],
+      "mutation": "schema_version"
+    }
+  ]
+}

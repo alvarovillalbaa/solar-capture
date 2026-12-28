@@ -1,0 +1,125 @@
+{
+  "files": {
+    "README.md": {
+      "bytes": 1246,
+      "mtime_ns": "1795226465536219660",
+      "sha256": "4d6be71ee25b110382cd2d7db83756632c2cd34cce0756deebdd2bc20a78c116"
+    },
+    "acquisition-direct.json": {
+      "bytes": 1517,
+      "mtime_ns": "1795226048816596817",
+      "sha256": "07af51be38a3ac786fd7db4e78d5b312a654e4725bcc1dbc3d7fce245e44f65c"
+    },
+    "acquisition.json": {
+      "bytes": 2064,
+      "mtime_ns": "1795226013104493190",
+      "sha256": "0130b4cbc60d36c0d575c0b62aaef0ec8cb27529c672c4f4f5b0371b784745a7"
+    },
+    "annex-page164.png": {
+      "bytes": 346457,
+      "mtime_ns": "1795226172531826336",
+      "sha256": "c5d444f5a99eebffd43a8ebd83b377203a17287b76c4d4d16c3654f00d7100ea"
+    },
+    "annex-page165.png": {
+      "bytes": 120422,
+      "mtime_ns": "1795226160138368251",
+      "sha256": "4b98e48d99b4ae69b76fce54c140207664c716a59737cf30fd8b37fe682dbfc5"
+    },
+    "audit.py": {
+      "bytes": 8913,
+      "mtime_ns": "1795226465493622010",
+      "sha256": "260c31383db8b0f561e5fad9ee9997de86b1f4b285af89ea2ddea41434011c31"
+    },
+    "freeze.json": {
+      "bytes": 2321,
+      "mtime_ns": "1795226465825982098",
+      "sha256": "8ab813aae77b19d4331ccbd90958b9b23a8b365192a301127f607c1db407e91a"
+    },
+    "model.py": {
+      "bytes": 1667,
+      "mtime_ns": "1795226356233196748",
+      "sha256": "0b22a16f49109068b13225cf42b1d34d2a3bae73ea91bc866b96b9faf932aa8b"
+    },
+    "protocol.json": {
+      "bytes": 3366,
+      "mtime_ns": "1795226301905884415",
+      "sha256": "43e7d345c742636e95700f92e0dcb068e83f583d25e5782366fcb5919c14fdd8"
+    },
+    "raw/2018_07.csv": {
+      "bytes": 362872,
+      "mtime_ns": "1795226029811247392",
+      "sha256": "40d84aaea31995b619dcd86fdd2a42d5ae0c35e75b53fe4bad3cd5369f858a4b"
+    },
+    "raw/IEC61853_1-2.xlsx": {
+      "bytes": 17325,
+      "mtime_ns": "1795226028684284410",
+      "sha256": "22a6ae417ebda8738be107013aa0859fbda7f34d0e77ad9373a60d1a58c0780d"
+    },
+    "raw/climatic-rating-report.pdf": {
+      "bytes": 9335018,
+      "mtime_ns": "1795226148557762488",
+      "sha256": "21cf9b5a8e0c207dca3823756f87668b523de6343c42cf6709ac1168cd571c3e"
+    },
+    "raw/index.html": {
+      "bytes": 238243,
+      "mtime_ns": "1795225999303859462",
+      "sha256": "a7aa42fac70930eb53b93537991107b99bd662adab13c2d72f537da18617ba9a"
+    },
+    "reference.md": {
+      "bytes": 3104,
+      "mtime_ns": "1795226465515970328",
+      "sha256": "e983956e61f91ae18465a1685e833e661fac72132d1cdbd8d8815793fb0abe71"
+    },
+    "report-acquisition.json": {
+      "bytes": 569,
+      "mtime_ns": "1795226148597973785",
+      "sha256": "681c0d0ed8854d49ba3365a1e3d855981b42fc680abb2b503996527e9505807d"
+    },
+    "report-discovery.json": {
+      "bytes": 523,
+      "mtime_ns": "1795226092071125246",
+      "sha256": "3c7cb475475dad2d06cee74ffe3d23dce23c6cccd98bf3f4e2b731125a4d4da1"
+    },
+    "report-request.json": {
+      "bytes": 452,
+      "mtime_ns": "1795226131265201437",
+      "sha256": "cc93308d7aca98f546f656d76eaf6e7a3bddd1ce4b4e7358d35aed9b75744e8b"
+    },
+    "report-text.txt": {
+      "bytes": 472044,
+      "mtime_ns": "1795226149102278207",
+      "sha256": "c63ea4438f23ace8a36bdaa2fceaf9ad9e4626ce1b982fd92849009ca7c4b0b2"
+    },
+    "request-report.json": {
+      "bytes": 288,
+      "mtime_ns": "1795226081829484421",
+      "sha256": "a22ae050679c3dde21aee8f2eb6234e3c228565ee0f15d4b7dada1a5f99f6e91"
+    },
+    "requests-direct.json": {
+      "bytes": 556,
+      "mtime_ns": "1795226027552426006",
+      "sha256": "841a2fda916a29ec80913659f5d801d104c7e485259442b0a5640b9581acd03c"
+    },
+    "requests.json": {
+      "bytes": 666,
+      "mtime_ns": "1795225996226669872",
+      "sha256": "d9fcfd95951601450bfaa858f6a7bf6a0b2bf13760cbdc845ad3ae5d8897113f"
+    },
+    "source.py": {
+      "bytes": 3421,
+      "mtime_ns": "1795226301924934266",
+      "sha256": "ffcfd3df18ddb8739f85bd0a5714c0abd965fb6f3cb59dc7a8d7a0a21e654255"
+    },
+    "study.py": {
+      "bytes": 5193,
+      "mtime_ns": "1795226356252126908",
+      "sha256": "790cc87ac5ef6cc35634627b1ede041aaff6b485e6f66277a9b5ed9e51d74712"
+    },
+    "tests/test_models.py": {
+      "bytes": 2764,
+      "mtime_ns": "1795226356310190531",
+      "sha256": "c7fa499f17ada8ef11b16ebf93ae49a448bb37941c1e9d6e8815a1929a90f6a4"
+    }
+  },
+  "freeze_sha256": "8ab813aae77b19d4331ccbd90958b9b23a8b365192a301127f607c1db407e91a"
+}

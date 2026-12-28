@@ -1,0 +1,79 @@
+{
+  "study": "en01/pv-cyprus-irradiance-bias/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "42116c1fa76ab63a45825f5107e5b2f28c30e3abbe0cf927b722496bc61ae5c1",
+  "source": {
+    "dataset": "https://zenodo.org/records/15779578",
+    "licence": "CC BY 4.0",
+    "publisher_csv_sha256": "19db4546dfd20e2ce6e43ddefac42efff1be8ac8d0b85e8519e337223eb7493a",
+    "timing_owner_receipt_sha256": "e1700264540db397130745898aef215e5e44eea31b8a242d9b3f563df534fcf2",
+    "frozen_owner_inputs": 26,
+    "source_rows": 35136,
+    "august_discovery_episodes": 18,
+    "june_calendar_control_episodes": 30,
+    "control_support_refusals": 0
+  },
+  "primary": {
+    "fixed_printed_issue_time": "17:00:00",
+    "june_controls_feasible_with_zero_irradiance_adjustment": {"fixed": 30, "samplewise_coefficient": 30},
+    "august_episodes_feasible_with_20_W_m2_halfwidth": {"fixed": 0, "samplewise_coefficient": 0},
+    "august_free_samplewise_irradiance_halfwidth_W_m2_outward": {
+      "fixed": {
+        "smallest": [29.433321, 29.433322],
+        "median": [45.162623, 45.162624],
+        "largest": [64.770901, 64.770902]
+      },
+      "samplewise_coefficient": {
+        "smallest": [24.172262, 24.172263],
+        "median": [38.664743, 38.664744],
+        "largest": [58.556643, 58.556644]
+      }
+    },
+    "largest_halfwidth_issue_label": "2015-08-15T17:00:00",
+    "best_common_candidate_coverage_fields": ["august_discovery", "june_control"],
+    "best_common_candidate_coverage": {
+      "fixed": {"pulse_additive": [11, 12], "pulse_relative": [11, 1], "step_additive": [0, 30], "step_relative": [0, 30]},
+      "samplewise_coefficient": {"pulse_additive": [12, 29], "pulse_relative": [12, 3], "step_additive": [0, 30], "step_relative": [1, 30]}
+    },
+    "samplewise_coefficient_best_additive_pulse_W_m2_outward": [50.735745, 50.735746],
+    "samplewise_coefficient_individually_impossible_pulse_episodes": 6,
+    "of_those_pulse_episodes_with_17_15_to_17_30_obstruction": 5,
+    "all_august_episodes_admit_one_common_pulse_or_step": false
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "focused_tests_per_runtime": 5,
+    "independent_episode_model_intervals": 480,
+    "independent_sample_assignment_rows": 1848,
+    "exact_parent_zero_lag_controls": 36,
+    "native_unit_tests": 20,
+    "native_reference_python": "3.11.8",
+    "native_reference_retry_context": "The first command lacked the existing research-contracts source path. With that source path present, the verifier passed.",
+    "native_synthetic_replays": 254,
+    "native_independent_annual_integrals": 18,
+    "native_maximum_normalized_integration_error": 0.0,
+    "native_fnd01_envelopes": 17,
+    "native_cli_tables_figures_and_tamper": "PASS",
+    "native_gitless_source_export_bytes": 942080,
+    "native_gitless_source_network_denied": "PASS",
+    "study_gitless": {
+      "replay_python": "3.11.16",
+      "independent_audit_python": "3.12.14",
+      "files": 35,
+      "logical_bytes": 7747926,
+      "sha256_manifest_sha256": "159acd792095814c64222029642fc3c7335a58e13bc6ad499f2600448ff6fde0",
+      "source_and_staged_digests_agree": true,
+      "byte_identical_replay": true,
+      "denial_probes": ["socket creation", "DNS", "original checkout read", "file write", "directory creation"],
+      "tamper_refusals": ["wrong freeze pin", "wrong study pin", "changed publisher CSV", "changed first attempt", "false irradiance interval with recomputed study pin"]
+    },
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/pv-cyprus-irradiance-bias-v1/freeze.json": "42116c1fa76ab63a45825f5107e5b2f28c30e3abbe0cf927b722496bc61ae5c1",
+    "successors/pv-cyprus-irradiance-bias-v1/results/first-attempt.json": "380482a5373124358a9e129f982f21ed5de060082e2e32f7b1c4936f8e7a557a",
+    "successors/pv-cyprus-irradiance-bias-v1/results/study.json": "489d8c3d76d75005d09da312e81481c1464f2b2b581bf0bceb7eab055de8b442",
+    "docs/results/2026/11-27/pv-cyprus-irradiance-bias-findings.md": "8db2125368d3316df1765ede43e67a56f3f6fe1411a5c04a23fed0722a354a1f"
+  },
+  "scope": "Exact retrospective irradiance-bias sensitivity on a single installation's printed clock. Contemporaneous reference irradiance, calibrated instruments, archive aggregation semantics, independent aging or shading evidence, and physical attribution remain open."
+}

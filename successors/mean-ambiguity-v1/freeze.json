@@ -1,0 +1,19 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "dcdd3e1e063d27a708cc87525c7299c4cf367d64a5d1248e2f32a61fa2b58e89",
+    "audit.py": "64e8500455c896fa18d95859656d95af7334cf33723e5a839ce370b3fecd5c0f",
+    "mean_audit.py": "23f26aa4e810db461f8a2aaf1454b9e6afee970152aa5c9b448ece87e99b878d",
+    "mean_model.py": "8ba55a82a8da1be25e79fe34ca68873eaa44e1a49dcacd12ce7517072d35aae1",
+    "mean_records.py": "4de7af436780be3ea9b65372a2b7a8ea7abf6290d6429fe0fb4a8680925d6d69",
+    "mean_totals.py": "70cc52aec81aea1e9262f7299bdcac3b5320f61d4ea275ef0b8fe93255f32bd7",
+    "protocol.json": "fc06fdc3671b5aa82a37de226e9afe5fb6d3c3ea2a9baeb5e8502459dc3acebb",
+    "reference.md": "a7787c715df6df47273147aa024abd54ea36ea0298f5e13e03365b181a22d7b6",
+    "source-binding.json": "d9b01cca9cff502cea8392b2cdd5cc0fffb954a53c144fa82e05ad032ed29ad2",
+    "study.py": "99050525ad208df9d3e22a0d21f48327f8610972718b179745d7b0362ddae74c",
+    "tests/unit/test_mean.py": "5613245eae9d6f32ba78563334df894aea78eae205ccde7e5f6ff43a4c9c999d"
+  },
+  "recorded_at": "2026-11-20T01:29:10.710654+00:00",
+  "version": "en01/mean-ambiguity/1.0.0"
+}

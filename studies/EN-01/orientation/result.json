@@ -1,0 +1,2741 @@
+{
+  "annual_kWh_m2": {
+    "3/circumsolar": {
+      "athens-2021": {
+        "0": {
+          "glass": {
+            "absorbed": 1508.64455,
+            "clipped": 0.0238,
+            "incident": 1799.0679,
+            "net_ac": 297.88035
+          },
+          "selective": {
+            "absorbed": 1347.91931,
+            "clipped": 0.52985,
+            "incident": 1799.0679,
+            "net_ac": 322.3376
+          }
+        },
+        "15": {
+          "glass": {
+            "absorbed": 1674.21292,
+            "clipped": 0.4673,
+            "incident": 1975.62017,
+            "net_ac": 330.00201
+          },
+          "selective": {
+            "absorbed": 1486.409,
+            "clipped": 2.42293,
+            "incident": 1975.62017,
+            "net_ac": 353.67846
+          }
+        },
+        "30": {
+          "glass": {
+            "absorbed": 1738.44167,
+            "clipped": 0.91812,
+            "incident": 2042.74532,
+            "net_ac": 343.00244
+          },
+          "selective": {
+            "absorbed": 1539.20193,
+            "clipped": 3.42515,
+            "incident": 2042.74532,
+            "net_ac": 365.88391
+          }
+        },
+        "45": {
+          "glass": {
+            "absorbed": 1702.22004,
+            "clipped": 0.95827,
+            "incident": 1999.29282,
+            "net_ac": 337.19545
+          },
+          "selective": {
+            "absorbed": 1507.06256,
+            "clipped": 2.91801,
+            "incident": 1999.29282,
+            "net_ac": 360.08391
+          }
+        },
+        "60": {
+          "glass": {
+            "absorbed": 1562.22977,
+            "clipped": 0.57166,
+            "incident": 1849.36568,
+            "net_ac": 310.64662
+          },
+          "selective": {
+            "absorbed": 1389.67687,
+            "clipped": 1.92789,
+            "incident": 1849.36568,
+            "net_ac": 333.91615
+          }
+        },
+        "beam_reclassified": 0.62725
+      },
+      "athens-2022": {
+        "0": {
+          "glass": {
+            "absorbed": 1519.67199,
+            "clipped": 0.06901,
+            "incident": 1811.45412,
+            "net_ac": 301.11917
+          },
+          "selective": {
+            "absorbed": 1357.4041,
+            "clipped": 0.8217,
+            "incident": 1811.45412,
+            "net_ac": 325.35929
+          }
+        },
+        "15": {
+          "glass": {
+            "absorbed": 1688.96538,
+            "clipped": 0.70838,
+            "incident": 1991.99988,
+            "net_ac": 333.65173
+          },
+          "selective": {
+            "absorbed": 1499.01897,
+            "clipped": 3.13618,
+            "incident": 1991.99988,
+            "net_ac": 356.94027
+          }
+        },
+        "30": {
+          "glass": {
+            "absorbed": 1755.57245,
+            "clipped": 1.04428,
+            "incident": 2061.82348,
+            "net_ac": 347.01058
+          },
+          "selective": {
+            "absorbed": 1553.88955,
+            "clipped": 3.78035,
+            "incident": 2061.82348,
+            "net_ac": 369.78487
+          }
+        },
+        "45": {
+          "glass": {
+            "absorbed": 1720.26958,
+            "clipped": 0.82028,
+            "incident": 2019.50112,
+            "net_ac": 341.32775
+          },
+          "selective": {
+            "absorbed": 1522.57124,
+            "clipped": 2.92379,
+            "incident": 2019.50112,
+            "net_ac": 364.26803
+          }
+        },
+        "60": {
+          "glass": {
+            "absorbed": 1579.69949,
+            "clipped": 0.37094,
+            "incident": 1869.08684,
+            "net_ac": 314.42207
+          },
+          "selective": {
+            "absorbed": 1404.76235,
+            "clipped": 1.57098,
+            "incident": 1869.08684,
+            "net_ac": 338.07139
+          }
+        },
+        "beam_reclassified": 0.6183
+      },
+      "athens-2023": {
+        "0": {
+          "glass": {
+            "absorbed": 1487.16972,
+            "clipped": 0.00944,
+            "incident": 1775.20043,
+            "net_ac": 294.00707
+          },
+          "selective": {
+            "absorbed": 1329.53534,
+            "clipped": 0.33568,
+            "incident": 1775.20043,
+            "net_ac": 318.38591
+          }
+        },
+        "15": {
+          "glass": {
+            "absorbed": 1661.05903,
+            "clipped": 0.28436,
+            "incident": 1960.66722,
+            "net_ac": 327.86114
+          },
+          "selective": {
+            "absorbed": 1475.0087,
+            "clipped": 1.75846,
+            "incident": 1960.66722,
+            "net_ac": 351.83128
+          }
+        },
+        "30": {
+          "glass": {
+            "absorbed": 1734.41662,
+            "clipped": 0.65923,
+            "incident": 2037.71081,
+            "net_ac": 342.51029
+          },
+          "selective": {
+            "absorbed": 1535.55556,
+            "clipped": 2.5994,
+            "incident": 2037.71081,
+            "net_ac": 365.86241
+          }
+        },
+        "45": {
+          "glass": {
+            "absorbed": 1707.28307,
+            "clipped": 0.77662,
+            "incident": 2004.16811,
+            "net_ac": 338.01706
+          },
+          "selective": {
+            "absorbed": 1511.08128,
+            "clipped": 2.46818,
+            "incident": 2004.16811,
+            "net_ac": 361.19463
+          }
+        },
+        "60": {
+          "glass": {
+            "absorbed": 1576.05278,
+            "clipped": 0.38871,
+            "incident": 1863.49438,
+            "net_ac": 312.90497
+          },
+          "selective": {
+            "absorbed": 1400.97411,
+            "clipped": 1.61483,
+            "incident": 1863.49438,
+            "net_ac": 336.32885
+          }
+        },
+        "beam_reclassified": 0.64965
+      },
+      "hamburg-2021": {
+        "0": {
+          "glass": {
+            "absorbed": 842.17854,
+            "clipped": 0.0,
+            "incident": 1022.29416,
+            "net_ac": 169.02769
+          },
+          "selective": {
+            "absorbed": 760.86015,
+            "clipped": 0.0,
+            "incident": 1022.29416,
+            "net_ac": 185.03454
+          }
+        },
+        "15": {
+          "glass": {
+            "absorbed": 961.65412,
+            "clipped": 0.00489,
+            "incident": 1148.76666,
+            "net_ac": 194.35675
+          },
+          "selective": {
+            "absorbed": 860.28596,
+            "clipped": 0.21268,
+            "incident": 1148.76666,
+            "net_ac": 210.39555
+          }
+        },
+        "30": {
+          "glass": {
+            "absorbed": 1028.99214,
+            "clipped": 0.18127,
+            "incident": 1218.44605,
+            "net_ac": 208.21681
+          },
+          "selective": {
+            "absorbed": 915.71728,
+            "clipped": 0.71342,
+            "incident": 1218.44605,
+            "net_ac": 223.95377
+          }
+        },
+        "45": {
+          "glass": {
+            "absorbed": 1038.52965,
+            "clipped": 0.24746,
+            "incident": 1225.74026,
+            "net_ac": 210.36042
+          },
+          "selective": {
+            "absorbed": 922.23222,
+            "clipped": 0.91276,
+            "incident": 1225.74026,
+            "net_ac": 225.5455
+          }
+        },
+        "60": {
+          "glass": {
+            "absorbed": 992.0675,
+            "clipped": 0.17308,
+            "incident": 1171.2101,
+            "net_ac": 201.25568
+          },
+          "selective": {
+            "absorbed": 881.10297,
+            "clipped": 0.63499,
+            "incident": 1171.2101,
+            "net_ac": 215.95938
+          }
+        },
+        "beam_reclassified": 0.34395
+      },
+      "hamburg-2022": {
+        "0": {
+          "glass": {
+            "absorbed": 903.54695,
+            "clipped": 0.0,
+            "incident": 1097.29427,
+            "net_ac": 181.38684
+          },
+          "selective": {
+            "absorbed": 816.44032,
+            "clipped": 0.0,
+            "incident": 1097.29427,
+            "net_ac": 198.62772
+          }
+        },
+        "15": {
+          "glass": {
+            "absorbed": 1042.43673,
+            "clipped": 0.00683,
+            "incident": 1244.35929,
+            "net_ac": 210.45906
+          },
+          "selective": {
+            "absorbed": 932.04911,
+            "clipped": 0.24006,
+            "incident": 1244.35929,
+            "net_ac": 227.74675
+          }
+        },
+        "30": {
+          "glass": {
+            "absorbed": 1123.42411,
+            "clipped": 0.22079,
+            "incident": 1328.6835,
+            "net_ac": 226.88465
+          },
+          "selective": {
+            "absorbed": 998.95139,
+            "clipped": 0.94636,
+            "incident": 1328.6835,
+            "net_ac": 243.79224
+          }
+        },
+        "45": {
+          "glass": {
+            "absorbed": 1139.99928,
+            "clipped": 0.41089,
+            "incident": 1343.49126,
+            "net_ac": 230.27576
+          },
+          "selective": {
+            "absorbed": 1011.34268,
+            "clipped": 1.46713,
+            "incident": 1343.49126,
+            "net_ac": 246.45078
+          }
+        },
+        "60": {
+          "glass": {
+            "absorbed": 1093.63193,
+            "clipped": 0.34376,
+            "incident": 1289.0524,
+            "net_ac": 221.37456
+          },
+          "selective": {
+            "absorbed": 970.31058,
+            "clipped": 1.16167,
+            "incident": 1289.0524,
+            "net_ac": 237.07217
+          }
+        },
+        "beam_reclassified": 0.3814
+      },
+      "hamburg-2023": {
+        "0": {
+          "glass": {
+            "absorbed": 871.52289,
+            "clipped": 0.0,
+            "incident": 1055.94944,
+            "net_ac": 173.90763
+          },
+          "selective": {
+            "absorbed": 786.42188,
+            "clipped": 0.0,
+            "incident": 1055.94944,
+            "net_ac": 190.25109
+          }
+        },
+        "15": {
+          "glass": {
+            "absorbed": 992.10232,
+            "clipped": 0.01299,
+            "incident": 1183.4475,
+            "net_ac": 199.28865
+          },
+          "selective": {
+            "absorbed": 886.68998,
+            "clipped": 0.28605,
+            "incident": 1183.4475,
+            "net_ac": 215.50035
+          }
+        },
+        "30": {
+          "glass": {
+            "absorbed": 1058.3668,
+            "clipped": 0.24084,
+            "incident": 1251.89075,
+            "net_ac": 212.7459
+          },
+          "selective": {
+            "absorbed": 941.19907,
+            "clipped": 0.91045,
+            "incident": 1251.89075,
+            "net_ac": 228.60182
+          }
+        },
+        "45": {
+          "glass": {
+            "absorbed": 1064.64873,
+            "clipped": 0.28241,
+            "incident": 1255.6986,
+            "net_ac": 214.23302
+          },
+          "selective": {
+            "absorbed": 944.98522,
+            "clipped": 0.96701,
+            "incident": 1255.6986,
+            "net_ac": 229.65608
+          }
+        },
+        "60": {
+          "glass": {
+            "absorbed": 1012.8393,
+            "clipped": 0.14936,
+            "incident": 1195.67151,
+            "net_ac": 204.26044
+          },
+          "selective": {
+            "absorbed": 899.48707,
+            "clipped": 0.48108,
+            "incident": 1195.67151,
+            "net_ac": 219.333
+          }
+        },
+        "beam_reclassified": 0.32715
+      },
+      "madrid-2021": {
+        "0": {
+          "glass": {
+            "absorbed": 1467.98386,
+            "clipped": 0.07423,
+            "incident": 1756.52739,
+            "net_ac": 289.75883
+          },
+          "selective": {
+            "absorbed": 1314.23757,
+            "clipped": 1.08684,
+            "incident": 1756.52739,
+            "net_ac": 314.14026
+          }
+        },
+        "15": {
+          "glass": {
+            "absorbed": 1651.68252,
+            "clipped": 1.06646,
+            "incident": 1951.56644,
+            "net_ac": 324.72956
+          },
+          "selective": {
+            "absorbed": 1467.47,
+            "clipped": 4.12901,
+            "incident": 1951.56644,
+            "net_ac": 347.83515
+          }
+        },
+        "30": {
+          "glass": {
+            "absorbed": 1736.23097,
+            "clipped": 1.96977,
+            "incident": 2040.03549,
+            "net_ac": 340.34838
+          },
+          "selective": {
+            "absorbed": 1537.27416,
+            "clipped": 6.0219,
+            "incident": 2040.03549,
+            "net_ac": 362.74151
+          }
+        },
+        "45": {
+          "glass": {
+            "absorbed": 1716.65404,
+            "clipped": 2.11822,
+            "incident": 2016.73764,
+            "net_ac": 337.14318
+          },
+          "selective": {
+            "absorbed": 1519.71772,
+            "clipped": 6.1366,
+            "incident": 2016.73764,
+            "net_ac": 359.07465
+          }
+        },
+        "60": {
+          "glass": {
+            "absorbed": 1595.27468,
+            "clipped": 1.6906,
+            "incident": 1884.23755,
+            "net_ac": 314.88969
+          },
+          "selective": {
+            "absorbed": 1416.94395,
+            "clipped": 4.78325,
+            "incident": 1884.23755,
+            "net_ac": 336.87667
+          }
+        },
+        "beam_reclassified": 0.59975
+      },
+      "madrid-2022": {
+        "0": {
+          "glass": {
+            "absorbed": 1466.52763,
+            "clipped": 0.10333,
+            "incident": 1753.52911,
+            "net_ac": 287.10396
+          },
+          "selective": {
+            "absorbed": 1312.36827,
+            "clipped": 1.1401,
+            "incident": 1753.52911,
+            "net_ac": 311.19139
+          }
+        },
+        "15": {
+          "glass": {
+            "absorbed": 1640.324,
+            "clipped": 0.91674,
+            "incident": 1937.82575,
+            "net_ac": 320.13797
+          },
+          "selective": {
+            "absorbed": 1457.22924,
+            "clipped": 3.97771,
+            "incident": 1937.82575,
+            "net_ac": 342.88852
+          }
+        },
+        "30": {
+          "glass": {
+            "absorbed": 1715.96343,
+            "clipped": 1.39094,
+            "incident": 2016.6716,
+            "net_ac": 334.38075
+          },
+          "selective": {
+            "absorbed": 1519.52935,
+            "clipped": 5.2687,
+            "incident": 2016.6716,
+            "net_ac": 356.5463
+          }
+        },
+        "45": {
+          "glass": {
+            "absorbed": 1689.03383,
+            "clipped": 1.51535,
+            "incident": 1985.4216,
+            "net_ac": 329.93094
+          },
+          "selective": {
+            "absorbed": 1495.75103,
+            "clipped": 4.91696,
+            "incident": 1985.4216,
+            "net_ac": 352.02464
+          }
+        },
+        "60": {
+          "glass": {
+            "absorbed": 1562.70011,
+            "clipped": 1.39508,
+            "incident": 1847.33311,
+            "net_ac": 306.6185
+          },
+          "selective": {
+            "absorbed": 1388.69858,
+            "clipped": 3.80653,
+            "incident": 1847.33311,
+            "net_ac": 328.76252
+          }
+        },
+        "beam_reclassified": 0.59135
+      },
+      "madrid-2023": {
+        "0": {
+          "glass": {
+            "absorbed": 1507.90436,
+            "clipped": 0.04969,
+            "incident": 1804.20174,
+            "net_ac": 296.64967
+          },
+          "selective": {
+            "absorbed": 1349.88003,
+            "clipped": 0.90978,
+            "incident": 1804.20174,
+            "net_ac": 321.71912
+          }
+        },
+        "15": {
+          "glass": {
+            "absorbed": 1703.34291,
+            "clipped": 1.11634,
+            "incident": 2011.8488,
+            "net_ac": 333.45217
+          },
+          "selective": {
+            "absorbed": 1512.96428,
+            "clipped": 4.39188,
+            "incident": 2011.8488,
+            "net_ac": 357.00451
+          }
+        },
+        "30": {
+          "glass": {
+            "absorbed": 1795.46793,
+            "clipped": 2.34168,
+            "incident": 2108.61401,
+            "net_ac": 350.05213
+          },
+          "selective": {
+            "absorbed": 1589.20902,
+            "clipped": 6.94535,
+            "incident": 2108.61401,
+            "net_ac": 372.61653
+          }
+        },
+        "45": {
+          "glass": {
+            "absorbed": 1778.95716,
+            "clipped": 2.53232,
+            "incident": 2088.75948,
+            "net_ac": 347.50249
+          },
+          "selective": {
+            "absorbed": 1574.30569,
+            "clipped": 6.9825,
+            "incident": 2088.75948,
+            "net_ac": 369.76222
+          }
+        },
+        "60": {
+          "glass": {
+            "absorbed": 1656.07152,
+            "clipped": 1.77615,
+            "incident": 1954.75698,
+            "net_ac": 325.47126
+          },
+          "selective": {
+            "absorbed": 1470.33079,
+            "clipped": 5.16669,
+            "incident": 1954.75698,
+            "net_ac": 347.98479
+          }
+        },
+        "beam_reclassified": 0.7516
+      }
+    },
+    "3/isotropic": {
+      "athens-2021": {
+        "0": {
+          "glass": {
+            "absorbed": 1505.73458,
+            "clipped": 0.02063,
+            "incident": 1799.0679,
+            "net_ac": 297.42985
+          },
+          "selective": {
+            "absorbed": 1347.16337,
+            "clipped": 0.5098,
+            "incident": 1799.0679,
+            "net_ac": 322.22197
+          }
+        },
+        "15": {
+          "glass": {
+            "absorbed": 1653.1623,
+            "clipped": 0.3783,
+            "incident": 1955.95633,
+            "net_ac": 325.96124
+          },
+          "selective": {
+            "absorbed": 1470.32914,
+            "clipped": 2.21629,
+            "incident": 1955.95633,
+            "net_ac": 350.04415
+          }
+        },
+        "30": {
+          "glass": {
+            "absorbed": 1704.54693,
+            "clipped": 0.70712,
+            "incident": 2008.70116,
+            "net_ac": 336.35009
+          },
+          "selective": {
+            "absorbed": 1512.09089,
+            "clipped": 2.92344,
+            "incident": 2008.70116,
+            "net_ac": 359.72921
+          }
+        },
+        "45": {
+          "glass": {
+            "absorbed": 1660.88292,
+            "clipped": 0.66216,
+            "incident": 1956.64833,
+            "net_ac": 329.10489
+          },
+          "selective": {
+            "absorbed": 1473.3728,
+            "clipped": 2.24632,
+            "incident": 1956.64833,
+            "net_ac": 352.38301
+          }
+        },
+        "60": {
+          "glass": {
+            "absorbed": 1520.11765,
+            "clipped": 0.30706,
+            "incident": 1804.31373,
+            "net_ac": 302.51164
+          },
+          "selective": {
+            "absorbed": 1354.60291,
+            "clipped": 1.28458,
+            "incident": 1804.31373,
+            "net_ac": 326.04415
+          }
+        },
+        "beam_reclassified": 0.62725
+      },
+      "athens-2022": {
+        "0": {
+          "glass": {
+            "absorbed": 1516.88267,
+            "clipped": 0.05929,
+            "incident": 1811.45412,
+            "net_ac": 300.69476
+          },
+          "selective": {
+            "absorbed": 1356.68442,
+            "clipped": 0.79566,
+            "incident": 1811.45412,
+            "net_ac": 325.25487
+          }
+        },
+        "15": {
+          "glass": {
+            "absorbed": 1668.34183,
+            "clipped": 0.57464,
+            "incident": 1972.67025,
+            "net_ac": 329.74465
+          },
+          "selective": {
+            "absorbed": 1483.23517,
+            "clipped": 2.91104,
+            "incident": 1972.67025,
+            "net_ac": 353.39736
+          }
+        },
+        "30": {
+          "glass": {
+            "absorbed": 1722.28691,
+            "clipped": 0.83354,
+            "incident": 2028.32725,
+            "net_ac": 340.50052
+          },
+          "selective": {
+            "absorbed": 1527.23591,
+            "clipped": 3.2593,
+            "incident": 2028.32725,
+            "net_ac": 363.77798
+          }
+        },
+        "45": {
+          "glass": {
+            "absorbed": 1679.60023,
+            "clipped": 0.54075,
+            "incident": 1977.48646,
+            "net_ac": 333.40656
+          },
+          "selective": {
+            "absorbed": 1489.39713,
+            "clipped": 2.21104,
+            "incident": 1977.48646,
+            "net_ac": 356.77018
+          }
+        },
+        "60": {
+          "glass": {
+            "absorbed": 1538.17732,
+            "clipped": 0.18109,
+            "incident": 1824.62038,
+            "net_ac": 306.3856
+          },
+          "selective": {
+            "absorbed": 1370.15698,
+            "clipped": 0.9584,
+            "incident": 1824.62038,
+            "net_ac": 330.35035
+          }
+        },
+        "beam_reclassified": 0.6183
+      },
+      "athens-2023": {
+        "0": {
+          "glass": {
+            "absorbed": 1484.13719,
+            "clipped": 0.00697,
+            "incident": 1775.20043,
+            "net_ac": 293.52148
+          },
+          "selective": {
+            "absorbed": 1328.73919,
+            "clipped": 0.32179,
+            "incident": 1775.20043,
+            "net_ac": 318.25054
+          }
+        },
+        "15": {
+          "glass": {
+            "absorbed": 1639.99896,
+            "clipped": 0.23165,
+            "incident": 1941.12078,
+            "net_ac": 323.80495
+          },
+          "selective": {
+            "absorbed": 1458.98175,
+            "clipped": 1.58735,
+            "incident": 1941.12078,
+            "net_ac": 348.19653
+          }
+        },
+        "30": {
+          "glass": {
+            "absorbed": 1700.67905,
+            "clipped": 0.50851,
+            "incident": 2003.94758,
+            "net_ac": 335.90457
+          },
+          "selective": {
+            "absorbed": 1508.6295,
+            "clipped": 2.15126,
+            "incident": 2003.94758,
+            "net_ac": 359.76098
+          }
+        },
+        "45": {
+          "glass": {
+            "absorbed": 1666.3261,
+            "clipped": 0.5166,
+            "incident": 1962.01297,
+            "net_ac": 330.10615
+          },
+          "selective": {
+            "absorbed": 1477.75024,
+            "clipped": 1.85279,
+            "incident": 1962.01297,
+            "net_ac": 353.6381
+          }
+        },
+        "60": {
+          "glass": {
+            "absorbed": 1534.57062,
+            "clipped": 0.19094,
+            "incident": 1819.17675,
+            "net_ac": 304.97053
+          },
+          "selective": {
+            "absorbed": 1366.45809,
+            "clipped": 1.01179,
+            "incident": 1819.17675,
+            "net_ac": 328.68885
+          }
+        },
+        "beam_reclassified": 0.64965
+      },
+      "hamburg-2021": {
+        "0": {
+          "glass": {
+            "absorbed": 840.5334,
+            "clipped": 0.0,
+            "incident": 1022.29416,
+            "net_ac": 168.78393
+          },
+          "selective": {
+            "absorbed": 760.54131,
+            "clipped": 0.0,
+            "incident": 1022.29416,
+            "net_ac": 184.9998
+          }
+        },
+        "15": {
+          "glass": {
+            "absorbed": 936.50814,
+            "clipped": 0.00145,
+            "incident": 1123.38685,
+            "net_ac": 188.88494
+          },
+          "selective": {
+            "absorbed": 840.15916,
+            "clipped": 0.17311,
+            "incident": 1123.38685,
+            "net_ac": 205.08034
+          }
+        },
+        "30": {
+          "glass": {
+            "absorbed": 985.61369,
+            "clipped": 0.12092,
+            "incident": 1173.00983,
+            "net_ac": 198.81576
+          },
+          "selective": {
+            "absorbed": 880.04964,
+            "clipped": 0.58138,
+            "incident": 1173.00983,
+            "net_ac": 214.64367
+          }
+        },
+        "45": {
+          "glass": {
+            "absorbed": 983.33451,
+            "clipped": 0.14442,
+            "incident": 1166.78404,
+            "net_ac": 198.31684
+          },
+          "selective": {
+            "absorbed": 876.28406,
+            "clipped": 0.66481,
+            "incident": 1166.78404,
+            "net_ac": 213.54973
+          }
+        },
+        "60": {
+          "glass": {
+            "absorbed": 931.83809,
+            "clipped": 0.06528,
+            "incident": 1105.90174,
+            "net_ac": 188.04356
+          },
+          "selective": {
+            "absorbed": 830.46647,
+            "clipped": 0.38574,
+            "incident": 1105.90174,
+            "net_ac": 202.59379
+          }
+        },
+        "beam_reclassified": 0.34395
+      },
+      "hamburg-2022": {
+        "0": {
+          "glass": {
+            "absorbed": 902.00988,
+            "clipped": 0.0,
+            "incident": 1097.29427,
+            "net_ac": 181.18524
+          },
+          "selective": {
+            "absorbed": 816.1545,
+            "clipped": 0.0,
+            "incident": 1097.29427,
+            "net_ac": 198.60676
+          }
+        },
+        "15": {
+          "glass": {
+            "absorbed": 1018.09668,
+            "clipped": 0.00301,
+            "incident": 1219.73123,
+            "net_ac": 205.31082
+          },
+          "selective": {
+            "absorbed": 912.54264,
+            "clipped": 0.19601,
+            "incident": 1219.73123,
+            "net_ac": 222.73236
+          }
+        },
+        "30": {
+          "glass": {
+            "absorbed": 1081.39908,
+            "clipped": 0.15362,
+            "incident": 1284.61414,
+            "net_ac": 218.03071
+          },
+          "selective": {
+            "absorbed": 964.37636,
+            "clipped": 0.74709,
+            "incident": 1284.61414,
+            "net_ac": 235.06731
+          }
+        },
+        "45": {
+          "glass": {
+            "absorbed": 1086.53377,
+            "clipped": 0.2667,
+            "incident": 1286.32077,
+            "net_ac": 218.97994
+          },
+          "selective": {
+            "absorbed": 966.81058,
+            "clipped": 1.06116,
+            "incident": 1286.32077,
+            "net_ac": 235.312
+          }
+        },
+        "60": {
+          "glass": {
+            "absorbed": 1035.28093,
+            "clipped": 0.1738,
+            "incident": 1225.75142,
+            "net_ac": 209.00191
+          },
+          "selective": {
+            "absorbed": 921.24717,
+            "clipped": 0.76806,
+            "incident": 1225.75142,
+            "net_ac": 224.61189
+          }
+        },
+        "beam_reclassified": 0.3814
+      },
+      "hamburg-2023": {
+        "0": {
+          "glass": {
+            "absorbed": 870.07416,
+            "clipped": 0.0,
+            "incident": 1055.94944,
+            "net_ac": 173.72544
+          },
+          "selective": {
+            "absorbed": 786.16086,
+            "clipped": 0.0,
+            "incident": 1055.94944,
+            "net_ac": 190.23964
+          }
+        },
+        "15": {
+          "glass": {
+            "absorbed": 967.99212,
+            "clipped": 0.00628,
+            "incident": 1158.97706,
+            "net_ac": 194.01685
+          },
+          "selective": {
+            "absorbed": 867.32981,
+            "clipped": 0.23328,
+            "incident": 1158.97706,
+            "net_ac": 210.39646
+          }
+        },
+        "30": {
+          "glass": {
+            "absorbed": 1016.61683,
+            "clipped": 0.16897,
+            "incident": 1208.0358,
+            "net_ac": 203.73259
+          },
+          "selective": {
+            "absorbed": 906.81234,
+            "clipped": 0.74464,
+            "incident": 1208.0358,
+            "net_ac": 219.69373
+          }
+        },
+        "45": {
+          "glass": {
+            "absorbed": 1011.3904,
+            "clipped": 0.20776,
+            "incident": 1198.70437,
+            "net_ac": 202.64678
+          },
+          "selective": {
+            "absorbed": 900.5986,
+            "clipped": 0.7185,
+            "incident": 1198.70437,
+            "net_ac": 218.16141
+          }
+        },
+        "60": {
+          "glass": {
+            "absorbed": 954.57534,
+            "clipped": 0.09904,
+            "incident": 1132.41291,
+            "net_ac": 191.4946
+          },
+          "selective": {
+            "absorbed": 850.46654,
+            "clipped": 0.31869,
+            "incident": 1132.41291,
+            "net_ac": 206.38008
+          }
+        },
+        "beam_reclassified": 0.32715
+      },
+      "madrid-2021": {
+        "0": {
+          "glass": {
+            "absorbed": 1465.20337,
+            "clipped": 0.06422,
+            "incident": 1756.52739,
+            "net_ac": 289.32903
+          },
+          "selective": {
+            "absorbed": 1313.51844,
+            "clipped": 1.0634,
+            "incident": 1756.52739,
+            "net_ac": 314.03017
+          }
+        },
+        "15": {
+          "glass": {
+            "absorbed": 1630.84332,
+            "clipped": 0.9251,
+            "incident": 1931.99903,
+            "net_ac": 320.72259
+          },
+          "selective": {
+            "absorbed": 1451.4997,
+            "clipped": 3.87698,
+            "incident": 1931.99903,
+            "net_ac": 344.1743
+          }
+        },
+        "30": {
+          "glass": {
+            "absorbed": 1702.43628,
+            "clipped": 1.67252,
+            "incident": 2006.04185,
+            "net_ac": 333.91934
+          },
+          "selective": {
+            "absorbed": 1510.20849,
+            "clipped": 5.41076,
+            "incident": 2006.04185,
+            "net_ac": 356.76042
+          }
+        },
+        "45": {
+          "glass": {
+            "absorbed": 1675.62139,
+            "clipped": 1.60768,
+            "incident": 1974.0973,
+            "net_ac": 329.42335
+          },
+          "selective": {
+            "absorbed": 1486.16991,
+            "clipped": 5.01162,
+            "incident": 1974.0973,
+            "net_ac": 351.90761
+          }
+        },
+        "60": {
+          "glass": {
+            "absorbed": 1553.10503,
+            "clipped": 1.06917,
+            "incident": 1839.15736,
+            "net_ac": 306.95076
+          },
+          "selective": {
+            "absorbed": 1381.84578,
+            "clipped": 3.59362,
+            "incident": 1839.15736,
+            "net_ac": 329.38057
+          }
+        },
+        "beam_reclassified": 0.59975
+      },
+      "madrid-2022": {
+        "0": {
+          "glass": {
+            "absorbed": 1463.8267,
+            "clipped": 0.08959,
+            "incident": 1753.52911,
+            "net_ac": 286.69376
+          },
+          "selective": {
+            "absorbed": 1311.67572,
+            "clipped": 1.11233,
+            "incident": 1753.52911,
+            "net_ac": 311.09327
+          }
+        },
+        "15": {
+          "glass": {
+            "absorbed": 1619.06859,
+            "clipped": 0.78276,
+            "incident": 1917.72995,
+            "net_ac": 316.03399
+          },
+          "selective": {
+            "absorbed": 1440.87093,
+            "clipped": 3.72911,
+            "incident": 1917.72995,
+            "net_ac": 339.13033
+          }
+        },
+        "30": {
+          "glass": {
+            "absorbed": 1681.25378,
+            "clipped": 1.13275,
+            "incident": 1981.62846,
+            "net_ac": 327.74835
+          },
+          "selective": {
+            "absorbed": 1491.66403,
+            "clipped": 4.65417,
+            "incident": 1981.62846,
+            "net_ac": 350.40481
+          }
+        },
+        "45": {
+          "glass": {
+            "absorbed": 1646.62512,
+            "clipped": 1.03643,
+            "incident": 1941.24001,
+            "net_ac": 321.92085
+          },
+          "selective": {
+            "absorbed": 1461.01576,
+            "clipped": 3.98512,
+            "incident": 1941.24001,
+            "net_ac": 344.38265
+          }
+        },
+        "60": {
+          "glass": {
+            "absorbed": 1518.77927,
+            "clipped": 0.90477,
+            "incident": 1800.31522,
+            "net_ac": 298.18944
+          },
+          "selective": {
+            "absorbed": 1352.10237,
+            "clipped": 2.86299,
+            "incident": 1800.31522,
+            "net_ac": 320.66916
+          }
+        },
+        "beam_reclassified": 0.59135
+      },
+      "madrid-2023": {
+        "0": {
+          "glass": {
+            "absorbed": 1505.33305,
+            "clipped": 0.04235,
+            "incident": 1804.20174,
+            "net_ac": 296.26086
+          },
+          "selective": {
+            "absorbed": 1349.22708,
+            "clipped": 0.88756,
+            "incident": 1804.20174,
+            "net_ac": 321.62144
+          }
+        },
+        "15": {
+          "glass": {
+            "absorbed": 1682.82747,
+            "clipped": 0.96908,
+            "incident": 1992.41222,
+            "net_ac": 329.56784
+          },
+          "selective": {
+            "absorbed": 1497.16003,
+            "clipped": 4.10685,
+            "incident": 1992.41222,
+            "net_ac": 353.45091
+          }
+        },
+        "30": {
+          "glass": {
+            "absorbed": 1761.97391,
+            "clipped": 1.99122,
+            "incident": 2074.74839,
+            "net_ac": 343.80771
+          },
+          "selective": {
+            "absorbed": 1562.30039,
+            "clipped": 6.21617,
+            "incident": 2074.74839,
+            "net_ac": 366.87405
+          }
+        },
+        "45": {
+          "glass": {
+            "absorbed": 1738.06936,
+            "clipped": 1.98135,
+            "incident": 2046.11314,
+            "net_ac": 339.95931
+          },
+          "selective": {
+            "absorbed": 1540.79853,
+            "clipped": 5.81374,
+            "incident": 2046.11314,
+            "net_ac": 362.76175
+          }
+        },
+        "60": {
+          "glass": {
+            "absorbed": 1613.77287,
+            "clipped": 1.17732,
+            "incident": 1909.42478,
+            "net_ac": 317.61054
+          },
+          "selective": {
+            "absorbed": 1435.06792,
+            "clipped": 3.95487,
+            "incident": 1909.42478,
+            "net_ac": 340.60316
+          }
+        },
+        "beam_reclassified": 0.7516
+      }
+    },
+    "8/circumsolar": {
+      "athens-2021": {
+        "0": {
+          "glass": {
+            "absorbed": 1511.52656,
+            "clipped": 0.0238,
+            "incident": 1799.0679,
+            "net_ac": 298.28749
+          },
+          "selective": {
+            "absorbed": 1348.98034,
+            "clipped": 0.52985,
+            "incident": 1799.0679,
+            "net_ac": 322.54385
+          }
+        },
+        "15": {
+          "glass": {
+            "absorbed": 1673.4142,
+            "clipped": 0.4673,
+            "incident": 1972.19797,
+            "net_ac": 329.57452
+          },
+          "selective": {
+            "absorbed": 1484.63795,
+            "clipped": 2.42293,
+            "incident": 1972.19797,
+            "net_ac": 352.9756
+          }
+        },
+        "30": {
+          "glass": {
+            "absorbed": 1733.95058,
+            "clipped": 0.91812,
+            "incident": 2035.8495,
+            "net_ac": 341.60182
+          },
+          "selective": {
+            "absorbed": 1534.61749,
+            "clipped": 3.42515,
+            "incident": 2035.8495,
+            "net_ac": 364.20938
+          }
+        },
+        "45": {
+          "glass": {
+            "absorbed": 1694.41733,
+            "clipped": 0.95827,
+            "incident": 1989.26511,
+            "net_ac": 334.97633
+          },
+          "selective": {
+            "absorbed": 1499.82115,
+            "clipped": 2.91801,
+            "incident": 1989.26511,
+            "net_ac": 357.59793
+          }
+        },
+        "60": {
+          "glass": {
+            "absorbed": 1551.98251,
+            "clipped": 0.57166,
+            "incident": 1836.72059,
+            "net_ac": 307.89062
+          },
+          "selective": {
+            "absorbed": 1380.36581,
+            "clipped": 1.92789,
+            "incident": 1836.72059,
+            "net_ac": 330.88095
+          }
+        },
+        "beam_reclassified": 7.6528
+      },
+      "athens-2022": {
+        "0": {
+          "glass": {
+            "absorbed": 1522.46297,
+            "clipped": 0.06901,
+            "incident": 1811.45412,
+            "net_ac": 301.50824
+          },
+          "selective": {
+            "absorbed": 1358.43129,
+            "clipped": 0.8217,
+            "incident": 1811.45412,
+            "net_ac": 325.55645
+          }
+        },
+        "15": {
+          "glass": {
+            "absorbed": 1688.12426,
+            "clipped": 0.70838,
+            "incident": 1988.64493,
+            "net_ac": 333.21118
+          },
+          "selective": {
+            "absorbed": 1497.26276,
+            "clipped": 3.13618,
+            "incident": 1988.64493,
+            "net_ac": 356.2227
+          }
+        },
+        "30": {
+          "glass": {
+            "absorbed": 1751.11728,
+            "clipped": 1.04428,
+            "incident": 2055.03558,
+            "net_ac": 345.59896
+          },
+          "selective": {
+            "absorbed": 1549.35473,
+            "clipped": 3.78035,
+            "incident": 2055.03558,
+            "net_ac": 368.10529
+          }
+        },
+        "45": {
+          "glass": {
+            "absorbed": 1712.60087,
+            "clipped": 0.82028,
+            "incident": 2009.63999,
+            "net_ac": 339.12374
+          },
+          "selective": {
+            "absorbed": 1515.45435,
+            "clipped": 2.92379,
+            "incident": 2009.63999,
+            "net_ac": 361.80141
+          }
+        },
+        "60": {
+          "glass": {
+            "absorbed": 1569.66279,
+            "clipped": 0.37094,
+            "incident": 1856.70314,
+            "net_ac": 311.69817
+          },
+          "selective": {
+            "absorbed": 1395.64608,
+            "clipped": 1.57098,
+            "incident": 1856.70314,
+            "net_ac": 335.07616
+          }
+        },
+        "beam_reclassified": 7.36445
+      },
+      "athens-2023": {
+        "0": {
+          "glass": {
+            "absorbed": 1490.083,
+            "clipped": 0.00944,
+            "incident": 1775.20043,
+            "net_ac": 294.43847
+          },
+          "selective": {
+            "absorbed": 1330.60799,
+            "clipped": 0.33568,
+            "incident": 1775.20043,
+            "net_ac": 318.60385
+          }
+        },
+        "15": {
+          "glass": {
+            "absorbed": 1659.75476,
+            "clipped": 0.28436,
+            "incident": 1956.63366,
+            "net_ac": 327.27207
+          },
+          "selective": {
+            "absorbed": 1472.77848,
+            "clipped": 1.75846,
+            "incident": 1956.63366,
+            "net_ac": 350.93505
+          }
+        },
+        "30": {
+          "glass": {
+            "absorbed": 1728.94466,
+            "clipped": 0.65923,
+            "incident": 2029.6692,
+            "net_ac": 340.80022
+          },
+          "selective": {
+            "absorbed": 1530.09839,
+            "clipped": 2.5994,
+            "incident": 2029.6692,
+            "net_ac": 363.85986
+          }
+        },
+        "45": {
+          "glass": {
+            "absorbed": 1698.12994,
+            "clipped": 0.77662,
+            "incident": 1992.5508,
+            "net_ac": 335.41973
+          },
+          "selective": {
+            "absorbed": 1502.6367,
+            "clipped": 2.46818,
+            "incident": 1992.5508,
+            "net_ac": 358.31129
+          }
+        },
+        "60": {
+          "glass": {
+            "absorbed": 1564.19764,
+            "clipped": 0.38871,
+            "incident": 1848.96345,
+            "net_ac": 309.72361
+          },
+          "selective": {
+            "absorbed": 1390.24369,
+            "clipped": 1.61483,
+            "incident": 1848.96345,
+            "net_ac": 332.84947
+          }
+        },
+        "beam_reclassified": 7.97235
+      },
+      "hamburg-2021": {
+        "0": {
+          "glass": {
+            "absorbed": 844.2475,
+            "clipped": 0.0,
+            "incident": 1022.29416,
+            "net_ac": 169.30426
+          },
+          "selective": {
+            "absorbed": 761.62236,
+            "clipped": 0.0,
+            "incident": 1022.29416,
+            "net_ac": 185.17359
+          }
+        },
+        "15": {
+          "glass": {
+            "absorbed": 961.35907,
+            "clipped": 0.00489,
+            "incident": 1147.04028,
+            "net_ac": 194.11829
+          },
+          "selective": {
+            "absorbed": 859.47407,
+            "clipped": 0.21268,
+            "incident": 1147.04028,
+            "net_ac": 210.00648
+          }
+        },
+        "30": {
+          "glass": {
+            "absorbed": 1025.92874,
+            "clipped": 0.18127,
+            "incident": 1213.97466,
+            "net_ac": 207.28094
+          },
+          "selective": {
+            "absorbed": 912.6697,
+            "clipped": 0.71342,
+            "incident": 1213.97466,
+            "net_ac": 222.86011
+          }
+        },
+        "45": {
+          "glass": {
+            "absorbed": 1033.0633,
+            "clipped": 0.24746,
+            "incident": 1218.83258,
+            "net_ac": 208.85502
+          },
+          "selective": {
+            "absorbed": 917.19524,
+            "clipped": 0.91276,
+            "incident": 1218.83258,
+            "net_ac": 223.87564
+          }
+        },
+        "60": {
+          "glass": {
+            "absorbed": 984.76739,
+            "clipped": 0.17308,
+            "incident": 1162.33934,
+            "net_ac": 199.3409
+          },
+          "selective": {
+            "absorbed": 874.54861,
+            "clipped": 0.63499,
+            "incident": 1162.33934,
+            "net_ac": 213.8755
+          }
+        },
+        "beam_reclassified": 5.44593
+      },
+      "hamburg-2022": {
+        "0": {
+          "glass": {
+            "absorbed": 906.10161,
+            "clipped": 0.0,
+            "incident": 1097.29427,
+            "net_ac": 181.7269
+          },
+          "selective": {
+            "absorbed": 817.38105,
+            "clipped": 0.0,
+            "incident": 1097.29427,
+            "net_ac": 198.79944
+          }
+        },
+        "15": {
+          "glass": {
+            "absorbed": 1041.65139,
+            "clipped": 0.00683,
+            "incident": 1241.79279,
+            "net_ac": 210.08906
+          },
+          "selective": {
+            "absorbed": 930.69235,
+            "clipped": 0.24006,
+            "incident": 1241.79279,
+            "net_ac": 227.1787
+          }
+        },
+        "30": {
+          "glass": {
+            "absorbed": 1118.92674,
+            "clipped": 0.22079,
+            "incident": 1322.37308,
+            "net_ac": 225.57123
+          },
+          "selective": {
+            "absorbed": 994.56956,
+            "clipped": 0.94636,
+            "incident": 1322.37308,
+            "net_ac": 242.25812
+          }
+        },
+        "45": {
+          "glass": {
+            "absorbed": 1132.30605,
+            "clipped": 0.41089,
+            "incident": 1333.89222,
+            "net_ac": 228.18129
+          },
+          "selective": {
+            "absorbed": 1004.30066,
+            "clipped": 1.46713,
+            "incident": 1333.89222,
+            "net_ac": 244.12546
+          }
+        },
+        "60": {
+          "glass": {
+            "absorbed": 1083.53447,
+            "clipped": 0.34376,
+            "incident": 1276.83964,
+            "net_ac": 218.73803
+          },
+          "selective": {
+            "absorbed": 961.24544,
+            "clipped": 1.16167,
+            "incident": 1276.83964,
+            "net_ac": 234.19089
+          }
+        },
+        "beam_reclassified": 6.49833
+      },
+      "hamburg-2023": {
+        "0": {
+          "glass": {
+            "absorbed": 873.73546,
+            "clipped": 0.0,
+            "incident": 1055.94944,
+            "net_ac": 174.17933
+          },
+          "selective": {
+            "absorbed": 787.23601,
+            "clipped": 0.0,
+            "incident": 1055.94944,
+            "net_ac": 190.38789
+          }
+        },
+        "15": {
+          "glass": {
+            "absorbed": 991.92433,
+            "clipped": 0.01299,
+            "incident": 1181.83136,
+            "net_ac": 199.12578
+          },
+          "selective": {
+            "absorbed": 885.96413,
+            "clipped": 0.28605,
+            "incident": 1181.83136,
+            "net_ac": 215.20021
+          }
+        },
+        "30": {
+          "glass": {
+            "absorbed": 1055.43561,
+            "clipped": 0.24084,
+            "incident": 1247.52233,
+            "net_ac": 211.9385
+          },
+          "selective": {
+            "absorbed": 938.24642,
+            "clipped": 0.91045,
+            "incident": 1247.52233,
+            "net_ac": 227.63755
+          }
+        },
+        "45": {
+          "glass": {
+            "absorbed": 1059.33693,
+            "clipped": 0.28241,
+            "incident": 1248.90543,
+            "net_ac": 212.83752
+          },
+          "selective": {
+            "absorbed": 940.05344,
+            "clipped": 0.96701,
+            "incident": 1248.90543,
+            "net_ac": 228.09546
+          }
+        },
+        "60": {
+          "glass": {
+            "absorbed": 1005.70733,
+            "clipped": 0.14936,
+            "incident": 1186.92476,
+            "net_ac": 202.46445
+          },
+          "selective": {
+            "absorbed": 893.0464,
+            "clipped": 0.48108,
+            "incident": 1186.92476,
+            "net_ac": 217.3709
+          }
+        },
+        "beam_reclassified": 5.4475
+      },
+      "madrid-2021": {
+        "0": {
+          "glass": {
+            "absorbed": 1471.82409,
+            "clipped": 0.07423,
+            "incident": 1756.52739,
+            "net_ac": 290.34929
+          },
+          "selective": {
+            "absorbed": 1315.65002,
+            "clipped": 1.08684,
+            "incident": 1756.52739,
+            "net_ac": 314.44539
+          }
+        },
+        "15": {
+          "glass": {
+            "absorbed": 1651.83331,
+            "clipped": 1.06646,
+            "incident": 1949.04299,
+            "net_ac": 324.37833
+          },
+          "selective": {
+            "absorbed": 1466.49559,
+            "clipped": 4.12901,
+            "incident": 1949.04299,
+            "net_ac": 347.18781
+          }
+        },
+        "30": {
+          "glass": {
+            "absorbed": 1731.82641,
+            "clipped": 1.96977,
+            "incident": 2033.1089,
+            "net_ac": 338.78057
+          },
+          "selective": {
+            "absorbed": 1532.62163,
+            "clipped": 6.0219,
+            "incident": 2033.1089,
+            "net_ac": 360.86011
+          }
+        },
+        "45": {
+          "glass": {
+            "absorbed": 1708.41277,
+            "clipped": 2.11822,
+            "incident": 2005.65118,
+            "net_ac": 334.63749
+          },
+          "selective": {
+            "absorbed": 1511.83032,
+            "clipped": 6.1366,
+            "incident": 2005.65118,
+            "net_ac": 356.2583
+          }
+        },
+        "60": {
+          "glass": {
+            "absorbed": 1584.13632,
+            "clipped": 1.6906,
+            "incident": 1870.05325,
+            "net_ac": 311.73967
+          },
+          "selective": {
+            "absorbed": 1406.6656,
+            "clipped": 4.78325,
+            "incident": 1870.05325,
+            "net_ac": 333.41571
+          }
+        },
+        "beam_reclassified": 9.83557
+      },
+      "madrid-2022": {
+        "0": {
+          "glass": {
+            "absorbed": 1470.42263,
+            "clipped": 0.10333,
+            "incident": 1753.52911,
+            "net_ac": 287.71842
+          },
+          "selective": {
+            "absorbed": 1313.80191,
+            "clipped": 1.1401,
+            "incident": 1753.52911,
+            "net_ac": 311.50792
+          }
+        },
+        "15": {
+          "glass": {
+            "absorbed": 1640.63576,
+            "clipped": 0.91674,
+            "incident": 1935.56985,
+            "net_ac": 319.79032
+          },
+          "selective": {
+            "absorbed": 1456.43932,
+            "clipped": 3.97771,
+            "incident": 1935.56985,
+            "net_ac": 342.26355
+          }
+        },
+        "30": {
+          "glass": {
+            "absorbed": 1711.68358,
+            "clipped": 1.39094,
+            "incident": 2009.99177,
+            "net_ac": 332.87545
+          },
+          "selective": {
+            "absorbed": 1515.03071,
+            "clipped": 5.2687,
+            "incident": 2009.99177,
+            "net_ac": 354.75273
+          }
+        },
+        "45": {
+          "glass": {
+            "absorbed": 1680.89553,
+            "clipped": 1.51535,
+            "incident": 1974.53963,
+            "net_ac": 327.49353
+          },
+          "selective": {
+            "absorbed": 1487.98824,
+            "clipped": 4.91696,
+            "incident": 1974.53963,
+            "net_ac": 349.28194
+          }
+        },
+        "60": {
+          "glass": {
+            "absorbed": 1551.64028,
+            "clipped": 1.39508,
+            "incident": 1833.31375,
+            "net_ac": 303.53374
+          },
+          "selective": {
+            "absorbed": 1378.51343,
+            "clipped": 3.80653,
+            "incident": 1833.31375,
+            "net_ac": 325.36847
+          }
+        },
+        "beam_reclassified": 10.22137
+      },
+      "madrid-2023": {
+        "0": {
+          "glass": {
+            "absorbed": 1511.9399,
+            "clipped": 0.04969,
+            "incident": 1804.20174,
+            "net_ac": 297.246
+          },
+          "selective": {
+            "absorbed": 1351.36548,
+            "clipped": 0.90978,
+            "incident": 1804.20174,
+            "net_ac": 322.02906
+          }
+        },
+        "15": {
+          "glass": {
+            "absorbed": 1703.65562,
+            "clipped": 1.11634,
+            "incident": 2009.28562,
+            "net_ac": 333.16804
+          },
+          "selective": {
+            "absorbed": 1512.0435,
+            "clipped": 4.39188,
+            "incident": 2009.28562,
+            "net_ac": 356.40841
+          }
+        },
+        "30": {
+          "glass": {
+            "absorbed": 1791.27388,
+            "clipped": 2.34168,
+            "incident": 2101.74097,
+            "net_ac": 348.59128
+          },
+          "selective": {
+            "absorbed": 1584.65678,
+            "clipped": 6.94535,
+            "incident": 2101.74097,
+            "net_ac": 370.81629
+          }
+        },
+        "45": {
+          "glass": {
+            "absorbed": 1770.97058,
+            "clipped": 2.53232,
+            "incident": 2077.78213,
+            "net_ac": 345.09488
+          },
+          "selective": {
+            "absorbed": 1566.56337,
+            "clipped": 6.9825,
+            "incident": 2077.78213,
+            "net_ac": 367.01719
+          }
+        },
+        "60": {
+          "glass": {
+            "absorbed": 1645.20446,
+            "clipped": 1.77615,
+            "incident": 1940.73888,
+            "net_ac": 322.42845
+          },
+          "selective": {
+            "absorbed": 1460.23863,
+            "clipped": 5.16669,
+            "incident": 1940.73888,
+            "net_ac": 344.60559
+          }
+        },
+        "beam_reclassified": 10.23428
+      }
+    },
+    "8/isotropic": {
+      "athens-2021": {
+        "0": {
+          "glass": {
+            "absorbed": 1508.61659,
+            "clipped": 0.02063,
+            "incident": 1799.0679,
+            "net_ac": 297.83699
+          },
+          "selective": {
+            "absorbed": 1348.2244,
+            "clipped": 0.5098,
+            "incident": 1799.0679,
+            "net_ac": 322.42821
+          }
+        },
+        "15": {
+          "glass": {
+            "absorbed": 1652.36358,
+            "clipped": 0.3783,
+            "incident": 1952.53413,
+            "net_ac": 325.53376
+          },
+          "selective": {
+            "absorbed": 1468.55809,
+            "clipped": 2.21629,
+            "incident": 1952.53413,
+            "net_ac": 349.34129
+          }
+        },
+        "30": {
+          "glass": {
+            "absorbed": 1700.05584,
+            "clipped": 0.70712,
+            "incident": 2001.80534,
+            "net_ac": 334.94947
+          },
+          "selective": {
+            "absorbed": 1507.50646,
+            "clipped": 2.92344,
+            "incident": 2001.80534,
+            "net_ac": 358.05467
+          }
+        },
+        "45": {
+          "glass": {
+            "absorbed": 1653.08021,
+            "clipped": 0.66216,
+            "incident": 1946.62062,
+            "net_ac": 326.88578
+          },
+          "selective": {
+            "absorbed": 1466.13139,
+            "clipped": 2.24632,
+            "incident": 1946.62062,
+            "net_ac": 349.89703
+          }
+        },
+        "60": {
+          "glass": {
+            "absorbed": 1509.87039,
+            "clipped": 0.30706,
+            "incident": 1791.66864,
+            "net_ac": 299.75564
+          },
+          "selective": {
+            "absorbed": 1345.29185,
+            "clipped": 1.28458,
+            "incident": 1791.66864,
+            "net_ac": 323.00895
+          }
+        },
+        "beam_reclassified": 7.6528
+      },
+      "athens-2022": {
+        "0": {
+          "glass": {
+            "absorbed": 1519.67365,
+            "clipped": 0.05929,
+            "incident": 1811.45412,
+            "net_ac": 301.08382
+          },
+          "selective": {
+            "absorbed": 1357.71161,
+            "clipped": 0.79566,
+            "incident": 1811.45412,
+            "net_ac": 325.45203
+          }
+        },
+        "15": {
+          "glass": {
+            "absorbed": 1667.50071,
+            "clipped": 0.57464,
+            "incident": 1969.3153,
+            "net_ac": 329.3041
+          },
+          "selective": {
+            "absorbed": 1481.47896,
+            "clipped": 2.91104,
+            "incident": 1969.3153,
+            "net_ac": 352.67979
+          }
+        },
+        "30": {
+          "glass": {
+            "absorbed": 1717.83175,
+            "clipped": 0.83354,
+            "incident": 2021.53935,
+            "net_ac": 339.0889
+          },
+          "selective": {
+            "absorbed": 1522.70109,
+            "clipped": 3.2593,
+            "incident": 2021.53935,
+            "net_ac": 362.0984
+          }
+        },
+        "45": {
+          "glass": {
+            "absorbed": 1671.93152,
+            "clipped": 0.54075,
+            "incident": 1967.62534,
+            "net_ac": 331.20255
+          },
+          "selective": {
+            "absorbed": 1482.28025,
+            "clipped": 2.21104,
+            "incident": 1967.62534,
+            "net_ac": 354.30356
+          }
+        },
+        "60": {
+          "glass": {
+            "absorbed": 1528.14062,
+            "clipped": 0.18109,
+            "incident": 1812.23669,
+            "net_ac": 303.66171
+          },
+          "selective": {
+            "absorbed": 1361.04071,
+            "clipped": 0.9584,
+            "incident": 1812.23669,
+            "net_ac": 327.35512
+          }
+        },
+        "beam_reclassified": 7.36445
+      },
+      "athens-2023": {
+        "0": {
+          "glass": {
+            "absorbed": 1487.05047,
+            "clipped": 0.00697,
+            "incident": 1775.20043,
+            "net_ac": 293.95288
+          },
+          "selective": {
+            "absorbed": 1329.81185,
+            "clipped": 0.32179,
+            "incident": 1775.20043,
+            "net_ac": 318.46848
+          }
+        },
+        "15": {
+          "glass": {
+            "absorbed": 1638.69468,
+            "clipped": 0.23165,
+            "incident": 1937.08723,
+            "net_ac": 323.21589
+          },
+          "selective": {
+            "absorbed": 1456.75153,
+            "clipped": 1.58735,
+            "incident": 1937.08723,
+            "net_ac": 347.30031
+          }
+        },
+        "30": {
+          "glass": {
+            "absorbed": 1695.20708,
+            "clipped": 0.50851,
+            "incident": 1995.90597,
+            "net_ac": 334.1945
+          },
+          "selective": {
+            "absorbed": 1503.17233,
+            "clipped": 2.15126,
+            "incident": 1995.90597,
+            "net_ac": 357.75843
+          }
+        },
+        "45": {
+          "glass": {
+            "absorbed": 1657.17297,
+            "clipped": 0.5166,
+            "incident": 1950.39566,
+            "net_ac": 327.50881
+          },
+          "selective": {
+            "absorbed": 1469.30566,
+            "clipped": 1.85279,
+            "incident": 1950.39566,
+            "net_ac": 350.75475
+          }
+        },
+        "60": {
+          "glass": {
+            "absorbed": 1522.71549,
+            "clipped": 0.19094,
+            "incident": 1804.64582,
+            "net_ac": 301.78916
+          },
+          "selective": {
+            "absorbed": 1355.72768,
+            "clipped": 1.01179,
+            "incident": 1804.64582,
+            "net_ac": 325.20947
+          }
+        },
+        "beam_reclassified": 7.97235
+      },
+      "hamburg-2021": {
+        "0": {
+          "glass": {
+            "absorbed": 842.60236,
+            "clipped": 0.0,
+            "incident": 1022.29416,
+            "net_ac": 169.0605
+          },
+          "selective": {
+            "absorbed": 761.30352,
+            "clipped": 0.0,
+            "incident": 1022.29416,
+            "net_ac": 185.13885
+          }
+        },
+        "15": {
+          "glass": {
+            "absorbed": 936.21309,
+            "clipped": 0.00145,
+            "incident": 1121.66047,
+            "net_ac": 188.64648
+          },
+          "selective": {
+            "absorbed": 839.34727,
+            "clipped": 0.17311,
+            "incident": 1121.66047,
+            "net_ac": 204.69127
+          }
+        },
+        "30": {
+          "glass": {
+            "absorbed": 982.5503,
+            "clipped": 0.12092,
+            "incident": 1168.53844,
+            "net_ac": 197.87989
+          },
+          "selective": {
+            "absorbed": 877.00205,
+            "clipped": 0.58138,
+            "incident": 1168.53844,
+            "net_ac": 213.55001
+          }
+        },
+        "45": {
+          "glass": {
+            "absorbed": 977.86816,
+            "clipped": 0.14442,
+            "incident": 1159.87636,
+            "net_ac": 196.81144
+          },
+          "selective": {
+            "absorbed": 871.24707,
+            "clipped": 0.66481,
+            "incident": 1159.87636,
+            "net_ac": 211.87988
+          }
+        },
+        "60": {
+          "glass": {
+            "absorbed": 924.53799,
+            "clipped": 0.06528,
+            "incident": 1097.03098,
+            "net_ac": 186.12878
+          },
+          "selective": {
+            "absorbed": 823.91211,
+            "clipped": 0.38574,
+            "incident": 1097.03098,
+            "net_ac": 200.5099
+          }
+        },
+        "beam_reclassified": 5.44593
+      },
+      "hamburg-2022": {
+        "0": {
+          "glass": {
+            "absorbed": 904.56453,
+            "clipped": 0.0,
+            "incident": 1097.29427,
+            "net_ac": 181.5253
+          },
+          "selective": {
+            "absorbed": 817.09523,
+            "clipped": 0.0,
+            "incident": 1097.29427,
+            "net_ac": 198.77848
+          }
+        },
+        "15": {
+          "glass": {
+            "absorbed": 1017.31134,
+            "clipped": 0.00301,
+            "incident": 1217.16473,
+            "net_ac": 204.94082
+          },
+          "selective": {
+            "absorbed": 911.18588,
+            "clipped": 0.19601,
+            "incident": 1217.16473,
+            "net_ac": 222.16431
+          }
+        },
+        "30": {
+          "glass": {
+            "absorbed": 1076.90171,
+            "clipped": 0.15362,
+            "incident": 1278.30373,
+            "net_ac": 216.7173
+          },
+          "selective": {
+            "absorbed": 959.99453,
+            "clipped": 0.74709,
+            "incident": 1278.30373,
+            "net_ac": 233.53319
+          }
+        },
+        "45": {
+          "glass": {
+            "absorbed": 1078.84055,
+            "clipped": 0.2667,
+            "incident": 1276.72173,
+            "net_ac": 216.88547
+          },
+          "selective": {
+            "absorbed": 959.76855,
+            "clipped": 1.06116,
+            "incident": 1276.72173,
+            "net_ac": 232.98669
+          }
+        },
+        "60": {
+          "glass": {
+            "absorbed": 1025.18347,
+            "clipped": 0.1738,
+            "incident": 1213.53867,
+            "net_ac": 206.36538
+          },
+          "selective": {
+            "absorbed": 912.18203,
+            "clipped": 0.76806,
+            "incident": 1213.53867,
+            "net_ac": 221.73061
+          }
+        },
+        "beam_reclassified": 6.49833
+      },
+      "hamburg-2023": {
+        "0": {
+          "glass": {
+            "absorbed": 872.28673,
+            "clipped": 0.0,
+            "incident": 1055.94944,
+            "net_ac": 173.99713
+          },
+          "selective": {
+            "absorbed": 786.97499,
+            "clipped": 0.0,
+            "incident": 1055.94944,
+            "net_ac": 190.37643
+          }
+        },
+        "15": {
+          "glass": {
+            "absorbed": 967.81413,
+            "clipped": 0.00628,
+            "incident": 1157.36092,
+            "net_ac": 193.85399
+          },
+          "selective": {
+            "absorbed": 866.60396,
+            "clipped": 0.23328,
+            "incident": 1157.36092,
+            "net_ac": 210.09632
+          }
+        },
+        "30": {
+          "glass": {
+            "absorbed": 1013.68564,
+            "clipped": 0.16897,
+            "incident": 1203.66738,
+            "net_ac": 202.92519
+          },
+          "selective": {
+            "absorbed": 903.85969,
+            "clipped": 0.74464,
+            "incident": 1203.66738,
+            "net_ac": 218.72945
+          }
+        },
+        "45": {
+          "glass": {
+            "absorbed": 1006.0786,
+            "clipped": 0.20776,
+            "incident": 1191.91121,
+            "net_ac": 201.25128
+          },
+          "selective": {
+            "absorbed": 895.66682,
+            "clipped": 0.7185,
+            "incident": 1191.91121,
+            "net_ac": 216.60079
+          }
+        },
+        "60": {
+          "glass": {
+            "absorbed": 947.44336,
+            "clipped": 0.09904,
+            "incident": 1123.66616,
+            "net_ac": 189.69861
+          },
+          "selective": {
+            "absorbed": 844.02588,
+            "clipped": 0.31869,
+            "incident": 1123.66616,
+            "net_ac": 204.41797
+          }
+        },
+        "beam_reclassified": 5.4475
+      },
+      "madrid-2021": {
+        "0": {
+          "glass": {
+            "absorbed": 1469.0436,
+            "clipped": 0.06422,
+            "incident": 1756.52739,
+            "net_ac": 289.91949
+          },
+          "selective": {
+            "absorbed": 1314.93089,
+            "clipped": 1.0634,
+            "incident": 1756.52739,
+            "net_ac": 314.3353
+          }
+        },
+        "15": {
+          "glass": {
+            "absorbed": 1630.99411,
+            "clipped": 0.9251,
+            "incident": 1929.47558,
+            "net_ac": 320.37136
+          },
+          "selective": {
+            "absorbed": 1450.5253,
+            "clipped": 3.87698,
+            "incident": 1929.47558,
+            "net_ac": 343.52696
+          }
+        },
+        "30": {
+          "glass": {
+            "absorbed": 1698.03172,
+            "clipped": 1.67252,
+            "incident": 1999.11525,
+            "net_ac": 332.35153
+          },
+          "selective": {
+            "absorbed": 1505.55596,
+            "clipped": 5.41076,
+            "incident": 1999.11525,
+            "net_ac": 354.87902
+          }
+        },
+        "45": {
+          "glass": {
+            "absorbed": 1667.38012,
+            "clipped": 1.60768,
+            "incident": 1963.01084,
+            "net_ac": 326.91766
+          },
+          "selective": {
+            "absorbed": 1478.28252,
+            "clipped": 5.01162,
+            "incident": 1963.01084,
+            "net_ac": 349.09126
+          }
+        },
+        "60": {
+          "glass": {
+            "absorbed": 1541.96667,
+            "clipped": 1.06917,
+            "incident": 1824.97307,
+            "net_ac": 303.80074
+          },
+          "selective": {
+            "absorbed": 1371.56743,
+            "clipped": 3.59362,
+            "incident": 1824.97307,
+            "net_ac": 325.91961
+          }
+        },
+        "beam_reclassified": 9.83557
+      },
+      "madrid-2022": {
+        "0": {
+          "glass": {
+            "absorbed": 1467.7217,
+            "clipped": 0.08959,
+            "incident": 1753.52911,
+            "net_ac": 287.30822
+          },
+          "selective": {
+            "absorbed": 1313.10936,
+            "clipped": 1.11233,
+            "incident": 1753.52911,
+            "net_ac": 311.4098
+          }
+        },
+        "15": {
+          "glass": {
+            "absorbed": 1619.38034,
+            "clipped": 0.78276,
+            "incident": 1915.47405,
+            "net_ac": 315.68634
+          },
+          "selective": {
+            "absorbed": 1440.08101,
+            "clipped": 3.72911,
+            "incident": 1915.47405,
+            "net_ac": 338.50536
+          }
+        },
+        "30": {
+          "glass": {
+            "absorbed": 1676.97392,
+            "clipped": 1.13275,
+            "incident": 1974.94863,
+            "net_ac": 326.24305
+          },
+          "selective": {
+            "absorbed": 1487.16539,
+            "clipped": 4.65417,
+            "incident": 1974.94863,
+            "net_ac": 348.61124
+          }
+        },
+        "45": {
+          "glass": {
+            "absorbed": 1638.48682,
+            "clipped": 1.03643,
+            "incident": 1930.35804,
+            "net_ac": 319.48344
+          },
+          "selective": {
+            "absorbed": 1453.25297,
+            "clipped": 3.98512,
+            "incident": 1930.35804,
+            "net_ac": 341.63995
+          }
+        },
+        "60": {
+          "glass": {
+            "absorbed": 1507.71944,
+            "clipped": 0.90477,
+            "incident": 1786.29587,
+            "net_ac": 295.10468
+          },
+          "selective": {
+            "absorbed": 1341.91721,
+            "clipped": 2.86299,
+            "incident": 1786.29587,
+            "net_ac": 317.27511
+          }
+        },
+        "beam_reclassified": 10.22137
+      },
+      "madrid-2023": {
+        "0": {
+          "glass": {
+            "absorbed": 1509.36859,
+            "clipped": 0.04235,
+            "incident": 1804.20174,
+            "net_ac": 296.85719
+          },
+          "selective": {
+            "absorbed": 1350.71252,
+            "clipped": 0.88756,
+            "incident": 1804.20174,
+            "net_ac": 321.93137
+          }
+        },
+        "15": {
+          "glass": {
+            "absorbed": 1683.14019,
+            "clipped": 0.96908,
+            "incident": 1989.84904,
+            "net_ac": 329.28371
+          },
+          "selective": {
+            "absorbed": 1496.23925,
+            "clipped": 4.10685,
+            "incident": 1989.84904,
+            "net_ac": 352.8548
+          }
+        },
+        "30": {
+          "glass": {
+            "absorbed": 1757.77985,
+            "clipped": 1.99122,
+            "incident": 2067.87535,
+            "net_ac": 342.34686
+          },
+          "selective": {
+            "absorbed": 1557.74815,
+            "clipped": 6.21617,
+            "incident": 2067.87535,
+            "net_ac": 365.07381
+          }
+        },
+        "45": {
+          "glass": {
+            "absorbed": 1730.08278,
+            "clipped": 1.98135,
+            "incident": 2035.13579,
+            "net_ac": 337.55169
+          },
+          "selective": {
+            "absorbed": 1533.0562,
+            "clipped": 5.81374,
+            "incident": 2035.13579,
+            "net_ac": 360.01672
+          }
+        },
+        "60": {
+          "glass": {
+            "absorbed": 1602.90581,
+            "clipped": 1.17732,
+            "incident": 1895.40667,
+            "net_ac": 314.56773
+          },
+          "selective": {
+            "absorbed": 1424.97577,
+            "clipped": 3.95487,
+            "incident": 1895.40667,
+            "net_ac": 337.22395
+          }
+        },
+        "beam_reclassified": 10.23428
+      }
+    }
+  },
+  "development_mean_net_ac": {
+    "0": 231.49799,
+    "15": 257.738085,
+    "30": 269.62854,
+    "45": 267.16024500000003,
+    "60": 250.54641750000002
+  },
+  "freeze_sha256": "a420659d5b80c346d54dc7b14935296a662ce5dfadb10a823588236dd96b80ea",
+  "parent_controls": 18,
+  "selected_tilt_deg": 30,
+  "study": "en01/south-tilt/1.0.0",
+  "transfer": {
+    "3/circumsolar": {
+      "glass": {
+        "gain_pct": {
+          "athens-2021": 15.14772,
+          "athens-2022": 15.24028,
+          "athens-2023": 16.4973,
+          "hamburg-2023": 22.3327,
+          "madrid-2023": 18.00186
+        },
+        "mean_pct": 17.44397
+      },
+      "selective": {
+        "gain_pct": {
+          "athens-2021": 13.50953,
+          "athens-2022": 13.65431,
+          "athens-2023": 14.91162,
+          "hamburg-2023": 20.15796,
+          "madrid-2023": 15.82045
+        },
+        "mean_pct": 15.61077
+      }
+    },
+    "3/isotropic": {
+      "glass": {
+        "gain_pct": {
+          "athens-2021": 13.08552,
+          "athens-2022": 13.23793,
+          "athens-2023": 14.43952,
+          "hamburg-2023": 17.27274,
+          "madrid-2023": 16.04898
+        },
+        "mean_pct": 14.81694
+      },
+      "selective": {
+        "gain_pct": {
+          "athens-2021": 11.64019,
+          "athens-2022": 11.84398,
+          "athens-2023": 13.04332,
+          "hamburg-2023": 15.48262,
+          "madrid-2023": 14.07015
+        },
+        "mean_pct": 13.21605
+      }
+    },
+    "8/circumsolar": {
+      "glass": {
+        "gain_pct": {
+          "athens-2021": 14.521,
+          "athens-2022": 14.62339,
+          "athens-2023": 15.74582,
+          "hamburg-2023": 21.67833,
+          "madrid-2023": 17.27367
+        },
+        "mean_pct": 16.76844
+      },
+      "selective": {
+        "gain_pct": {
+          "athens-2021": 12.91779,
+          "athens-2022": 13.06957,
+          "athens-2023": 14.20448,
+          "hamburg-2023": 19.56514,
+          "madrid-2023": 15.14995
+        },
+        "mean_pct": 14.98139
+      }
+    },
+    "8/isotropic": {
+      "glass": {
+        "gain_pct": {
+          "athens-2021": 12.46067,
+          "athens-2022": 12.62276,
+          "athens-2023": 13.68982,
+          "hamburg-2023": 16.6256,
+          "madrid-2023": 15.32376
+        },
+        "mean_pct": 14.14452
+      },
+      "selective": {
+        "gain_pct": {
+          "athens-2021": 11.04942,
+          "athens-2022": 11.26014,
+          "athens-2023": 12.33715,
+          "hamburg-2023": 14.89314,
+          "madrid-2023": 13.40113
+        },
+        "mean_pct": 12.5882
+      }
+    }
+  }
+}

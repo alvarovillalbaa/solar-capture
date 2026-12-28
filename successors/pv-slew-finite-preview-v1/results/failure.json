@@ -1,0 +1,14 @@
+{
+  "status": "FAILED_INDEPENDENT_AUDIT",
+  "study": "en01/pv-slew-finite-preview/1.0.0",
+  "freeze_sha256": "8a8d2cb5f34ea7862631e448ee2f9bf7e802ef87e00ff56f73a20107ec3d48c1",
+  "study_sha256": "d571910bd44f5cbc4e55a7a8782e9cf40979e44738af0d55bd8f7fa6624fee2b",
+  "byte_identical_replay_before_failure": true,
+  "incorrect_freeze_rejected_before_failure": true,
+  "replay_python": "3.11.16",
+  "audit_python": "3.12.14",
+  "stage": "Gitless finite-preview audit",
+  "error": "TypeError: evaluate() got an unexpected keyword argument 'compute'",
+  "cause": "audit_preview.py imported the predecessor's run_slew.evaluate instead of the finite-preview evaluator. The audit stopped before any independent path verification.",
+  "correction": "Bind the finite-preview evaluator explicitly in a successor method and reconcile its complete result payload with the first capture."
+}

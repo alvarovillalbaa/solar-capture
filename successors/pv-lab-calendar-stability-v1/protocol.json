@@ -1,0 +1,11 @@
+{
+  "study": "en01/pv-lab-calendar-stability/1.0.0",
+  "ranking_receipt_sha256": "447c280ce96272a9a8fedc7c59fc4bc2aa0797fd974a2dff472f20a8c880c39e",
+  "question": "Does the calibrated August MAE ordering of the three measured laboratory maps survive removal of one complete calendar day in July, August, or both?",
+  "source": "Keep all original July and August source rows, the measured matrix, fixed map formulas and the parent support screen. Use the calendar dates printed in the source files, including dates with zero available fit or score rows.",
+  "fit": "Fit the same lower weighted-median gain on retained July rectangular rows only. Run the full July calendar and each July calendar with one date absent. Freeze each set of three gains before any August scoring.",
+  "evaluation": "For each set of gains score the full August calendar and each August calendar with one date absent. Report the exact MAE and all tied leaders on all matched points, rectangular points and added triangle points. An empty evaluation cohort has no scores or leaders.",
+  "secondary": "Also compare one equal vote per nonempty August date with the original per-reading MAE using the full-July gains. Report the leader changes by which month has a date removed, and extreme pairwise MAE differences with their calendar witnesses.",
+  "audit": "Recompute all source dispositions and map outputs through the independent reader. Check each July gain against the exact lower weighted-median condition and recompute every retained August date aggregation.",
+  "limits": "Deterministic calendar-deletion sensitivity within one module and site on the same exposed July and August measurements. No independence, causal change, measurement calibration, population confidence interval, energy integration or seasonal transfer."
+}

@@ -1,0 +1,104 @@
+{
+  "modules": [
+    {
+      "module": "CIGS1-001",
+      "local_path": "raw/modules__CIGS1-001.txt"
+    },
+    {
+      "module": "CIGS39013",
+      "local_path": "raw/modules__CIGS39013.txt"
+    },
+    {
+      "module": "CIGS39017",
+      "local_path": "raw/modules__CIGS39017.txt"
+    },
+    {
+      "module": "CIGS8-001",
+      "local_path": "raw/modules__CIGS8-001.txt"
+    },
+    {
+      "module": "CdTe75638",
+      "local_path": "raw/modules__CdTe75638.txt"
+    },
+    {
+      "module": "CdTe75669",
+      "local_path": "raw/modules__CdTe75669.txt"
+    },
+    {
+      "module": "HIT05662",
+      "local_path": "raw/modules__HIT05662.txt"
+    },
+    {
+      "module": "HIT05667",
+      "local_path": "raw/modules__HIT05667.txt"
+    },
+    {
+      "module": "aSiTandem72-46",
+      "local_path": "raw/modules__aSiTandem72-46.txt"
+    },
+    {
+      "module": "aSiTandem90-31",
+      "local_path": "raw/modules__aSiTandem90-31.txt"
+    },
+    {
+      "module": "aSiTriple28324",
+      "local_path": "raw/modules__aSiTriple28324.txt"
+    },
+    {
+      "module": "aSiTriple28325",
+      "local_path": "raw/modules__aSiTriple28325.txt"
+    },
+    {
+      "module": "mSi0166",
+      "local_path": "raw/modules__mSi0166.txt"
+    },
+    {
+      "module": "mSi0188",
+      "local_path": "raw/modules__mSi0188.txt"
+    },
+    {
+      "module": "mSi0247",
+      "local_path": "raw/modules__mSi0247.txt"
+    },
+    {
+      "module": "mSi0251",
+      "local_path": "raw/modules__mSi0251.txt"
+    },
+    {
+      "module": "mSi460A8",
+      "local_path": "raw/modules__mSi460A8.txt"
+    },
+    {
+      "module": "mSi460BB",
+      "local_path": "raw/modules__mSi460BB.txt"
+    },
+    {
+      "module": "xSi11246",
+      "local_path": "raw/modules__xSi11246.txt"
+    },
+    {
+      "module": "xSi12922",
+      "local_path": "raw/modules__xSi12922.txt"
+    }
+  ],
+  "temperatures_C": [
+    "15",
+    "25",
+    "50",
+    "65"
+  ],
+  "irradiances_W_m2": [
+    "100",
+    "200",
+    "400",
+    "600",
+    "800",
+    "1000",
+    "1100"
+  ],
+  "calibration_irradiance_W_m2": "1000",
+  "reference_temperature_C": "25",
+  "comparison": "At each published nominal irradiance and temperature,use the native documented legacy two-branch DC shape with a newly calibrated module nominal rating and temperature coefficient. Source irradiance is compared directly to effective irradiance as an explicit laboratory point-model view;no optical,thermal,weather or native scenario admission.",
+  "source_scope": "Author-repackaged corrected laboratory tables,not original raw instrument traces or an untouched holdout. All20file bodies exposed before analysis freeze. Source date strings are naive labels,not UTC windows.",
+  "unused_metadata": "No source temp_coeffs,SAPM,ADR,source dates,serials or technology labels enter the fitted predictor;only the three calibration powers and temperatures at1000W/m2."
+}

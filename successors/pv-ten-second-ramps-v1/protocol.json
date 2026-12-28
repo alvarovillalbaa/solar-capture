@@ -1,0 +1,18 @@
+{
+  "version": "en01/pv-ten-second-ramps/1.0.0",
+  "dataset_doi": "10.48726/6hayh-x0h25",
+  "published_inverter_power_W": 4200,
+  "source_months": ["2023-06", "2023-07", "2023-08"],
+  "calibration_month": "2023-06",
+  "held_out_months": ["2023-07", "2023-08"],
+  "native_seconds": 10,
+  "coarse_seconds": 300,
+  "coarse_ramp_floor_W_per_minute": 1,
+  "active_window_W": 210,
+  "diagnostic_power_limit_W": 420,
+  "power_projection": "Sum the three finite signed phase means exactly in kW, round once to nearest mW with ties to even. Preserve blanks and raw sign in the projected CSV. The analysis uses nonnegative aggregate AC generation after flooring at zero.",
+  "windows": "Include every source-clock five-minute block starting on the five-minute grid of each day, from 00:00 through 23:50. Require all thirty energy bins plus the next boundary bin (31 values). Omit the final midnight-crossing block to keep calendar days and split labels disjoint. Preserve missing-window counts.",
+  "ramp_models": "Per day define R as its maximum endpoint change over complete five-minute windows divided by 300 seconds, with 1 W/min floor. Evaluate R and 2R on all 10-second secants and at every tag of the corresponding nonnegative cone envelopes. Fit one smallest multiplier at least 1 that covers every June within-window 10-second secant. Apply it without refitting to the held-out months. Day ramp values still use retrospective coarse observations.",
+  "reference_and_gate": "Compare an affine schedule through the two coarsened means with 30 left-labeled bin means. Compute energy from the sum of means times ten seconds. Compare individual bin means to the affine schedule evaluated at each bin midpoint. Flag absolute ten-second mean mismatch strictly above 420 W. Active results use windows with some reference bin at or above 210 W, regardless of endpoint power.",
+  "registration": "Source identity, author preprocessing scripts and file headers inspected first. Define all analysis rules before computing comparative scores. No household demand or grid-side meter values are used."
+}

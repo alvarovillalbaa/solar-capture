@@ -1,0 +1,43 @@
+{
+  "study": "en01/pv-cyprus-linked-thermal/1.0.1",
+  "parent_receipt_sha256": "44d7915b2c486b99668c84090e0f66600145ee8365c97fee368baa1035e56096",
+  "residual_targets_W_m2": [
+    "20",
+    "21"
+  ],
+  "linked_transfers": [
+    [
+      "2015-06-05T17:00:00",
+      7,
+      3
+    ],
+    [
+      "2015-06-05T17:00:00",
+      7,
+      1
+    ]
+  ],
+  "opposing_transfer": [
+    "2015-08-15T17:00:00",
+    3,
+    7
+  ],
+  "corridor_fractions": [
+    "1/2",
+    "1",
+    "3/4",
+    "1/4",
+    "0"
+  ],
+  "desired_width_per_K_per_15_min": "1/64000",
+  "search_width_per_K_per_15_min": "1/10000000",
+  "maximum_bisections": 9,
+  "scope": "Keep the prior global excluded endpoints and fixed archived inputs. Refine attainable upper endpoints by jointly choosing the two early irradiance corrections and a common June source coefficient. The remaining four clocks use the inherited feasible profile. Each proposed profile requires literal coefficient paths on all 48 episodes. A missed proposal supplies no global exclusion.",
+  "failed_attempt_files_sha256": {
+    "successors/pv-cyprus-linked-thermal-v1/freeze.json": "66b7bc4d635b0164987225265d896cabf38307e8ef2136eb45c6525ab39e9f09",
+    "successors/pv-cyprus-linked-thermal-v1/results/audit.json": "f66b1c1e0980aefa16b085fd260f58d2f7761808bf5c2972a60fe2f44881457b",
+    "successors/pv-cyprus-linked-thermal-v1/results/export-manifest.json": "a2bc6b86be3405c46dd3992c651e8c07bf8f092c868a6b8985edfca03b725741",
+    "successors/pv-cyprus-linked-thermal-v1/results/first-attempt.json": "ae4cd1762f896ed6c5f4ff147e1f09e0db577ce3ead55aaff1efee61048ca56a",
+    "successors/pv-cyprus-linked-thermal-v1/results/study.json": "dc991bda64d561c3fe11dea5c1f2ffae1cdca629e4b761fd9575ce583b5c44cd"
+  }
+}

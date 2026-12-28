@@ -1,0 +1,22 @@
+{
+  "independent_reference_AST_unchanged": [
+    "view_factors",
+    "rates",
+    "equilibrium",
+    "independent_simulate",
+    "analytic_convection"
+  ],
+  "new_corrected_matrix_executions": 0,
+  "physical_equations_domain_balance_and_accumulator_AST_unchanged": [
+    "_number",
+    "_beta",
+    "_validate",
+    "_weights",
+    "_powers",
+    "_net_heat",
+    "_equilibrium",
+    "_Accumulator",
+    "_ledger"
+  ],
+  "status": "PASS_STATIC_IMPLEMENTATION_SCOPE"
+}

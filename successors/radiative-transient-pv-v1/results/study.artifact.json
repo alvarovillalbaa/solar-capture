@@ -1,0 +1,35 @@
+{
+  "artifact_id": "EN-01:8be5d7cd7344ae7d339fee4699698600a9a7d6646629ed44994d759413f202b9",
+  "artifact_type": "RadiativeTransientPVSensitivity",
+  "evidence_class": "synthetic_fixture",
+  "limitations": [
+    "Authored module/weather sensitivity, no calibrated physical measurements or independent empirical validation.",
+    "First256runs complete and balances pass, but1of128registeredcoarse-refinement gates fails; overall numerical acceptance remains false.",
+    "Independent fine numerical agreement cannot erase primary refinement failure or establish a physical model-error bound.",
+    "No annual-yield/material-feasibility/operating authority; full storage and gross heat channels retained.",
+    "Gitless source export remains pending under storage reserve."
+  ],
+  "payload_path": "study.json",
+  "payload_schema": "en01-radiative-transient-pv-study/1.0.0",
+  "payload_sha256": "8be5d7cd7344ae7d339fee4699698600a9a7d6646629ed44994d759413f202b9",
+  "producer_version": "en01-radiative-transient-pv-study/1.0.0",
+  "project_id": "EN-01",
+  "provenance": {
+    "created_at": "2026-11-17T03:05:58.322335Z",
+    "parent_artifact_ids": [],
+    "producer_revision": "992f1ab5d938d841bcb320fb3d60d630defdaca98d3d2e2c71d50c3c8bff1e85",
+    "source_refs": [
+      "Barry2020 DOI10.5194/asr-17-165-2020 AppendixA1",
+      "NIST CODATA Stefan-Boltzmann constant",
+      "matrix.json SHA256 05a7d4b3bdc4684855ffbee87079b2550358bf5aba6c7780f94a6e32fbdcbd5e",
+      "protocol.json SHA256 aec02aeb07e807772dc119df0786910f83a43dbceefbfc75e22e1f6d4a409364"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "energy": "J",
+    "irradiance": "W/m2",
+    "temperature": "K",
+    "time": "s"
+  }
+}

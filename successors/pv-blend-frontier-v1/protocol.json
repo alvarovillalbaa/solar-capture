@@ -1,0 +1,21 @@
+{
+  "version": "en01/pv-blend-frontier/1.0.0",
+  "question": "Can a blend of beginning-weather thermal-memory and steady forecasts reduce worst error without raising mean absolute error?",
+  "registration": "Exploratory reuse of an exposed July module-month and the accepted chronological forecasts. Freeze before evaluating the blend frontier on these forecasts.",
+  "source_files_sha256": {
+    "successors/pv-memory-transfer-v1/freeze.json": "ab7a53c171f9e70e09b03a35454a413b793c8942b2ae856e4d04a69a8be69d6b",
+    "successors/pv-memory-transfer-v1/protocol.json": "ee17fc6939a972573c6cc1d6c414805971cfb901052a460017057cbb064c0801",
+    "successors/pv-memory-transfer-v1/results/study.json": "e98aea21a94af5b51720e6bb3d1124d224b419118895a25e83aac600570fcd19",
+    "successors/pv-memory-transfer-v1/results/audit.json": "076ae4c1845d440054d1fbfff9b28f649b11453b028917fde34711b2ed7674c0"
+  },
+  "folds": [[8,14],[15,21],[22,31]],
+  "cohort": {"literal_rows":3372,"refused_rows":226,"source_links":3073,"test_links":2241,"test_segments":65,"folds":3},
+  "weights": "One real weight in [0,1] on the already-recursed memory temperature; the complement weights steady. Define the finite-trace predictor as the rational mean of the four directed midpoint-forecast ticks. All weather is from the left endpoint. Use the earlier segment-start measurement only where the accepted forecast restarts.",
+  "training_choices": [
+    "minimax_at_steady_mae",
+    "mae_at_steady_worst"
+  ],
+  "train_rule": "Apply each rule to forecast trajectories recursively generated from the available prefix, using the prefix-fitted arms. Minimize the named error while holding the other at or below the steady prefix score. Break ties by the smallest memory weight. Freeze this weight at the fold boundary and score all subsequent links without reselection.",
+  "retrospective_diagnostics": "Compute the complete minimum-mean frontier against a worst-error cap at each fold, pooling one common weight or independently selecting one weight per fold. These diagnostics use test observations and are not causal choices.",
+  "scope": "One exposed module-month and fixed emitted forecasts. New sites, intervals with no starting temperature, sensor synchronization, and electrical energy transfer require separate evidence."
+}

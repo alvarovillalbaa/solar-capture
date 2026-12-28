@@ -1,0 +1,10 @@
+{
+  "endpoint": "https://re.jrc.ec.europa.eu/api/v5_3/seriescalc",
+  "common_query": {"angle": "30", "aspect": "0", "browser": "0", "components": "1", "endyear": "2023", "optimalangles": "0", "optimalinclination": "0", "outputformat": "json", "pvcalculation": "0", "raddatabase": "PVGIS-ERA5", "startyear": "2021", "trackingtype": "0", "usehorizon": "0"},
+  "sites": [
+    {"id": "madrid", "latitude_exact": "40.417", "longitude_exact": "-3.704"},
+    {"id": "hamburg", "latitude_exact": "53.551", "longitude_exact": "9.994"},
+    {"id": "athens", "latitude_exact": "37.984", "longitude_exact": "23.728"}
+  ],
+  "geometry": "PVGISaspect0=south;legacyazimuth180=south. Fixed tilt30degrees. Request already-transposed POAcomponents;never reproject them or reconstruct DNI."
+}

@@ -1,0 +1,403 @@
+{
+  "status": "PASS",
+  "date": "2026-11-28",
+  "published_scientific_counts_version": "en01/pv-slew-losses/1.0.1",
+  "parent_receipt": {
+    "path": "docs/results/2026/11-28/pv-slew-converter-verification.json",
+    "sha256": "943ca41a896f68e7fedc528f8a77e94a57c1f4e1df56fc89b9468d49f0382cee"
+  },
+  "source_artifact": {
+    "taltech_dataset_doi": "10.48726/6hayh-x0h25",
+    "projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+    "en03_efficiency_reference": {
+      "path": "energy-orchestration/successors/pv-cyclic-resolution-v1/protocol.json",
+      "sha256": "6140edb3f9f46b795b5d9aa86f6899418701b737ae9a92ef613ebb8abc3ae36b",
+      "round_trip_efficiency": "81/100"
+    }
+  },
+  "first_capture": {
+    "path": "successors/pv-slew-losses-v1/results/study.json",
+    "sha256": "ac2145e8cdadd248f6a50aabe53b234de06b3ff827c670f22c7cdabe83842aa0",
+    "summary_classification": "superseded by energy-defined counts in 1.0.1",
+    "energy_and_dispatch_bounds": "retained"
+  },
+  "corrected_capture": {
+    "path": "successors/pv-slew-losses-v1-0-1/results/study.json",
+    "sha256": "d9c96c5826074273c58d847a763073af6c753a794f3598d673468d9f33ee0a22",
+    "added_full_runs": {
+      "above_cap": {
+        "1": [],
+        "19/20": [
+          [
+            "2023-07-19",
+            0
+          ],
+          [
+            "2023-08-19",
+            0
+          ]
+        ],
+        "81/100": [
+          [
+            "2023-07-19",
+            0
+          ],
+          [
+            "2023-08-19",
+            0
+          ]
+        ],
+        "9/10": [
+          [
+            "2023-07-19",
+            0
+          ],
+          [
+            "2023-08-19",
+            0
+          ]
+        ]
+      },
+      "capped": {
+        "1": [],
+        "19/20": [
+          [
+            "2023-06-13",
+            0
+          ],
+          [
+            "2023-07-19",
+            0
+          ],
+          [
+            "2023-08-19",
+            0
+          ]
+        ],
+        "81/100": [
+          [
+            "2023-06-13",
+            0
+          ],
+          [
+            "2023-07-19",
+            0
+          ],
+          [
+            "2023-08-19",
+            0
+          ]
+        ],
+        "9/10": [
+          [
+            "2023-06-13",
+            0
+          ],
+          [
+            "2023-07-19",
+            0
+          ],
+          [
+            "2023-08-19",
+            0
+          ]
+        ]
+      }
+    }
+  },
+  "primary": {
+    "run_count": 100,
+    "native_bins": 785610,
+    "cap_W": 2100,
+    "ramp_W_per_min": 420,
+    "converter_W": 1015,
+    "usable_stock_Wh": "11379/100",
+    "initial_and_final_stock_Wh": "57207/1000",
+    "unbuffered_loss_Wh": "2126823/40",
+    "corrected_summary": {
+      "above_cap": {
+        "1": {
+          "family_loss_lower_Wh": "0",
+          "full_runs_excluded": 0,
+          "full_runs_open": 0,
+          "full_runs_witnessed": 100,
+          "universal_necessary_loss_Wh": "0",
+          "witness_loss_Wh": "0"
+        },
+        "19/20": {
+          "family_loss_lower_Wh": "834379/36864",
+          "full_runs_excluded": 3,
+          "full_runs_open": 2,
+          "full_runs_witnessed": 95,
+          "universal_necessary_loss_Wh": "3937/2808",
+          "witness_loss_Wh": "534117737/23592960"
+        },
+        "81/100": {
+          "family_loss_lower_Wh": "1295814293/11796480",
+          "full_runs_excluded": 4,
+          "full_runs_open": 4,
+          "full_runs_witnessed": 92,
+          "universal_necessary_loss_Wh": "904241/65160",
+          "witness_loss_Wh": "2591843647/23592960"
+        },
+        "9/10": {
+          "family_loss_lower_Wh": "56505353/1179648",
+          "full_runs_excluded": 4,
+          "full_runs_open": 1,
+          "full_runs_witnessed": 95,
+          "universal_necessary_loss_Wh": "24239/6840",
+          "witness_loss_Wh": "1130222237/23592960"
+        }
+      },
+      "capped": {
+        "1": {
+          "family_loss_lower_Wh": "0",
+          "full_runs_excluded": 0,
+          "full_runs_open": 0,
+          "full_runs_witnessed": 100,
+          "universal_necessary_loss_Wh": "0",
+          "witness_loss_Wh": "0"
+        },
+        "19/20": {
+          "family_loss_lower_Wh": "2777237995/1572864",
+          "full_runs_excluded": 96,
+          "full_runs_open": 0,
+          "full_runs_witnessed": 4,
+          "universal_necessary_loss_Wh": "39683191/56160",
+          "witness_loss_Wh": "3473142611/1966080"
+        },
+        "81/100": {
+          "family_loss_lower_Wh": "40697270903/5898240",
+          "full_runs_excluded": 96,
+          "full_runs_open": 0,
+          "full_runs_witnessed": 4,
+          "universal_necessary_loss_Wh": "23558974/8145",
+          "witness_loss_Wh": "162808225019/23592960"
+        },
+        "9/10": {
+          "family_loss_lower_Wh": "13955156377/3932160",
+          "full_runs_excluded": 96,
+          "full_runs_open": 0,
+          "full_runs_witnessed": 4,
+          "universal_necessary_loss_Wh": "1239946/855",
+          "witness_loss_Wh": "27916693223/7864320"
+        }
+      }
+    }
+  },
+  "checks": {
+    "native_owner_verification": {
+      "CLI": "PASS",
+      "annual_traces_independently_integrated": 18,
+      "counts": {
+        "cold-windy": {
+          "failed": 0,
+          "incomplete": 0,
+          "infeasible": 0,
+          "valid": 10
+        },
+        "cool-clean": {
+          "failed": 0,
+          "incomplete": 0,
+          "infeasible": 0,
+          "valid": 10
+        },
+        "high-albedo": {
+          "failed": 0,
+          "incomplete": 0,
+          "infeasible": 0,
+          "valid": 10
+        },
+        "holdout": {
+          "failed": 0,
+          "incomplete": 0,
+          "infeasible": 0,
+          "valid": 60
+        },
+        "hot-lossy": {
+          "failed": 0,
+          "incomplete": 0,
+          "infeasible": 0,
+          "valid": 10
+        },
+        "hot-still": {
+          "failed": 0,
+          "incomplete": 0,
+          "infeasible": 0,
+          "valid": 10
+        },
+        "irradiance-extreme": {
+          "failed": 0,
+          "incomplete": 0,
+          "infeasible": 0,
+          "valid": 10
+        },
+        "low-albedo": {
+          "failed": 0,
+          "incomplete": 0,
+          "infeasible": 0,
+          "valid": 10
+        },
+        "missing-week": {
+          "failed": 0,
+          "incomplete": 10,
+          "infeasible": 0,
+          "valid": 0
+        },
+        "optical-only": {
+          "failed": 0,
+          "incomplete": 0,
+          "infeasible": 0,
+          "valid": 10
+        },
+        "outage": {
+          "failed": 0,
+          "incomplete": 0,
+          "infeasible": 0,
+          "valid": 10
+        },
+        "pilot": {
+          "failed": 0,
+          "incomplete": 36,
+          "infeasible": 0,
+          "valid": 0
+        },
+        "search": {
+          "failed": 0,
+          "incomplete": 0,
+          "infeasible": 0,
+          "valid": 48
+        },
+        "soiled-shaded": {
+          "failed": 0,
+          "incomplete": 0,
+          "infeasible": 0,
+          "valid": 10
+        }
+      },
+      "empirical_validation": false,
+      "fnd01_envelopes": 17,
+      "fresh_installation": false,
+      "human_review": false,
+      "max_normalized_integration_discrepancy": 0,
+      "provider_calls": 0,
+      "python": "3.11.8",
+      "scheduled_rows_replayed": 254,
+      "spend_EUR": 0,
+      "status": "PASS",
+      "table_and_figure": "PASS",
+      "tamper_rejection": "PASS",
+      "unit_tests": 20
+    },
+    "dispatch_audit": {
+      "closing_bin_positions_checked": 6284880,
+      "closing_dispatch_accounting": {
+        "above_cap|1": {
+          "delivered_discharge_Wh": "106172873308579544882091465560364557659477949389437556174196168166530988071005070457089223704393179350490662448999712070937091523995044069672427/3007766864368372589878955560660504351371684072002601726255263663423057056938430202889247979705301506940663639907435915199779357521373401600",
+          "spill_from_admitted_input_Wh": "26302372/45",
+          "storage_loss_Wh": "0"
+        },
+        "above_cap|19/20": {
+          "delivered_discharge_Wh": "216341797417156994657535217843417442618188349279555531757014607015424867040738914223437772743145844694084091259810030966650523869411402370479636479/6159906538226427064072100988232712911609208979461328335370779982690420852609905055517179862436457486214479134530428754329148124203772726476800",
+          "spill_from_admitted_input_Wh": "68194816966194790999185184545049040186162584058714075405368085284041384884775604626807791463139861092666434567396560922106404167220768008448887907231/117038224226302114217369918776421545320574970609765238372044819671117996199588196054826417386292692238075103556078146332253814359871681803059200",
+          "storage_loss_Wh": "216341797417156994657535217843417442618188349279555531757014607015424867040738914223437772743145844694084091259810030966650523869411402370479636479/117038224226302114217369918776421545320574970609765238372044819671117996199588196054826417386292692238075103556078146332253814359871681803059200"
+        },
+        "above_cap|81/100": {
+          "delivered_discharge_Wh": "429354581371038873302898078361720949508587820891320106371714150415122446828596867733422308580137094450059239861123720561114138645780660440296243723/12319813076452854128144201976465425823218417958922656670741559965380841705219810111034359724872914972428958269060857508658296248407545452953600",
+          "spill_from_admitted_input_Wh": "575224441156126524712207076885540588559376343116842462360303330323977998893290044621187267136285102610168999657001353898635030117274853831553203648443/997904859192681184379680360093699491680691854672735190330066357195848178122804618993783137714706112766745619793929458201321996121011181689241600",
+          "storage_loss_Wh": "8157737046049738592755063488872698040663168596935082021062568857887326489743340486935023863022604794551125557361350690661168634269832548365628630737/997904859192681184379680360093699491680691854672735190330066357195848178122804618993783137714706112766745619793929458201321996121011181689241600"
+        },
+        "above_cap|9/10": {
+          "delivered_discharge_Wh": "431777294750930561516466761300441536732751929102750572691155713457266048008771739313251011975145057851327718108930106480908524932165188428400779877/12319813076452854128144201976465425823218417958922656670741559965380841705219810111034359724872914972428958269060857508658296248407545452953600",
+          "spill_from_admitted_input_Wh": "64381595639517396539115087364189385529571591881670005251222906196947754903102810080386621231289352183722184868524899023446667295130775042141148675743/110878317688075687153297817788188832408965761630303910036674039688427575346978290999309237523856234751860624421547717577924666235667909076582400",
+          "storage_loss_Wh": "431777294750930561516466761300441536732751929102750572691155713457266048008771739313251011975145057851327718108930106480908524932165188428400779877/110878317688075687153297817788188832408965761630303910036674039688427575346978290999309237523856234751860624421547717577924666235667909076582400"
+        },
+        "capped|1": {
+          "delivered_discharge_Wh": "106172873308579544882091465560364557659477949389437556174196168166530988071005070457089223704393179350490662448999712070937091523995044069672427/3007766864368372589878955560660504351371684072002601726255263663423057056938430202889247979705301506940663639907435915199779357521373401600",
+          "spill_from_admitted_input_Wh": "0",
+          "storage_loss_Wh": "0"
+        },
+        "capped|19/20": {
+          "delivered_discharge_Wh": "36820180294807551167987263825567617013291571594587192633295742550893411449178896797853469081294391693365092223624014370692804699597229745752906866167/1101536228012255192634069823778085132428940899856614008207480655728169375996124198163072163635695926946589209939559024303565311622321711087616000",
+          "spill_from_admitted_input_Wh": "151893990227610908390413314195587508938509993629516828991240223452901805190696985857826138447889335804371896312222433154265804818970203917389050633/20929188332232848660047326651783617516149877097275666155942132458835218143926359765098371109078222611985194988851621461767740920824112510664704000",
+          "storage_loss_Wh": "36820180294807551167987263825567617013291571594587192633295742550893411449178896797853469081294391693365092223624014370692804699597229745752906866167/20929188332232848660047326651783617516149877097275666155942132458835218143926359765098371109078222611985194988851621461767740920824112510664704000"
+        },
+        "capped|81/100": {
+          "delivered_discharge_Wh": "11015089983791520850522401836780063997284530650760626881068742705452315572629552289155124092045021360596322262928869420055661336038774660032374404547/379583429923141992056334871707313119958621526301941313639064280014436744431096852069707299631219542393757092614307501618120479004989238280192000",
+          "spill_from_admitted_input_Wh": "151808648292100402717302192023441755259425519753393435352988529504943324507704190504250691248813582249416433452480410987862954011273729730788496653/1618224095988131650345427610962755932455175980550381389724431930587861910469412895665594277375199101783911815882047770056197831547585700036608000",
+          "storage_loss_Wh": "11015089983791520850522401836780063997284530650760626881068742705452315572629552289155124092045021360596322262928869420055661336038774660032374404547/1618224095988131650345427610962755932455175980550381389724431930587861910469412895665594277375199101783911815882047770056197831547585700036608000"
+        },
+        "capped|9/10": {
+          "delivered_discharge_Wh": "25896844968241937009081286156353182806392119720356018045246734962399889581397149127316192645181233541295048505563279941634651592930367864180921557571/814178951139492968468660304531628141360521534676627745196833528146907799649309189946618555730731772090957242129239278833070012938237786456064000",
+          "spill_from_admitted_input_Wh": "114641856844807086345504246715992368025785164195114085372558276748777623126751827442702427604144885938540568684581080030432839836460822404149688829/7327610560255436716217942740784653272244693812089649706771501753322170196843782709519567001576585948818615179163153509497630116444140078104576000",
+          "storage_loss_Wh": "25896844968241937009081286156353182806392119720356018045246734962399889581397149127316192645181233541295048505563279941634651592930367864180921557571/7327610560255436716217942740784653272244693812089649706771501753322170196843782709519567001576585948818615179163153509497630116444140078104576000"
+        }
+      },
+      "closing_paths_checked": 800,
+      "disjoint_contrasts_checked": 10716,
+      "first_unattainable_ticks": 321,
+      "source_runs_checked": 100,
+      "status": "PASS",
+      "study_sha256": "ac2145e8cdadd248f6a50aabe53b234de06b3ff827c670f22c7cdabe83842aa0"
+    },
+    "count_audit": {
+      "run_cases_checked": 800,
+      "status": "PASS",
+      "study_sha256": "d9c96c5826074273c58d847a763073af6c753a794f3598d673468d9f33ee0a22"
+    },
+    "isolated_replay": {
+      "audit_hook_denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "write",
+        "mkdir"
+      ],
+      "audit_python": "3.12.14",
+      "byte_identical_replay": true,
+      "corrected_replay_byte_identical": true,
+      "external_parameter_reference": {
+        "path": "energy-orchestration/successors/pv-cyclic-resolution-v1/protocol.json",
+        "round_trip_efficiency": "81/100",
+        "sha256": "6140edb3f9f46b795b5d9aa86f6899418701b737ae9a92ef613ebb8abc3ae36b"
+      },
+      "focused_tests_per_runtime": 5,
+      "fresh_installation": false,
+      "gitless": true,
+      "logical_bytes": 12491905,
+      "payload_bytes_copied": 0,
+      "replay_python": "3.11.16",
+      "source_and_stage_hashes_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong outcome pin"
+      ],
+      "temporary_tree_removed": true
+    },
+    "staged_file_count": 79
+  },
+  "boundary": "One-site measured inverter means with finite retrospective AC-deliverable stock, constant assumed round-trip efficiency, fixed reserve and no gap transfers. Four full-recovery cases remain open with above-cap input at 81 percent. Installation and field performance are unverified.",
+  "files_sha256": {
+    "docs/results/2026/11-28/pv-slew-losses-findings.md": "848387a3d6b1c9cbe75404ebb05759b1910fb3089e8f7c0de9dce53e3da0b35f",
+    "successors/pv-slew-losses-v1/README.md": "d74727afe4baab19a1a2201d878d366d496068061e249e6dc1cfd1a6181c50b5",
+    "successors/pv-slew-losses-v1/audit_losses.py": "8393fa6eada728ba3b81f118bffde4cebd8fff39ce03bffcd42aa5b296837405",
+    "successors/pv-slew-losses-v1/freeze.json": "0729b41504ac172e2f8ae5625bd6df7c6d5d480b42a84ff3353268c146a65b23",
+    "successors/pv-slew-losses-v1/losses.py": "b23c8bdc387650f18f628f65b5757ebd2b558b98be0d28e9a044500ccf3fd855",
+    "successors/pv-slew-losses-v1/protocol.json": "76786276d9b7acb8fd5b741d4b9978dec4a1abea093d979bd4f13fcab5d626f9",
+    "successors/pv-slew-losses-v1/results/audit.json": "5b41218ecb15eed17432ff46f0a8cccd27e2ffc11aea82dcc031d64954b649c8",
+    "successors/pv-slew-losses-v1/results/first-attempt.json": "697e4b36dd914dbf9936ea01b7d8911f70c40da7d9ae8c729ac60074f1e2e21f",
+    "successors/pv-slew-losses-v1/results/study.json": "ac2145e8cdadd248f6a50aabe53b234de06b3ff827c670f22c7cdabe83842aa0",
+    "successors/pv-slew-losses-v1/run_losses.py": "38f9f16480e83fa499e3be8c6f6c75b3f721c1f951c89f089d41095143f33386",
+    "successors/pv-slew-losses-v1/tests/test_losses.py": "fe8ed0dd7b39982e437d8f4c598d8b89a53bf287b80f0765bf8485acb906cb67",
+    "successors/pv-slew-losses-v1-0-1/README.md": "9c1a6507cf8dd35f47ed634db98b6ae6ca5efdfcfeb5ac75d475b635f2daeb70",
+    "successors/pv-slew-losses-v1-0-1/freeze.json": "918d09a4f044bc288c02f8aa621ea9e78e441bb012f4246aeaa24444da3896f5",
+    "successors/pv-slew-losses-v1-0-1/protocol.json": "98e207c6c5401929bd8d828957f5a5c461815ca4a663f32842d9ff1c5f30235a",
+    "successors/pv-slew-losses-v1-0-1/recount.py": "49cc757308dac033f8859fa987131ee7e7410c901350c8169602583011729f9c",
+    "successors/pv-slew-losses-v1-0-1/results/audit.json": "5b5955917e5a0f2225accf1c766156cc55b141d385df79999aa0d6a64eaf0590",
+    "successors/pv-slew-losses-v1-0-1/results/export-manifest.json": "8e9ff408d5e987541ca378a8c2c7fad10fb36157dbea8eb0dfbe89a675a0064e",
+    "successors/pv-slew-losses-v1-0-1/results/first-attempt.json": "7424fd7e36511ce9f74707e07fa261c1f4f00bc096614133c485d23d63bcde65",
+    "successors/pv-slew-losses-v1-0-1/results/study.json": "d9c96c5826074273c58d847a763073af6c753a794f3598d673468d9f33ee0a22",
+    "successors/pv-slew-losses-v1-0-1/tests/test_recount.py": "e7b8b7e85f534b6c16f61d4a595ab1de40d04d8c53c70c29dfaacdd8fb3a3431"
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "study": "en01/pv-cyprus-linked-thermal/1.0.1",
+  "status": "PASS",
+  "freeze_sha256": "d48622d016887d352a507931464b31754e4dfeaced9c443e849ab29d5b279e84",
+  "source": {
+    "dataset": "https://zenodo.org/records/15779578",
+    "doi": "10.5281/zenodo.15779578",
+    "archived_episodes": 48,
+    "parent_receipt": "docs/results/2026/11-27/pv-cyprus-gamma-profile-verification.json",
+    "parent_receipt_sha256": "44d7915b2c486b99668c84090e0f66600145ee8365c97fee368baa1035e56096"
+  },
+  "primary": {
+    "excluded_and_feasible_drift_per_K_per_15_min_by_W_m2": {
+      "20": [
+        "130840941/134217728000",
+        "130849133/134217728000"
+      ],
+      "21": [
+        "78136769/134217728000",
+        "78144961/134217728000"
+      ]
+    },
+    "rounded_outward": {
+      "20": [
+        0.00097484,
+        0.000974903
+      ],
+      "21": [
+        0.000582164,
+        0.000582226
+      ]
+    },
+    "interval_width_exact": "1/16384000",
+    "interval_width_reduction_percent": {
+      "20": 99.83,
+      "21": 99.9
+    },
+    "desired_width": "1/64000",
+    "rate_enclosures_meeting_desired_width": 2,
+    "inherited_strict_exclusions": 2,
+    "linked_profile_constructions": 2,
+    "rates_with_feasible_profiles": 18
+  },
+  "first_attempt": {
+    "version": "1.0.0",
+    "status": "METHOD_ERROR",
+    "cause": "Wrong sign for the positive-temperature receiver extremum",
+    "rates_without_a_proposed_profile": 19,
+    "excluded_endpoints_unchanged": true,
+    "isolated_stage": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "file write",
+        "directory creation"
+      ],
+      "duplicated_payload_bytes": 0,
+      "file_count": 107,
+      "gitless": true,
+      "independent_audit": true,
+      "logical_bytes": 8315638,
+      "method": "Same-volume hard links under a write-denying Python audit hook",
+      "replay_runtime": "3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin",
+        "out-of-cap irradiance correction",
+        "out-of-domain thermal witness"
+      ]
+    },
+    "files_sha256": {
+      "successors/pv-cyprus-linked-thermal-v1/freeze.json": "66b7bc4d635b0164987225265d896cabf38307e8ef2136eb45c6525ab39e9f09",
+      "successors/pv-cyprus-linked-thermal-v1/results/audit.json": "f66b1c1e0980aefa16b085fd260f58d2f7761808bf5c2972a60fe2f44881457b",
+      "successors/pv-cyprus-linked-thermal-v1/results/export-manifest.json": "a2bc6b86be3405c46dd3992c651e8c07bf8f092c868a6b8985edfca03b725741",
+      "successors/pv-cyprus-linked-thermal-v1/results/first-attempt.json": "ae4cd1762f896ed6c5f4ff147e1f09e0db577ce3ead55aaff1efee61048ca56a",
+      "successors/pv-cyprus-linked-thermal-v1/results/study.json": "dc991bda64d561c3fe11dea5c1f2ffae1cdca629e4b761fd9575ce583b5c44cd"
+    }
+  },
+  "checks": {
+    "focused_tests_per_runtime": 5,
+    "focused_runtimes": [
+      "3.11.16",
+      "3.12.14"
+    ],
+    "capture_runtime": "3.12.14",
+    "literal_episode_witnesses": 96,
+    "isolated_stage": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "file write",
+        "directory creation"
+      ],
+      "duplicated_payload_bytes": 0,
+      "file_count": 113,
+      "gitless": true,
+      "independent_audit": true,
+      "logical_bytes": 8364851,
+      "method": "Same-volume hard links under a write-denying Python audit hook",
+      "replay_runtime": "3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin",
+        "out-of-cap irradiance correction",
+        "out-of-domain thermal witness",
+        "out-of-domain common source coefficient"
+      ]
+    },
+    "native_unit_tests": 20,
+    "native_verifier_python": "3.14.7",
+    "native_synthetic_replays": 254,
+    "native_independent_annual_integrals": 18,
+    "native_fnd01_envelopes": 17,
+    "native_cli_figures_and_tamper": "PASS",
+    "fresh_installation": false,
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/pv-cyprus-linked-thermal-v1-0-1/freeze.json": "d48622d016887d352a507931464b31754e4dfeaced9c443e849ab29d5b279e84",
+    "successors/pv-cyprus-linked-thermal-v1-0-1/results/first-attempt.json": "319e867888649d72816e91d1e191ac1317475c149055a4ffc1eb27e373fc41ee",
+    "successors/pv-cyprus-linked-thermal-v1-0-1/results/study.json": "9e29f7f853f6c08be509a5ccf3251987cff2db372b055726df6534f32378381c",
+    "successors/pv-cyprus-linked-thermal-v1-0-1/results/audit.json": "0cc77f1a69cc75e2c61e5c8077d423f681780a891d591cef843136b8b2720512",
+    "successors/pv-cyprus-linked-thermal-v1-0-1/results/export-manifest.json": "4303e90e20be1420200c5a2a4df7e3e22aee6490cffed72e4b369518cf6286c3",
+    "successors/pv-cyprus-linked-thermal-v1-0-1/deviation.md": "3561d3c3258cf9fd75816cfc9fbe51d9eabd9d807db8c62f920ad27cdb6c1895",
+    "docs/results/2026/11-27/pv-cyprus-linked-thermal-findings.md": "0550327ca00dbfac5c01071faeeeddaf6cbee5acdf9f06debd3c088fe58ceb16"
+  },
+  "evidence_boundary": "Retrospective fit on the inherited archive. The two enclosures meet numerical resolution. Independent evidence for physical coefficient drift and instrument calibration remains pending."
+}

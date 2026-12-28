@@ -1,0 +1,8 @@
+{
+  "version": "en01/two-node-pv/1.0.0",
+  "parent": "EN01-radiative-transient-pv-v1.0.1",
+  "reason": "The source equates active/cell and module-back temperatures. Finite internal conductance can change the active temperature and make a rear-temperature electrical readout biased.",
+  "changed": ["Two lumped active/front and rear proxy states", "Authored internal conductance and capacity partition", "Separate node energy ledgers", "Rear-temperature electrical readout diagnostic"],
+  "preserved": ["All32exposed source inputs and first outcomes", "Total capacity and combined convection", "Face emissivities and sky/ground view factors", "Potential DC extraction and downstream electrical limits"],
+  "not_claimed": ["Calibrated physical layer stack", "Physical sensor-to-cell mapping", "New holdout or observations", "Material improvement", "Annual yield or operating authority"]
+}

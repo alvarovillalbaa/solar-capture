@@ -1,0 +1,12 @@
+{
+  "schema_version": "two-node-pv-correction-development/1.0.2",
+  "development_evidence": "Exposed retained1.0.0/1.0.1first outcomes and authored T2 controls;not new physical data or a holdout.",
+  "authored_controls_per_runtime": 20,
+  "new_corrected_source_matrix_executed_before_freeze": false,
+  "parameter_gate_case_or_metric_changes": false,
+  "primary_physics_RK4_energy_code_unchanged": true,
+  "independent_ODE_Heun_quadrature_code_unchanged": true,
+  "independent_step_changed": false,
+  "new_control_scope": "Metadata admission for230400-step primary cases;refuse CPU work beyond the explicit250000-step caps.",
+  "resource_policy": "Existing stdlib runtimes,constant-memory/blockwise accumulation and three pure workers;no installation,large build,source export or Storage Guard override."
+}

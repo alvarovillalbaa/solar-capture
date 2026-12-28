@@ -1,0 +1,19 @@
+{
+  "version": "en01/pv-cyprus-irradiance/1.0.0",
+  "question": "Does a June-trained same-clock profile and recent irradiance history reduce July–August 15-minute irradiance and DC MAE on the inherited Cyprus links?",
+  "registration": "The thermal and DC comparison aggregates and publisher archive metadata were exposed. Freeze this design and implementation before training, selecting weights or evaluating the new forecasts.",
+  "parent_receipt_sha256": "360a0e4024399098476514e1149466ac65a083ce43cfc8fbd1f8cbe408860b7e",
+  "profile_start": "2015-06-01",
+  "selection_start": "2015-06-21",
+  "selection_end_exclusive": "2015-07-01",
+  "minimum_bin_observations": 5,
+  "level_weights": ["1/2", "3/4", "1"],
+  "slope_weights": ["-1/2", "-1/4", "0", "1/4", "1/2"],
+  "profile": "Take per-clock median Gpoa from June 1–20 rows within the inherited irradiance screen, independent of temperature, wind and power. Use the archived day and clock labels as printed.",
+  "prediction": "Let B be the June profile and D=Gpoa-B. Use B(end)+a*D(origin)+b*(D(origin)-D(previous)). Use the previous label exactly 900 seconds before origin on the same day within the inherited irradiance screen. The end label is the scheduled horizon. No end observation enters a causal arm. On missing prior irradiance or profile support return origin irradiance. Clamp trend and profile predictions to the inherited range, 0–2000 W/m2.",
+  "controls": "Origin irradiance persistence, last raw difference extrapolation with persistence fallback, profile with a=1 and b=0, and retrospective realized ending irradiance. Also retain the parent measured origin DC persistence metric.",
+  "selection": "Select the smallest unweighted irradiance MAE over the inherited daylight admission on June 21–30. Prefer larger a, then smaller absolute b, then smaller signed b for ties. Do not refit the profile or weights once selected.",
+  "comparison": "Use the exact paired July–August role from the parent DC study. Score irradiance and point DC errors at the parent's default coefficient and frozen scale, with both recursive thermal arms. Report pooled and per-month MAE, bias and maximum error, group-wise daily MAE wins, and coverage of the previous step. Report the fraction of the fixed-temperature DC MAE gap recovered against the realized irradiance comparator.",
+  "primary": "Require strictly lower pooled irradiance MAE and strictly lower ending-calibrated thermal-arm DC MAE in each of July and August, each versus origin irradiance persistence. Retain every outcome regardless of whether the criterion is met.",
+  "limits": "Archived complete cases from one installation, point labels and an idealized electrical map. Available at origin means at or before the printed source label. Sensor timing, production forecast latency, sites, seasons and AC yield require separate evidence."
+}

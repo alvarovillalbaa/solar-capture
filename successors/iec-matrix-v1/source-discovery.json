@@ -1,0 +1,418 @@
+{
+  "commit": {
+    "date": "2024-02-13T20:34:43Z",
+    "provider_signature_verified": true,
+    "provider_verification_reason": "valid",
+    "sha": "7618782d59335f91305b93f1be21a47a7569df0b",
+    "tree": "7f7c2ea606b0c02a5710a4e52148ed153a77d52f"
+  },
+  "git_tree": {
+    "sha": "7f7c2ea606b0c02a5710a4e52148ed153a77d52f",
+    "tree": [
+      {
+        "mode": "100644",
+        "path": ".gitignore",
+        "sha": "894a44cc066a027465cd26d634948d56d13af9af",
+        "size": 1203,
+        "type": "blob",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/blobs/894a44cc066a027465cd26d634948d56d13af9af"
+      },
+      {
+        "mode": "100644",
+        "path": "LICENSE",
+        "sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+        "size": 35149,
+        "type": "blob",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/blobs/f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+      },
+      {
+        "mode": "100644",
+        "path": "README.md",
+        "sha": "c00922c8b68ce816cd253e32c02e01ab475a0634",
+        "size": 4465,
+        "type": "blob",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/blobs/c00922c8b68ce816cd253e32c02e01ab475a0634"
+      },
+      {
+        "mode": "100644",
+        "path": "_config.yml",
+        "sha": "c7418817439b2f071c93a4a6cee831e996123c0b",
+        "size": 25,
+        "type": "blob",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/blobs/c7418817439b2f071c93a4a6cee831e996123c0b"
+      },
+      {
+        "mode": "040000",
+        "path": "data",
+        "sha": "6d65e70eba123f011abfc6df3c1814cdfd722cde",
+        "type": "tree",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/trees/6d65e70eba123f011abfc6df3c1814cdfd722cde"
+      },
+      {
+        "mode": "040000",
+        "path": "data/climate_profiles",
+        "sha": "472c4dc004de2ebcadc43469ede1cad49fd0aa97",
+        "type": "tree",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/trees/472c4dc004de2ebcadc43469ede1cad49fd0aa97"
+      },
+      {
+        "mode": "100644",
+        "path": "data/climate_profiles/readme.md",
+        "sha": "92ca757022f7aac9516398b4c29d74ddbf0a47ff",
+        "size": 155,
+        "type": "blob",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/blobs/92ca757022f7aac9516398b4c29d74ddbf0a47ff"
+      },
+      {
+        "mode": "040000",
+        "path": "data/nrel_mpert",
+        "sha": "5b864178d9541a610e4b3d65652bf814ed0d9815",
+        "type": "tree",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/trees/5b864178d9541a610e4b3d65652bf814ed0d9815"
+      },
+      {
+        "mode": "040000",
+        "path": "data/nrel_mpert/modules",
+        "sha": "9680f7bd1b0ed7bb68d69f0795fd1a9b1492715f",
+        "type": "tree",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/trees/9680f7bd1b0ed7bb68d69f0795fd1a9b1492715f"
+      },
+      {
+        "mode": "100644",
+        "path": "data/nrel_mpert/modules/CIGS1-001.txt",
+        "sha": "16c6f6e11642dd26bf473d2f337dc3e3de6986c3",
+        "size": 4007,
+        "type": "blob",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/blobs/16c6f6e11642dd26bf473d2f337dc3e3de6986c3"
+      },
+      {
+        "mode": "100644",
+        "path": "data/nrel_mpert/modules/CIGS39013.txt",
+        "sha": "4b4d8cf50f4b7c68c93bd5e266754d934c723613",
+        "size": 4323,
+        "type": "blob",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/blobs/4b4d8cf50f4b7c68c93bd5e266754d934c723613"
+      },
+      {
+        "mode": "100644",
+        "path": "data/nrel_mpert/modules/CIGS39017.txt",
+        "sha": "7744f968223fac5bf61392d319b070d7bf2f2027",
+        "size": 4549,
+        "type": "blob",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/blobs/7744f968223fac5bf61392d319b070d7bf2f2027"
+      },
+      {
+        "mode": "100644",
+        "path": "data/nrel_mpert/modules/CIGS8-001.txt",
+        "sha": "23087d38435304861965796ff3c65b9ec9b544a1",
+        "size": 4229,
+        "type": "blob",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/blobs/23087d38435304861965796ff3c65b9ec9b544a1"
+      },
+      {
+        "mode": "100644",
+        "path": "data/nrel_mpert/modules/CdTe75638.txt",
+        "sha": "39bf4bcb3d54cc19faf1bd942ae2a27ad7c1c266",
+        "size": 4003,
+        "type": "blob",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/blobs/39bf4bcb3d54cc19faf1bd942ae2a27ad7c1c266"
+      },
+      {
+        "mode": "100644",
+        "path": "data/nrel_mpert/modules/CdTe75669.txt",
+        "sha": "0e30e1aa5e3eec148239647fdd7bffc40aa8e6c4",
+        "size": 3998,
+        "type": "blob",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/blobs/0e30e1aa5e3eec148239647fdd7bffc40aa8e6c4"
+      },
+      {
+        "mode": "100644",
+        "path": "data/nrel_mpert/modules/HIT05662.txt",
+        "sha": "6277fbc10d5a83907464d08f4195230055848f69",
+        "size": 4079,
+        "type": "blob",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/blobs/6277fbc10d5a83907464d08f4195230055848f69"
+      },
+      {
+        "mode": "100644",
+        "path": "data/nrel_mpert/modules/HIT05667.txt",
+        "sha": "56577d9bc45013544e83cc0f9a282389eeb52e1f",
+        "size": 4185,
+        "type": "blob",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/blobs/56577d9bc45013544e83cc0f9a282389eeb52e1f"
+      },
+      {
+        "mode": "100644",
+        "path": "data/nrel_mpert/modules/aSiTandem72-46.txt",
+        "sha": "5a7688c580595e3446c174601a3ebac7ea588f6c",
+        "size": 4033,
+        "type": "blob",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/blobs/5a7688c580595e3446c174601a3ebac7ea588f6c"
+      },
+      {
+        "mode": "100644",
+        "path": "data/nrel_mpert/modules/aSiTandem90-31.txt",
+        "sha": "b7a4603b7384d657b9e57163ef6c092aa39b9adb",
+        "size": 3915,
+        "type": "blob",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/blobs/b7a4603b7384d657b9e57163ef6c092aa39b9adb"
+      },
+      {
+        "mode": "100644",
+        "path": "data/nrel_mpert/modules/aSiTriple28324.txt",
+        "sha": "428c5b0598129dce54ece8bc880a4eccec7e1ff1",
+        "size": 4004,
+        "type": "blob",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/blobs/428c5b0598129dce54ece8bc880a4eccec7e1ff1"
+      },
+      {
+        "mode": "100644",
+        "path": "data/nrel_mpert/modules/aSiTriple28325.txt",
+        "sha": "7068930ed5b92a37c1b51e1f55515717df7f62f9",
+        "size": 3920,
+        "type": "blob",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/blobs/7068930ed5b92a37c1b51e1f55515717df7f62f9"
+      },
+      {
+        "mode": "100644",
+        "path": "data/nrel_mpert/modules/mSi0166.txt",
+        "sha": "7f806730fd79979a84d35138d655e97b62f72ebb",
+        "size": 3836,
+        "type": "blob",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/blobs/7f806730fd79979a84d35138d655e97b62f72ebb"
+      },
+      {
+        "mode": "100644",
+        "path": "data/nrel_mpert/modules/mSi0188.txt",
+        "sha": "33a8d44e96f39ae8f851e5361e2c53fcd78cd26d",
+        "size": 3823,
+        "type": "blob",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/blobs/33a8d44e96f39ae8f851e5361e2c53fcd78cd26d"
+      },
+      {
+        "mode": "100644",
+        "path": "data/nrel_mpert/modules/mSi0247.txt",
+        "sha": "e510128554fc8352ae7fc3513abb4a0849e52861",
+        "size": 3719,
+        "type": "blob",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/blobs/e510128554fc8352ae7fc3513abb4a0849e52861"
+      },
+      {
+        "mode": "100644",
+        "path": "data/nrel_mpert/modules/mSi0251.txt",
+        "sha": "a0f6932ae146e1bbb59d730d405590fdc13b09ee",
+        "size": 3726,
+        "type": "blob",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/blobs/a0f6932ae146e1bbb59d730d405590fdc13b09ee"
+      },
+      {
+        "mode": "100644",
+        "path": "data/nrel_mpert/modules/mSi460A8.txt",
+        "sha": "153f7bfbb491b9d84cae9797da5cfd3b77cdfd65",
+        "size": 3843,
+        "type": "blob",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/blobs/153f7bfbb491b9d84cae9797da5cfd3b77cdfd65"
+      },
+      {
+        "mode": "100644",
+        "path": "data/nrel_mpert/modules/mSi460BB.txt",
+        "sha": "27dead890db9e4367277102f95a33c9cfb9700ed",
+        "size": 3732,
+        "type": "blob",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/blobs/27dead890db9e4367277102f95a33c9cfb9700ed"
+      },
+      {
+        "mode": "100644",
+        "path": "data/nrel_mpert/modules/xSi11246.txt",
+        "sha": "2a3b5242196fd2d63c01a7387d14ca89ddee8090",
+        "size": 3962,
+        "type": "blob",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/blobs/2a3b5242196fd2d63c01a7387d14ca89ddee8090"
+      },
+      {
+        "mode": "100644",
+        "path": "data/nrel_mpert/modules/xSi12922.txt",
+        "sha": "867289818fb5e003293087bd18756a6785946bf5",
+        "size": 3834,
+        "type": "blob",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/blobs/867289818fb5e003293087bd18756a6785946bf5"
+      },
+      {
+        "mode": "100644",
+        "path": "data/nrel_mpert/readme.md",
+        "sha": "ee107bb8c30fe78f7855e87e41c5c360cb5a6b98",
+        "size": 177,
+        "type": "blob",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/blobs/ee107bb8c30fe78f7855e87e41c5c360cb5a6b98"
+      },
+      {
+        "mode": "040000",
+        "path": "examples",
+        "sha": "ba04e5339591e08a20ab7c405a0acd7d189c5783",
+        "type": "tree",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/trees/ba04e5339591e08a20ab7c405a0acd7d189c5783"
+      },
+      {
+        "mode": "040000",
+        "path": "examples/data",
+        "sha": "c06a86663c7f4aad7da6728e0b20eeb69dca1cb0",
+        "type": "tree",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/trees/c06a86663c7f4aad7da6728e0b20eeb69dca1cb0"
+      },
+      {
+        "mode": "100644",
+        "path": "examples/data/CS5P-220M.txt",
+        "sha": "50b8a9803562aed75282769e599653201bead8dd",
+        "size": 3986,
+        "type": "blob",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/blobs/50b8a9803562aed75282769e599653201bead8dd"
+      },
+      {
+        "mode": "100644",
+        "path": "examples/dataplusmeta_demo.py",
+        "sha": "e3f17b0bd20beb85298021595bdd4fb3c3eabec5",
+        "size": 1817,
+        "type": "blob",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/blobs/e3f17b0bd20beb85298021595bdd4fb3c3eabec5"
+      },
+      {
+        "mode": "100644",
+        "path": "examples/module_efficiency_demo.ipynb",
+        "sha": "9dcf8bdf01c85cce460929df443a538c5250d001",
+        "size": 1024787,
+        "type": "blob",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/blobs/9dcf8bdf01c85cce460929df443a538c5250d001"
+      },
+      {
+        "mode": "040000",
+        "path": "pvpltools",
+        "sha": "cfcf6e09cf7f4394923d914d1c2c5f38db46e567",
+        "type": "tree",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/trees/cfcf6e09cf7f4394923d914d1c2c5f38db46e567"
+      },
+      {
+        "mode": "100644",
+        "path": "pvpltools/__init__.py",
+        "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "type": "blob",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+      },
+      {
+        "mode": "100644",
+        "path": "pvpltools/dataplusmeta.py",
+        "sha": "f9924090b411c0e58e8d5d0afd1c4fc99b67577f",
+        "size": 10071,
+        "type": "blob",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/blobs/f9924090b411c0e58e8d5d0afd1c4fc99b67577f"
+      },
+      {
+        "mode": "100644",
+        "path": "pvpltools/iec61853.py",
+        "sha": "0d74467bde276bf3e25e63053f34b6403125d29d",
+        "size": 20022,
+        "type": "blob",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/blobs/0d74467bde276bf3e25e63053f34b6403125d29d"
+      },
+      {
+        "mode": "100644",
+        "path": "pvpltools/module_efficiency.py",
+        "sha": "401aa7f0d99f69c8085788024afe96c7b3d6cb2e",
+        "size": 17483,
+        "type": "blob",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/blobs/401aa7f0d99f69c8085788024afe96c7b3d6cb2e"
+      },
+      {
+        "mode": "100644",
+        "path": "pvpltools/power_conversion.py",
+        "sha": "39f9ad2e3b3828266e68abb12b28b2e5e1e48784",
+        "size": 6271,
+        "type": "blob",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/blobs/39f9ad2e3b3828266e68abb12b28b2e5e1e48784"
+      },
+      {
+        "mode": "100644",
+        "path": "pvpltools/requirements.txt",
+        "sha": "1c813b686c720a4bec46b16558204bf7d50ecfcb",
+        "size": 19,
+        "type": "blob",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/blobs/1c813b686c720a4bec46b16558204bf7d50ecfcb"
+      },
+      {
+        "mode": "040000",
+        "path": "pvpltools/test",
+        "sha": "592534d4379fef17302691d5650f4ccbbe996a3d",
+        "type": "tree",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/trees/592534d4379fef17302691d5650f4ccbbe996a3d"
+      },
+      {
+        "mode": "040000",
+        "path": "pvpltools/test/data",
+        "sha": "5a73f62efaa21d9104dc1fd1685d9850bc99f866",
+        "type": "tree",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/trees/5a73f62efaa21d9104dc1fd1685d9850bc99f866"
+      },
+      {
+        "mode": "100644",
+        "path": "pvpltools/test/data/.gitignore",
+        "sha": "a51d34f9bdc4ad855e8d537decaefec1ca5d082a",
+        "size": 41,
+        "type": "blob",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/blobs/a51d34f9bdc4ad855e8d537decaefec1ca5d082a"
+      },
+      {
+        "mode": "100644",
+        "path": "pvpltools/test/data/sample_iec.txt",
+        "sha": "e8dbecd2d991fb9fac43b76b4f8e1dec5b7fa1ad",
+        "size": 1865,
+        "type": "blob",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/blobs/e8dbecd2d991fb9fac43b76b4f8e1dec5b7fa1ad"
+      },
+      {
+        "mode": "100644",
+        "path": "pvpltools/test/test_dataplusmeta.py",
+        "sha": "98e4cd2ea38307747a151f978d954bf4e4b8e48e",
+        "size": 2978,
+        "type": "blob",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/blobs/98e4cd2ea38307747a151f978d954bf4e4b8e48e"
+      },
+      {
+        "mode": "100644",
+        "path": "pvpltools/test/test_iec61853.py",
+        "sha": "b37415657f214ae5410a6b30cf85b92330c9a5a2",
+        "size": 2724,
+        "type": "blob",
+        "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/blobs/b37415657f214ae5410a6b30cf85b92330c9a5a2"
+      }
+    ],
+    "truncated": false,
+    "url": "https://api.github.com/repos/adriesse/pvpltools-python/git/trees/7f7c2ea606b0c02a5710a4e52148ed153a77d52f"
+  },
+  "repository": "adriesse/pvpltools-python",
+  "scope": "All20module files selected by complete pinned directory inventory before numeric analysis. GitHub reports a valid commit signature;no local PGP or physical source authentication.",
+  "selected_paths": [
+    "LICENSE",
+    "README.md",
+    "data/nrel_mpert/modules/CIGS1-001.txt",
+    "data/nrel_mpert/modules/CIGS39013.txt",
+    "data/nrel_mpert/modules/CIGS39017.txt",
+    "data/nrel_mpert/modules/CIGS8-001.txt",
+    "data/nrel_mpert/modules/CdTe75638.txt",
+    "data/nrel_mpert/modules/CdTe75669.txt",
+    "data/nrel_mpert/modules/HIT05662.txt",
+    "data/nrel_mpert/modules/HIT05667.txt",
+    "data/nrel_mpert/modules/aSiTandem72-46.txt",
+    "data/nrel_mpert/modules/aSiTandem90-31.txt",
+    "data/nrel_mpert/modules/aSiTriple28324.txt",
+    "data/nrel_mpert/modules/aSiTriple28325.txt",
+    "data/nrel_mpert/modules/mSi0166.txt",
+    "data/nrel_mpert/modules/mSi0188.txt",
+    "data/nrel_mpert/modules/mSi0247.txt",
+    "data/nrel_mpert/modules/mSi0251.txt",
+    "data/nrel_mpert/modules/mSi460A8.txt",
+    "data/nrel_mpert/modules/mSi460BB.txt",
+    "data/nrel_mpert/modules/xSi11246.txt",
+    "data/nrel_mpert/modules/xSi12922.txt",
+    "data/nrel_mpert/readme.md"
+  ]
+}

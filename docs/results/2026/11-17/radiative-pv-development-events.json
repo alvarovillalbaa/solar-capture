@@ -1,0 +1,51 @@
+{
+  "scope": "Development before source freeze and before any registered matrix calculation",
+  "events": [
+    {
+      "stage": "Authored coarse-refinement diagnostic before freeze",
+      "scope": "Disjoint authored profile0 transient_radiative; no registered matrix loaded",
+      "exit_code": 1,
+      "error": "Outer harness incorrectly assumed every coarse authored fixture would satisfy main-matrix refinement supports",
+      "checker_sha256": "2ef713c004ac5c7a3c320b212addb69c0725585157ec52dabaecb4646e368275",
+      "coarse5_vs_fine125_gross_energy_difference": 0.0000073655043,
+      "coarse25_vs_fine125_gross_energy_difference": 0.0000024540542,
+      "main_registered_gross_energy_support": 0.000001,
+      "independent_Heun_comparisons": "All eight authored arms still passed92temperature and588energy comparisons; this was coarse RK4 refinement evidence, not an independent solver mismatch",
+      "interpretation": "Absolute instantaneous-convection throughput has a zero-crossing quadrature kink; coarse public inputs are not promised universal convergence",
+      "decision": "Retain the negative. Do not change scientific model, matrix or numerical gates. Independent reporting separates its reconstruction status from failed primary coarse-refinement gates and exits nonzero for either failure."
+    },
+    {
+      "stage": "First independent checker authored adapter on Python3.12",
+      "scope": "Four arms over two authored forcing profiles; no registered matrix loaded",
+      "exit_code": 1,
+      "error": "AssertionError: independent thermal energy closure differs",
+      "failed_checker_sha256": "c41dc2ff2b24100631a0e1e2530e41666fab5755f7eef6cfb162db372e88d141",
+      "authored_adapter_fixtures": "Four arms per fixture; fixture1 starts298.15K with (seconds,G)=(60,0),(120,100),(90,900); fixture2 starts290K with (600,1000),(303,0); air/ground298.15K, sky278.15K; transient step1.25s. Outer harness imports core only for these authored inputs; checker imports no core.",
+      "cause": "Independent steady bisection stopped at a 1e-11 K bracket width, insufficient for absolute closure in a dark zero-throughput fixture",
+      "correction": "Refine the independent root to adjacent binary64 endpoints and choose the smaller absolute heat residual; numerical gates unchanged before outcomes"
+    },
+    {
+      "stage": "First authored driver harness on Python3.12 and Python3.11",
+      "tests_per_runtime": 7,
+      "passed_per_runtime": 6,
+      "errors_per_runtime": 1,
+      "exit_code_each": 1,
+      "error": "loaded model source differs from frozen implementation",
+      "cause": "Manufactured freeze fixture patched imported model path with unresolved /var temporary path while the production gate compares resolved /private/var path",
+      "correction": "Canonicalize the authored temporary path; production driver and scientific model unchanged",
+      "registered_matrix_rows_evaluated": 0
+    },
+    {
+      "stage": "Prefreeze numerical-denominator review",
+      "finding": "Initial generic gross-channel wording was less precise than the implemented integrated thermal-throughput scale",
+      "correction": "Specify max(1 J, thermal_throughput_J, abs(storage_J)), including integrated absolute instantaneous convection; arithmetic tolerances unchanged before outcomes"
+    },
+    {
+      "stage": "Primary constant lookup",
+      "finding": "Initial abbreviated NIST query returned an ill-formed request",
+      "correction": "Use the proper CODATA Stefan-Boltzmann record; no value admitted from the failed response"
+    }
+  ],
+  "replay_of_failed_development_source": "No old fixture source revision retained; error evidence is not exact replay proof",
+  "empirical_validation": false
+}

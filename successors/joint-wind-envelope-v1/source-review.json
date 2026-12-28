@@ -1,0 +1,17 @@
+{
+  "review_date":"2026-11-20",
+  "model_source":{"url":"https://pvpmc.sandia.gov/modeling-guide/2-dc-module-iv/module-temperature/faiman-module-temperature-model/","read":"official page text","formula":"Tm=Ta+EPOA/(U0+U1*WS)","combined_reference_U0":"25","combined_reference_U1":"6.84","scope":"Published combined fit for seven other front-glass/Tedlar-back modules;not these resource sites or identified10mwind coefficients.","original_Faiman_paper_independently_read":false},
+  "measured_dataset_discovery":{"url":"https://pvpmc.sandia.gov/datasets/iea-pvps-task-13-module-validation-dataset/","read":"official index page text","declared_resolution_minutes":5,"declared_channels":["back-of-module temperature","incident POA irradiance","ambient temperature","wind speed","Pmax/Isc/Voc from IV curves"],"download_urls_inspected":["https://pvpmc.sandia.gov/download/3976/","https://pvpmc.sandia.gov/download/3978/"],"body_acquired":false,"values_or_rows_read":false,"rights_and_sensor_module_time_mapping":"PENDING"},
+  "observed_transport_attempts":[
+    {"transport":"web click of official monthly links","outcome":"cache miss for July/August download targets;no CSVbody"},
+    {"transport":"curl HEAD July target","outcome":"HTTP200text/html,not a CSVidentity;selected header content-type=text/html;charset=UTF-8"},
+    {"transport":"Python3.11urllib GET July target","outcome":"URLError socket.gaierror Errno8,nodename nor servname provided"},
+    {"transport":"curl GET July target","outcome":"curl6could not resolve host;0body bytes"},
+    {"transport":"web normalized July download URL","outcome":"not accessible through tool;no body"}
+  ],
+  "retained_resource_boundary":"Reuse all78840accepted PVGIS-ERA5hourly means from2021-2023at Madrid,Hamburg,Athens. Reanalysis-derived resource,not measured module validation. Read original bodies in place and preserve their identities/lineage.",
+  "new_source_body_acquired":false,
+  "new_measurements":0,
+  "independent_rights_metrology_and_source_review":"PENDING",
+  "inference":"Source discovery and the new model envelope do not substitute for the unavailable measured-temperature comparison. No source row or physical calibration is claimed from the failed downloads."
+}

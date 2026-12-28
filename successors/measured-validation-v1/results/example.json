@@ -1,0 +1,114 @@
+{
+  "analysis_class": "exploratory",
+  "annual_energy_comparison_Wh": null,
+  "campaign_id": "T2-evaluation",
+  "conditional_numeric_disposition": "passed",
+  "coverage_fraction": 1.0,
+  "empirical_acceptance": "not_established",
+  "imputed_weather_seconds": 0,
+  "input_sha256": {
+    "design": "b7ed47b592602e70ba73d6d2486c6587a73a3155d74096aedb311a23bd7ec33a",
+    "observation": "e8e080338e0c1d0df1d4cc98a3e0f6550e364e8d138f1943ab511691b09b975e",
+    "protocol": "370856c9fa2d670066f648a4a2861bff402df645dbefd793e33ec8eb2425bdd7",
+    "scenario": "605cc44099490ce3cd214da4dd5718101588bc89e8bdd53a827a978920b745ae"
+  },
+  "inverter_normalizer_W": 5000.0,
+  "limits": [
+    "Comparison covers the registered net-AC boundary only, not optical or component attribution",
+    "Supplied metrology bounds exclude weather-input/model discrepancy unless externally included",
+    "Synthetic diagnostics and supplied declarations cannot establish empirical validation",
+    "No interpolation, excluded-period fill or independent-sample claim"
+  ],
+  "measurement_evidence": "synthetic_fixture",
+  "metrics": {
+    "duration_weighted_bias_W": -100.0,
+    "duration_weighted_mae_W": 166.66666666666666,
+    "duration_weighted_rmse_W": 173.20508075688772,
+    "paired_energy_bias_Wh": -300.0,
+    "paired_observed_Wh": 6300.0,
+    "paired_predicted_Wh": 6000.0
+  },
+  "metrology_bounds": {
+    "bias_W": [
+      -110.0,
+      -90.0
+    ],
+    "rmse_W": [
+      163.60521589077368,
+      182.84784202536636
+    ],
+    "semantics": "Deterministic bounds conditional on every supplied metrology bound; no confidence level"
+  },
+  "missing_or_rejected_seconds": 0.0,
+  "paired_seconds": 10800.0,
+  "prediction_parameter_evidence": "synthetic_fixture",
+  "prediction_weather_evidence": "synthetic_fixture",
+  "protocol_id": "T2-three-hour-v1",
+  "provenance_rights_and_registration_verified": false,
+  "registered_thresholds": {
+    "basis": "500 W arithmetic fixture thresholds; not proposed plant accuracy requirements",
+    "maximum_abs_bias_W": 500.0,
+    "maximum_abs_bias_fraction": 0.1,
+    "maximum_rmse_W": 500.0,
+    "maximum_rmse_fraction": 0.1
+  },
+  "registration_reference": "Authored analytic diagnostic; no external preregistration",
+  "required_coverage_fraction": 1.0,
+  "rows": [
+    {
+      "available": true,
+      "cell_C": 25.0,
+      "clipping_W": 0,
+      "duration_s": 3600,
+      "incident_W_m2": 1000.0,
+      "observation": {
+        "duration_s": 3600,
+        "power_W": 1900.0,
+        "quality": "synthetic",
+        "reason": "",
+        "start": "2021-01-01T00:00:00Z",
+        "uncertainty_W": 10.0
+      },
+      "paired": true,
+      "predicted_net_W": 2000.0,
+      "prediction_weather_quality": "synthetic",
+      "reason": null,
+      "residual_W": 100.0,
+      "start": "2021-01-01T00:00:00Z"
+    },
+    {
+      "available": true,
+      "cell_C": 25.0,
+      "clipping_W": 0,
+      "duration_s": 7200,
+      "incident_W_m2": 1000.0,
+      "observation": {
+        "duration_s": 7200,
+        "power_W": 2200.0,
+        "quality": "synthetic",
+        "reason": "",
+        "start": "2021-01-01T01:00:00Z",
+        "uncertainty_W": 10.0
+      },
+      "paired": true,
+      "predicted_net_W": 2000.0,
+      "prediction_weather_quality": "synthetic",
+      "reason": null,
+      "residual_W": -200.0,
+      "start": "2021-01-01T01:00:00Z"
+    }
+  ],
+  "scheduled_intervals": 2,
+  "scheduled_seconds": 10800.0,
+  "schema": "en01-net-ac-validation-result-v1",
+  "site_year": [
+    "dry",
+    2021
+  ],
+  "source_sha256": {
+    "legacy_model": "0424715e191fb96f4ee735e61175d084614fbad916dccd524c4b5d97e70de92d",
+    "validation": "e064a7cf91c242a60f0d76ed2c43709d83596f448db796869bece53018ab22e7"
+  },
+  "uncovered_calendar_seconds": 31525200.0,
+  "version": "1.0.0"
+}

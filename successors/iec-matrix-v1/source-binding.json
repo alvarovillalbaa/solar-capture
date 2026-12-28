@@ -1,0 +1,12 @@
+{
+  "owner_files": {
+    "AGENTS.md": "2242c78d0edf7ae0f154b6cd322ac24c485001645345c9cac3285349b0996dc5",
+    "docs/references/model.md": "8d0c7754e4f6c6d512301dc07af2bb3c184bb01c6723c3497ff46428f3463751",
+    "docs/results/2026/11-19/poa-bridge-findings.md": "14618976b9f4a9258ba346f02d6e873b33cffd6d146183420a698925cbf3f4d6",
+    "docs/sources/EN-01-solar-capture.md": "5cdb5cff1e897d005913a30e69f56964b0a1253f1da96ca7c107e2dbc2b980cb",
+    "src/solar_capture/model.py": "0424715e191fb96f4ee735e61175d084614fbad916dccd524c4b5d97e70de92d",
+    "successors/poa-mean-bridge-v1/freeze.json": "8277a48f4c2fc6da500c80462cfdac1c99263f42c183bfa184aca07f41357f0a",
+    "successors/poa-mean-bridge-v1/protocol.json": "066b6a11490760cefab9ede6a2d87e588dc0e703a7a95f39f528ef8413b284fc"
+  },
+  "scope": "Documented native legacy point-value shape only. New module-specific STC/gamma calibration;no weather,thermal,optical or annual native admission. Original code,designs and source outcomes remain unchanged."
+}

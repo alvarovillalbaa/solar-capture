@@ -1,0 +1,69 @@
+{
+  "checks": [
+    {
+      "mutation": "case_removed",
+      "reason": "all cases retained",
+      "rejected": true
+    },
+    {
+      "mutation": "allocation_removed",
+      "reason": "all allocations retained",
+      "rejected": true
+    },
+    {
+      "mutation": "case_forcing_changed",
+      "reason": "case identity/order",
+      "rejected": true
+    },
+    {
+      "mutation": "domain_margin_forged",
+      "reason": "domain certificate changed",
+      "rejected": true
+    },
+    {
+      "mutation": "box_shifted",
+      "reason": "proposal grid",
+      "rejected": true
+    },
+    {
+      "mutation": "box_widened",
+      "reason": "box width/domain",
+      "rejected": true
+    },
+    {
+      "mutation": "DC_interval_changed",
+      "reason": "DC interval changed",
+      "rejected": true
+    },
+    {
+      "mutation": "endpoint_ranking_forged",
+      "reason": "endpoint optimum/contrast changed",
+      "rejected": true
+    },
+    {
+      "mutation": "continuous_minimum_forged",
+      "reason": "endpoint optimum/contrast changed",
+      "rejected": true
+    },
+    {
+      "mutation": "night_DC_gain_invented",
+      "reason": "endpoint optimum/contrast changed",
+      "rejected": true
+    },
+    {
+      "mutation": "physical_validation_promoted",
+      "reason": "report metadata: physical_validation",
+      "rejected": true
+    },
+    {
+      "mutation": "counts_changed",
+      "reason": "summary counts changed",
+      "rejected": true
+    }
+  ],
+  "complete_report_tamper_rejections": 12,
+  "primary_physics_modules_imported": false,
+  "scope": "Twelve specific complete-report mutations;not an exhaustive or formal proof of checker correctness.",
+  "source_sha256": "94cafb74c80199dd23c02e0193e884e8a87e4a02f8ee5f61e4d5fba2763ffb18",
+  "status": "PASS"
+}

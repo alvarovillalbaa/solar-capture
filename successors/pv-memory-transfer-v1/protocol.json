@@ -1,0 +1,31 @@
+{
+  "version": "en01/pv-memory-transfer/1.0.0",
+  "question": "Does ordered first-order thermal memory reduce recursive forecast error on later July blocks when each fit sees temperatures only from earlier blocks and its predictions use the starting weather?",
+  "source_exposure": "The July record and the parent fit on the whole month were already exposed. The chronological split is internal and exploratory.",
+  "test_day_ranges_inclusive": [[8,14],[15,21],[22,31]],
+  "seconds_per_link": 300,
+  "forcing_modes": ["left","right"],
+  "memory_upper_closed": "15/16",
+  "active_line_limit": 80,
+  "forecast_ticks_per_K": 281474976710656,
+  "cohort": {"rows":3372,"admitted_rows":3146,"links":3073,"test_links":2241},
+  "predictors": {
+    "steady": "Ordered nonnegative rise, exact minimax training fit with coefficient zero.",
+    "memory": "Same ordered rise, exact minimax training fit over all coefficients from 0 to 15/16.",
+    "persistence": "Keep the first measured temperature of each contiguous test segment."
+  },
+  "extension": "Freeze one memory coefficient per arm and fold from prior links. The lower and upper ordered equilibrium responses are obtained from training strips and capped by the maximum feasible upper response at the training inputs. Use the mean of the two responses for the point forecast.",
+  "scoring": "Score each five-minute link by the recursively carried midpoint temperature, initializing from the first left measurement of each contiguous test segment. Compare maximum and mean absolute error, and counts strictly improved on matched links.",
+  "source_files_sha256": {
+    "successors/constant-faiman-v1/record.py": "674e77a1a65c3aec6e02f81e03b4458ad664e01c42252efdc79f6aef22dffd4e",
+    "successors/constant-faiman-v1/results/rows.csv": "ca106d9fa77824d696464f7004b4010bba15b516e24f6e45c2f7de2beaee8676",
+    "successors/measured-module-intake-v1/raw/2018_07.csv": "40d84aaea31995b619dcd86fdd2a42d5ae0c35e75b53fe4bad3cd5369f858a4b",
+    "successors/pv-memory-v1/audit.py": "1c28e022b27be2bd1e9230bee063f2144f666b69031ccbfc25508b4f424df786",
+    "successors/pv-memory-v1/protocol.json": "b7310ddb0ac9d408137e0d7ddc8bb288eb0ee97ed0079269886299531a146d7f",
+    "successors/pv-memory-v1/record.py": "ebc16165504a33b75a4361fed426eeca17cde580281e303f1005014bd27e5ba3",
+    "successors/pv-memory-v1/results/audit.json": "f7c6a64694bb6626d21994bc03fb2c448a1979017885c671745fa8c128b8486b",
+    "successors/pv-memory-v1/results/study.json": "6c7c569139eed1bdbd7e9eec66c6921c8d4ea8408cf385949a1d9c3c81117493",
+    "successors/pv-memory-v1/solver.py": "be6c7cd5153e2412332634862cf5aa25d3cf1a1fb1f476ea2fc77e8f8420f609",
+    "successors/pv-shape-v1.0.2/record.py": "ba5e5658ffb5e9e410294641c1356f0de4088a61e83b9baf5ee597d3a3507928"
+  }
+}

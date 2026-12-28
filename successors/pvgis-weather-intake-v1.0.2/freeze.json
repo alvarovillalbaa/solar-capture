@@ -1,0 +1,28 @@
+{
+  "files_sha256": {
+    "README.md": "f15018ce4304c9ceac7a56d7d1852afeb80cf8219c5525a6a039d12068154318",
+    "bridge.py": "ee4bb72c3fe4c6977c7fddd716bcd136bf2397fb67f637e6b2df69d59ca76543",
+    "common.py": "3f7b8c352ae61159e4fc7588ad0b300a09a282ebd4ffbb500b761bf233ed1c83",
+    "deviation.json": "86ee6b9283c060d88a58e6244576854f46adc1e294a6b167e33f39ba6633f2b4",
+    "independent.py": "34069890bcaea827262a1bd86470a6cf3b13ecc56cf6420cbbfda130292e7334",
+    "protocol.json": "b64663cb47871ff2befbc152a343947ea3981c9e620164f0df5e7e7e349480a9",
+    "study.py": "0b91dfe91160b8f845618128f441ecf6233bd40068ac5a567161ab21171d20cd",
+    "tests/test_projection.py": "25055e6055d2339f6a384704bca661028f31a6d0b71a8f2a7f4f58bcae5fabcb",
+    "transfer.py": "dc8fee5d09fed715b9e6015e424f7a7f488257cf2216e619bec6ebfa92c71e0b"
+  },
+  "independent_confirmation": false,
+  "local_freeze_before_registered_Madrid_recovery_and_corrected_matrix": true,
+  "parent_files_sha256": {
+    "successors/pvgis-curl-transport-v1.0.1/freeze.json": "cca0c89ae9f1947317392a073ae03f599b982a76b4ac4f6efaa73d635918e14b",
+    "successors/pvgis-weather-intake-v1/freeze.json": "e5e7d6540e9fde6869bf650b04d2fd569bfbb30020bfb65b92194efd209a9e9a",
+    "successors/pvgis-weather-intake-v1/raw/athens.json": "4cf6bfb4ef9677792f9e2b2cbbc90fcbfaf7855b84fe51c6f450308fbd773dd1",
+    "successors/pvgis-weather-intake-v1/raw/hamburg.json": "728d1b9bbe77d6e7da1eefb5d0f76c9470b0e475e730b673a60995173d572c67",
+    "successors/pvgis-weather-intake-v1/raw/madrid.curl-failure-body": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "successors/pvgis-weather-intake-v1/results/acquisition.json": "ffbee7d5e272f926bad76e0780a2817dff4b5b31c45525ef815e271a92885fd1",
+    "successors/pvgis-weather-intake-v1/results/study.json": "224a63f0b91d81c32b0e57f122f8b755320fad87d180d5cae096c5eb8ac8bb61"
+  },
+  "recorded_at": "2026-11-19T04:18:03.679807+00:00",
+  "resource_scope_amendment": "One separately registered Madrid recovery after the retained DNSfailure;four cumulative taskGETattempts. Same16MiB total cap,no refetch/copy of successful sources.",
+  "two_prior_source_bodies_exposed_and_inherited": true,
+  "version": "en01/pvgis-weather-intake/1.0.2"
+}

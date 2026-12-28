@@ -1,0 +1,9 @@
+{"independent_cases": 12, "scheduled": 96}
+{"independent_cases": 24, "scheduled": 96}
+{"independent_cases": 36, "scheduled": 96}
+{"independent_cases": 48, "scheduled": 96}
+{"independent_cases": 60, "scheduled": 96}
+{"independent_cases": 72, "scheduled": 96}
+{"independent_cases": 84, "scheduled": 96}
+{"independent_cases": 96, "scheduled": 96}
+{"status": "RETAINED_NUMERICAL_FAILURE", "sha256": "bea5ce32e10be51648271504b05eb443ed591d70b31f311765ba5c3169408066", "bytes": 26894}

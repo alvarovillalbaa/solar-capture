@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "all_thermal_links": 3523,
+    "matched_parent_links": 3152,
+    "matrix_excluded": 989,
+    "parent_excluded": 371,
+    "residuals": 38934,
+    "scored_links": 2163
+  },
+  "files_sha256": {
+    "solar-capture/docs/results/2026/11-25/pv-lab-matrix-development.json": "e8af3baa487f67c91f008cea99976bf9c702cd022ef650ce6aa4145ef215875b",
+    "solar-capture/docs/results/2026/11-25/pv-lab-matrix-findings.md": "35a5964e4bf32a86c057baa58351e4d67d4aa963e369b9e01d12a3ce36174bf0",
+    "solar-capture/docs/results/2026/11-25/pv-lab-matrix-first.json": "075c68258b36f1df541bd54ae77f1872a59d66865b61ee8fc495b075f21eafe2",
+    "solar-capture/docs/results/2026/11-25/pv-lab-matrix-native.json": "e7527df580ce2e9c5c477d26e591e935be90422cd91b948705e5f78e5f8979a9",
+    "solar-capture/docs/results/2026/11-25/pv-lab-matrix-python311.json": "987ec26af7fe82413ce91f8696ee925d60333691c407c2da6baf4e10059c1383",
+    "solar-capture/docs/results/2026/11-25/pv-lab-matrix-python312.json": "b5f85e9ae7ce9498c34ab3f5e69b9c288d203398d2e2ad81c43bb5e1c68af8a2",
+    "solar-capture/docs/results/2026/11-25/pv-lab-matrix-workspace.json": "66488cb357c2378dc360f7368bd10a2cc256727aa0325853c3f62dea5229d807",
+    "solar-capture/successors/pv-lab-matrix-v1/README.md": "d0de0c4f4462cc4f47585750873bb664e0cc58d88973d971d3e71c24bff7a3d7",
+    "solar-capture/successors/pv-lab-matrix-v1/freeze.json": "6b007c93563b64d33b0e23d946078f54e822ab42826d004ddb5edb3e9eedac0e",
+    "solar-capture/successors/pv-lab-matrix-v1/independent.py": "314b98981814ae8eaac046437022f4f6e48a8a35763e47ec7f8ecee493ccc291",
+    "solar-capture/successors/pv-lab-matrix-v1/matrix.py": "76fa4be1ad2574341dd7af492d0826d9f010b5fab59382b5853c104328dafeb9",
+    "solar-capture/successors/pv-lab-matrix-v1/protocol.json": "c7c3a76b54409e25f5ce5d0c7fb46be1d4ce5fd2419ec8d69fcf7dc5ca37c9ef",
+    "solar-capture/successors/pv-lab-matrix-v1/results/audit.json": "3255a1a8450dc8478f1b42914eb4b20997b065e12a681973f2913ce460cecdd4",
+    "solar-capture/successors/pv-lab-matrix-v1/results/first-attempt.json": "9fe4f69a237d143d097136483ce79085bbae59a15d112737492d580dcd22c287",
+    "solar-capture/successors/pv-lab-matrix-v1/results/study.json": "5bcfbb978464d3096e4a35fa9f66afc097c1f90fa90bdc195209896f2d1bbca2",
+    "solar-capture/successors/pv-lab-matrix-v1/run.py": "09e6f4cd024e517b3492eedb810fd57f6c1600cbdc2e6a9a3bc148df2dba2cdc",
+    "solar-capture/successors/pv-lab-matrix-v1/tests/test_matrix.py": "8c10ff079954c9d038d7d6fbb305447b2fc4d85b28f016396ced1da829a3c999"
+  },
+  "freeze_sha256": "6b007c93563b64d33b0e23d946078f54e822ab42826d004ddb5edb3e9eedac0e",
+  "fresh_installation": false,
+  "measured_point_pmax": true,
+  "net_ac_or_annual_yield_validated": false,
+  "new_measurements": 0,
+  "operating_authority": "none",
+  "physical_validation": false,
+  "preexisting_owner_files_preserved_except_readme": 976,
+  "scientific_sha256": {
+    "audit": "3255a1a8450dc8478f1b42914eb4b20997b065e12a681973f2913ce460cecdd4",
+    "study": "5bcfbb978464d3096e4a35fa9f66afc097c1f90fa90bdc195209896f2d1bbca2"
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,269 @@
+{
+  "all288balance_checks_passed": true,
+  "all288runs_completed": true,
+  "audit_sha256": "ecfe53d6336554ddfd79fcdd53c7495ee96926fa9f6c2759af65954f32300ac3",
+  "correction_proposal": "Versioned1.0.1 with all primary steps and independent step divided by4,same physical inputs and support gates. Replace reliance on the old100000-step scalar validation budget with explicit150000-step coupled-model budget;physical source input validation remains unchanged. No new corrected-source computation yet.",
+  "failed_independent_comparisons": [
+    {
+      "case_id": "split_sun-h10-skyambient-C4000",
+      "conductance_W_m2K": 500,
+      "maximum_energy_gross_normalized_difference": 1.3234623474468933e-07,
+      "maximum_temperature_difference_K": 0.00014993126518447752,
+      "reference_project_model_imported": false,
+      "scalar_comparisons": 162,
+      "status": "FAIL"
+    },
+    {
+      "case_id": "split_sun-h10-skyclear-C4000",
+      "conductance_W_m2K": 500,
+      "maximum_energy_gross_normalized_difference": 1.523341164377507e-07,
+      "maximum_temperature_difference_K": 0.00017288516670532772,
+      "reference_project_model_imported": false,
+      "scalar_comparisons": 162,
+      "status": "FAIL"
+    }
+  ],
+  "failed_primary_temperature_refinements": [
+    {
+      "largest_difference_field": "sampled_min_back_K",
+      "registration": {
+        "case_id": "constant_sun-h10-skyclear-C4000",
+        "conductance_W_m2K": 100,
+        "maximum_energy_gross_normalized_difference": 6.40143331163187e-11,
+        "maximum_temperature_difference_K": 0.00013521289014306603,
+        "status": "FAIL",
+        "step_s": 0.5
+      },
+      "temperature_differences_K": {
+        "final_back_K": 1.7053025658242404e-13,
+        "final_front_K": 1.1368683772161603e-13,
+        "sampled_max_back_K": 1.7053025658242404e-13,
+        "sampled_max_front_K": 1.1368683772161603e-13,
+        "sampled_max_gap_K": 3.1279796530725434e-08,
+        "sampled_min_back_K": 0.00013521289014306603,
+        "sampled_min_front_K": 0.0,
+        "sampled_min_gap_K": 0.0
+      }
+    },
+    {
+      "largest_difference_field": "sampled_min_back_K",
+      "registration": {
+        "case_id": "constant_sun-h10-skyclear-C4000",
+        "conductance_W_m2K": 100,
+        "maximum_energy_gross_normalized_difference": 5.557433561624421e-13,
+        "maximum_temperature_difference_K": 0.0001093950362474061,
+        "status": "FAIL",
+        "step_s": 0.25
+      },
+      "temperature_differences_K": {
+        "final_back_K": 5.684341886080802e-14,
+        "final_front_K": 1.7053025658242404e-13,
+        "sampled_max_back_K": 5.684341886080802e-14,
+        "sampled_max_front_K": 1.7053025658242404e-13,
+        "sampled_max_gap_K": 1.7879528968478553e-09,
+        "sampled_min_back_K": 0.0001093950362474061,
+        "sampled_min_front_K": 0.0,
+        "sampled_min_gap_K": 0.0
+      }
+    },
+    {
+      "largest_difference_field": "sampled_min_back_K",
+      "registration": {
+        "case_id": "constant_sun-h30-skyclear-C4000",
+        "conductance_W_m2K": 100,
+        "maximum_energy_gross_normalized_difference": 1.9116427991209911e-10,
+        "maximum_temperature_difference_K": 0.0001352274321106961,
+        "status": "FAIL",
+        "step_s": 0.5
+      },
+      "temperature_differences_K": {
+        "final_back_K": 1.7564616427989677e-11,
+        "final_front_K": 1.6086687537608668e-11,
+        "sampled_max_back_K": 1.7564616427989677e-11,
+        "sampled_max_front_K": 1.6086687537608668e-11,
+        "sampled_max_gap_K": 1.1115362951841234e-05,
+        "sampled_min_back_K": 0.0001352274321106961,
+        "sampled_min_front_K": 0.0,
+        "sampled_min_gap_K": 0.0
+      }
+    },
+    {
+      "largest_difference_field": "sampled_min_back_K",
+      "registration": {
+        "case_id": "constant_sun-h30-skyclear-C4000",
+        "conductance_W_m2K": 100,
+        "maximum_energy_gross_normalized_difference": 1.726063488969379e-12,
+        "maximum_temperature_difference_K": 0.00010908167826073623,
+        "status": "FAIL",
+        "step_s": 0.25
+      },
+      "temperature_differences_K": {
+        "final_back_K": 1.1766587704187259e-11,
+        "final_front_K": 1.0743406164692715e-11,
+        "sampled_max_back_K": 1.1766587704187259e-11,
+        "sampled_max_front_K": 1.0743406164692715e-11,
+        "sampled_max_gap_K": 5.420609113571118e-06,
+        "sampled_min_back_K": 0.00010908167826073623,
+        "sampled_min_front_K": 0.0,
+        "sampled_min_gap_K": 0.0
+      }
+    },
+    {
+      "largest_difference_field": "sampled_max_back_K",
+      "registration": {
+        "case_id": "split_sun-h10-skyambient-C4000",
+        "conductance_W_m2K": 100,
+        "maximum_energy_gross_normalized_difference": 8.117113347126785e-08,
+        "maximum_temperature_difference_K": 0.0003902780697444541,
+        "status": "FAIL",
+        "step_s": 0.5
+      },
+      "temperature_differences_K": {
+        "final_back_K": 1.1368683772161603e-13,
+        "final_front_K": 5.684341886080802e-14,
+        "sampled_max_back_K": 0.0003902780697444541,
+        "sampled_max_front_K": 6.480149750132114e-12,
+        "sampled_max_gap_K": 9.11240192635887e-06,
+        "sampled_min_back_K": 0.0,
+        "sampled_min_front_K": 0.0,
+        "sampled_min_gap_K": 7.763133851312887e-06
+      }
+    },
+    {
+      "largest_difference_field": "sampled_max_back_K",
+      "registration": {
+        "case_id": "split_sun-h10-skyclear-C4000",
+        "conductance_W_m2K": 100,
+        "maximum_energy_gross_normalized_difference": 1.250720002853438e-07,
+        "maximum_temperature_difference_K": 0.00029481933091801693,
+        "status": "FAIL",
+        "step_s": 0.5
+      },
+      "temperature_differences_K": {
+        "final_back_K": 1.1368683772161603e-13,
+        "final_front_K": 5.684341886080802e-14,
+        "sampled_max_back_K": 0.00029481933091801693,
+        "sampled_max_front_K": 6.366462912410498e-12,
+        "sampled_max_gap_K": 2.1563942027569283e-06,
+        "sampled_min_back_K": 1.1368683772161603e-13,
+        "sampled_min_front_K": 5.684341886080802e-14,
+        "sampled_min_gap_K": 4.1541625250829384e-08
+      }
+    },
+    {
+      "largest_difference_field": "sampled_min_back_K",
+      "registration": {
+        "case_id": "split_sun-h10-skyclear-C12000",
+        "conductance_W_m2K": 500,
+        "maximum_energy_gross_normalized_difference": 3.786656536580468e-08,
+        "maximum_temperature_difference_K": 0.00024972000284151363,
+        "status": "FAIL",
+        "step_s": 0.5
+      },
+      "temperature_differences_K": {
+        "final_back_K": 2.2168933355715126e-12,
+        "final_front_K": 2.1032064978498966e-12,
+        "sampled_max_back_K": 1.855268772033014e-05,
+        "sampled_max_front_K": 5.343281372915953e-12,
+        "sampled_max_gap_K": 1.0353141988161951e-06,
+        "sampled_min_back_K": 0.00024972000284151363,
+        "sampled_min_front_K": 1.1368683772161603e-13,
+        "sampled_min_gap_K": 8.908439212973462e-07
+      }
+    }
+  ],
+  "frozen_v1_files": {
+    "README.md": {
+      "bytes": 1841,
+      "mtime_ns": "1795010844841154180",
+      "sha256": "42f15339596ec7b7dda242aded9605cbea3e78ea125fb45a46634c26c2dcf2e5"
+    },
+    "audit.py": {
+      "bytes": 7161,
+      "mtime_ns": "1795010918595139649",
+      "sha256": "1df22e71a1971e2291fe7b2c2022161c18c70b5412fd2ed5b0db38073a65cd40"
+    },
+    "development.json": {
+      "bytes": 1240,
+      "mtime_ns": "1795010966928662070",
+      "sha256": "9e69661670de9e56876074f05a764fee5caacd0f3483de9dbf8d592f5b730210"
+    },
+    "deviation.json": {
+      "bytes": 887,
+      "mtime_ns": "1795010918634867557",
+      "sha256": "c19748ad3dec2a04eee1880b604947a7cc2e20f60f3a68ece979bf6793146e82"
+    },
+    "freeze.json": {
+      "bytes": 1133,
+      "mtime_ns": "1795010967240987515",
+      "sha256": "a887c7b0c4a75dd007564cf8ffc011c2fc00509bf8a48761560863d9b455d62f"
+    },
+    "model.py": {
+      "bytes": 7755,
+      "mtime_ns": "1795010420917108707",
+      "sha256": "162738313bc4c1961b3155d1aaec5f362d64602f1bd4bec2cd16aabd7cbcfad5"
+    },
+    "protocol.json": {
+      "bytes": 4165,
+      "mtime_ns": "1795010844785093676",
+      "sha256": "70909065a8ddd5af8e25bd32455e5ebf5056335d0979886d8d4518a407288006"
+    },
+    "reference.md": {
+      "bytes": 4373,
+      "mtime_ns": "1795010844817032049",
+      "sha256": "dffc0e6a7b49aed62119fb4820d4e7baafa6b718c67b23d99b55007e98605494"
+    },
+    "reference.py": {
+      "bytes": 5192,
+      "mtime_ns": "1795010702136009306",
+      "sha256": "c1c5248b056ddbbe6bcb7a0d7e18f73ea761f260e9d117833b2d9aa71330471e"
+    },
+    "results/first-audit-attempt.json": {
+      "bytes": 184,
+      "mtime_ns": "1795011021547355145",
+      "sha256": "96e0dbfe81dda82da7fcd47df119a934fd8b2f05ad41fbcc541e5bab259d0eb6"
+    },
+    "results/first-capture-attempt.json": {
+      "bytes": 124,
+      "mtime_ns": "1795010988622270535",
+      "sha256": "f29a80c501ba27a49eab158b054857967a82c0cc921098bc532c3f03be1da9f3"
+    },
+    "results/independent.json": {
+      "bytes": 26904,
+      "mtime_ns": "1795011039654944574",
+      "sha256": "ecfe53d6336554ddfd79fcdd53c7495ee96926fa9f6c2759af65954f32300ac3"
+    },
+    "results/study.json": {
+      "bytes": 1481305,
+      "mtime_ns": "1795011021380757931",
+      "sha256": "c46d46474d4464d6db949e2f1292bac090f1a5ec8742346f7e56e17fadaf19dd"
+    },
+    "source-contract.json": {
+      "bytes": 3365,
+      "mtime_ns": "1795010967082790335",
+      "sha256": "2af8abebdb5ae2eddc17bcdbf6ea7ae45439088bd88996b29081c1035b4d0314"
+    },
+    "source-review.json": {
+      "bytes": 702,
+      "mtime_ns": "1795010918660375325",
+      "sha256": "26e89960acab621f9f578aed2c0974b7d9a1e6e66ae774e2cb861fc246c8b996"
+    },
+    "study.py": {
+      "bytes": 9351,
+      "mtime_ns": "1795010918567398405",
+      "sha256": "18d9766091a8150db851a5ff55a47236f736525272862730f9244784b49b6ec1"
+    },
+    "tests/unit/test_two_node.py": {
+      "bytes": 7050,
+      "mtime_ns": "1795010702214695938",
+      "sha256": "5a70d060ad2206b60624babe6434db69c9c5371080342a1b1b11af54d6ab6722"
+    },
+    "upstream.py": {
+      "bytes": 395,
+      "mtime_ns": "1795010339400964342",
+      "sha256": "35557b640bd2ffa977fb66071145fe846e038fb6daa5a67a73ce9f2f2cf7031d"
+    }
+  },
+  "status": "RETAINED_V1_NUMERICAL_FAILURE",
+  "study_sha256": "c46d46474d4464d6db949e2f1292bac090f1a5ec8742346f7e56e17fadaf19dd"
+}

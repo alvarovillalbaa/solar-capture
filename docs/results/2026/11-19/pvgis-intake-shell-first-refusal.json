@@ -1,0 +1,8 @@
+{
+  "status": "RETAINED_PRE_GET_SHELL_REFUSAL",
+  "phase": "first direct managed curl command",
+  "returncode": 1,
+  "stderr": "zsh:1: https not found",
+  "reason": "The POSIX command renderer emitted the literal argument =https;zsh attempted command-path expansion before launching curl. No transfer files were created and no weather GET was sent.",
+  "response": "Execute the identical frozen command under explicit /bin/bash with login disabled,matching its POSIX quoting. No URL,client argument,protocol,source byte or retry count changes."
+}

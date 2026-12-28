@@ -1,0 +1,23 @@
+{
+  "version":"en01/iec-matrix/1.0.0",
+  "question":"How does the documented legacy separable irradiance/linear-temperature DC point model reproduce the author-repackaged measured module matrices when only1000W/m2rows calibrate each module?",
+  "registration":"Local source/inputs/theory/code/control freeze before the first complete numeric matrix. All20source bodies and their18point pattern are already exposed;no external preregistration or untouched empirical holdout.",
+  "source_module_labels":20,
+  "published_rows":360,
+  "calibration_rows":60,
+  "qualification_rows":300,
+  "cartesian_grid_slots":560,
+  "contrast_slots":360,
+  "calibration":"One exact printed P0=P(1000,25) per source label. Anchored least-squares gamma=sum((T-25)*(P-P0))/(P0*sum((T-25)^2)) using only the three1000W/m2rows. The model sees a strict calibration payload with temperature and power only. Out-of-native-domain gamma is retained without clipping and leaves point scores absent.",
+  "prediction":"Native documented point-value shape f(G)=G/1000 forG>125,andG^2/125000 otherwise;Ppred=max(0,P0*f(G)*(1+gamma*(T-25))). No source metadata fit coefficients,no additional model family and no qualification-driven tuning.",
+  "comparison":"Every source row has a retained calibration/qualification role,prediction and signed/relative residual or domain refusal. Report exact mean bias,MAE,mean-square,RMS enclosure and maximum absolute relative residual by module and irradiance. No physical acceptance threshold,statistical confidence interval,energy weighting or material ranking.",
+  "separability":"For every non1000irradiance and non25temperature on the declared Cartesian axes,retain target/reference missingness or exact contrast P(G,T)*P(1000,25)/(P(G,25)*P(1000,T))-1. A separable positive response has zero contrast irrespective of gamma. Do not impute absent observations or compare a missing rectangle.",
+  "arithmetic":"Primary exact decimal/scientific-token Fraction parsing and rational calibration,prediction,metrics,contrasts. Integer square roots enclose RMS on a2^-80lattice. Audit independently parses CSV with Decimal-to-Fraction conversion,reconstructs the normal equation and centered cross-products,and verifies Decimal-seeded/exact-corrected root bounds without importing model or study.",
+  "source_integrity":"All23retained UTF8blobs must match their pinned Git object SHA-1,size and SHA-256. Reconstruct four reported tree objects. GitHub reports a valid commit signature;no local PGP verification or scientific/physical authenticity inference. Original NREL workbooks were not acquired.",
+  "failure_policy":"Exclusive first outputs. Preserve all20labels,360published rows,560Cartesian slots,360contrast slots and any missing/domain outcomes. Never change fit rows,comparison cells,thresholds or model family after seeing the complete matrix. Corrections require a successor/deviation.",
+  "phase_wall_seconds":180,
+  "maximum_report_bytes":4194304,
+  "physical_validation":false,
+  "new_measurements":0,
+  "operating_authority":"none"
+}

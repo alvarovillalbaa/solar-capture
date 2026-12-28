@@ -1,0 +1,23 @@
+{
+  "version": "en01/constant-faiman/1.0.0",
+  "question": "What is the infimum uniform absolute Tbom residual over every constant U0>0,U1>=0 Faiman pair on all3146eligible exposed July2018rows?",
+  "registration": "Source/code/theory/authored T2controls frozen before first complete model-class optimization. All source values and old fixed-reference outcomes exposed. Exploratory reused-sample compatibility,not untouched validation or external preregistration.",
+  "rows": 3372,
+  "eligible_rows": 3146,
+  "refused_rows": 226,
+  "formula": "Tref=Ta+G/(U0+U1*w)",
+  "parameter_domain": "U0 strictly positive; U1 nonnegative; no empirical parameter prior or arbitrary finite cap. A derived finite search box is proved from a source row for every error below the fixed-card upper witness.",
+  "seed_cards": [["25", "6.84"], ["29.84", "3.44"]],
+  "seed_rule": "Smaller exact maximum absolute residual of the two unchanged accepted cards; first wins ties. Reproduce both old maxima literally.",
+  "bracket_width_K": "1/1000000000",
+  "maximum_bisections": 64,
+  "registered_error_budgets_K": ["0", "1", "3", "5", "10"],
+  "proof": "Exact rational 2D half-plane feasibility. Finite positive-U0 primal witnesses verify every eligible row. Infeasibility is certified by a single row,nonnegative Farkas cancellation with negative rhs,or a dual proving U0<=0. Audit reads all source numeric slots independently and checks certificates without importing primary parser,clipper or search.",
+  "failure_policy": "Every source row and refusal retained. Strict/zero-rise boundary cases distinguished. A finite bracket does not assert an attained optimizer,unique coefficients,metrology tolerance or probabilistic confidence. Any missing global bounding source or certificate is an explicit refusal,not a silently capped domain.",
+  "units": {"temperature": "conditional degC", "temperature_difference": "K", "irradiance": "conditional W/m2", "wind": "conditional m/s", "U0": "W/(m2 K)", "U1": "W s/(m3 K)", "time": "literal source labels;no UTC/window identification"},
+  "limits": "One exposed module-month. Steady reference compared with backside readout under conditional units. No physical coefficient identification,independent replication,holdout,noise model,outlier deletion,clock fit,active-cell substitution,energy integration,electrical saving,native or EN03admission.",
+  "maximum_report_bytes": 2097152,
+  "maximum_new_evidence_bytes": 12582912,
+  "physical_validation": false,
+  "operating_authority": "none"
+}

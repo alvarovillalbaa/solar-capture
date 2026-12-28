@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "version": "en01/pv-causal-bands/1.0.0",
+  "source_projection_sha256": "5375443c31ca179e0017dc5caf37686334f1bc04b7c006f5fdd5a6ded4d34125",
+  "source_freeze_sha256": "aa438f6bb4e1c8e09031e70889bb590c4ddfb8bb76c86e84afdb78b83f02da2d",
+  "freeze_sha256": "84e459bfd61e733c439aef901516cacafc02608bcd513628c41aa1b1de2ad036",
+  "first_attempt_sha256": "dcb044112cc49f0c9bf92b30fd7bb4056204eac7d0512f05919722dee5ad0075",
+  "study_sha256": "7432c706879510acbe63daf2ab058009f9890b9024bee782610e1b70cb204039",
+  "scientific_checks": {
+    "development_days": 15,
+    "calibration_days": 15,
+    "holdout_days": 62,
+    "holdout_windows": 17781,
+    "missing_history_origins": 13,
+    "missing_targets_with_full_history": 10,
+    "primary_conditioned_meets_width_and_day_coverage": false,
+    "focused_checks": ["future mutation leaves forecast invariant", "cap equality", "cap refusal", "monotone template widths", "whole-day rank"]
+  },
+  "independent_audit": {
+    "script_sha256": "bdec86de76970faffc798446e3bf52205e616ad2ae8dfefdb0f81bf387b67164",
+    "result_sha256": "a86003685c7368d376878dbb9516404d65555e27dc5cc7712a26d3718ffd9bba",
+    "chronological_days": 92,
+    "coverage_or_refusal_cases": 160029
+  },
+  "byte_identical_capture_and_replay": ["Python 3.12 local", "Python 3.11 socket-and-DNS-denied gitless export"],
+  "gitless_export": {"files": 11, "bytes": 3441259, "network_denial_checks": 2},
+  "native_unit_tests_passed": 20,
+  "git_diff_check": "PASS",
+  "boundary": "Previously analyzed AC asset with strictly separated whole-day model development, calibration and evaluation. The 4620 W cap is an authored sensitivity and day-level scores apply to complete windows."
+}

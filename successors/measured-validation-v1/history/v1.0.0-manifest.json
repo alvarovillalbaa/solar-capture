@@ -1,0 +1,18 @@
+{
+  "archive": "successors/measured-validation-v1/history/v1.0.0-source.tar.gz",
+  "archive_sha256": "b722d24f58f9f8b0800536fc7dd7a1b5311a1a9e10a56c0ca7b4ba918ebf73c0",
+  "bytes": 15211,
+  "members": {
+    "README.md": "6b2cd1450c5ebacef6fb5192e0254b9dc3752d041ec44a30a0b01c27554cd036",
+    "docs/references/model.md": "8d0c7754e4f6c6d512301dc07af2bb3c184bb01c6723c3497ff46428f3463751",
+    "docs/results/2026/11-16/measured-validation-v1-verification.json": "58d4fd7763c5f154109dcf79900bd81fd2b8a337d60c1969cdf432659fef2ab7",
+    "successors/measured-validation-v1/README.md": "8b768c1e8209906cfdb27be8dfbb2cb510b06e57e11f4d998992d4cd4a39dc37",
+    "successors/measured-validation-v1/assess.py": "5d04b8a07107b85490d307f4e936c18ca721506839698658dca445a50e59c43b",
+    "successors/measured-validation-v1/examples/request.json": "ef6f143160163f888de70781e8160d56422165fd557b6ff34ff43175828cd9a9",
+    "successors/measured-validation-v1/fixtures.py": "517c617cf84f31640298a2020f1dd5e01f7e552f8c1403b0ec9058dbab013880",
+    "successors/measured-validation-v1/pv_validation.py": "e064a7cf91c242a60f0d76ed2c43709d83596f448db796869bece53018ab22e7",
+    "successors/measured-validation-v1/results/example.json": "99bbf099878fdbd920a228e3fd93835567140541c9e319c4bab400e60cdbd0e3",
+    "successors/measured-validation-v1/tests/test_validation.py": "3c6dcbb5f1909e207a9495a1393fd8780094bfd57eee134c0516e5984994a250"
+  },
+  "byte_verification": "PASS"
+}

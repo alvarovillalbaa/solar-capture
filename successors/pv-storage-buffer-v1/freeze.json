@@ -1,0 +1,13 @@
+{
+  "before_first_calculation": true,
+  "files_sha256": {
+    "README.md": "5dfa469c25a7c026576a6bd327a2e4d09821fd74b92f4527bce0d78db497ce6e",
+    "check.py": "2a09b3c47bf3e11fd08e93023843451ea320d4bde8564fc79bfd144aebabb809",
+    "energy.py": "e4fc3ae32f52c4315d3dea2c5fa1fe208a06bd80235399f13ab1b81c0b3a7f7b",
+    "observations.py": "c72b4383646c3e50c5986ae4467865c43721145edcfd06ab3d2b2c1d1b41ce0b",
+    "protocol.json": "ab18dc38dc2614f505f200e753a6b614d73ee4029ad9e9b75d055c59edb6ab07",
+    "run.py": "5b394eb1f124699ccb50174bd72a33655be420f11815ae2a4a3a9250f9000616",
+    "tests/test_buffer.py": "9339a8abea7e8b6e6d028d77552717ed5313b254651532905c483b9dd0bd102f"
+  },
+  "version": "en01/pv-storage-buffer/1.0.0"
+}
