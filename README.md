@@ -49,17 +49,17 @@ support in every case.
 The refined Hakadi recharge bound permits at most 1,013.379595 W AC
 at 79 strings, below the exact 1,014.148331 W dispatch requirement.
 The measured-trace power screen now requires at least 80 strings.
-[Voltage-conditioned recharge result](../storage-density/docs/results/2026/12-03/hakadi-charge-voltage-ceiling-findings.md)
+[Voltage-conditioned recharge result](https://github.com/alvarovillalbaa/storage-density/blob/932ccd72635caec05f2bead04072f6fd01666c75/docs/results/2026/12-03/hakadi-charge-voltage-ceiling-findings.md)
 
 With equal ten-second charge across the archived series pair,
 80 strings are excluded at 4.0650 V per cell. The crossover
 is bracketed at 4.0701–4.0704 V in this trace model.
-[Equal-charge recharge result](../storage-density/docs/results/2026/12-03/hakadi-charge-matched-mean-findings.md)
+[Equal-charge recharge result](https://github.com/alvarovillalbaa/storage-density/blob/932ccd72635caec05f2bead04072f6fd01666c75/docs/results/2026/12-03/hakadi-charge-matched-mean-findings.md)
 
 Matching each five-second half excludes 80 strings at 4.0704 V
 in the interpolated traces. A higher-cap witness meets the same
 power floor with both halves matched.
-[Half-window recharge result](../storage-density/docs/results/2026/12-03/hakadi-charge-half-window-findings.md)
+[Half-window recharge result](https://github.com/alvarovillalbaa/storage-density/blob/932ccd72635caec05f2bead04072f6fd01666c75/docs/results/2026/12-03/hakadi-charge-half-window-findings.md)
 
 Under the earlier charge envelope, six replacement export profiles attain
 the exact minimum of about 1,014.148331 W AC charge with 54.302 Wh
@@ -437,7 +437,7 @@ with right-endpoint forcing, against matched steady minima of 14.219 K
 and 11.063 K. The study retains every literal row, all 3,073 eligible
 links and the separate evidence for 72 linked runs.
 [Findings](docs/results/2026/11-24/pv-memory-findings.md) ·
-[Verification](docs/results/2026/11-24/pv-memory-verification.json)
+[Verification](SOURCES.md#pv-memory-verification)
 
 The steady shape comparison gives seven exact minimum uniform errors for
 the same July observations. The Faiman optimum is 21.202383 K and the more
@@ -597,3 +597,5 @@ conditions. The largest potential-DC improvement against half/half allocation
 is about4.096W/m2. Night DC remains zero for all splits. These are mathematical
 sensitivity results;real cooling cost,material/sensor calibration,net AC and
 annual performance remain open.
+
+[References](REFERENCES.md) · [Sources](SOURCES.md) · [Evidence limits](GAPS.md)
