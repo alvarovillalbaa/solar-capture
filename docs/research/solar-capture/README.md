@@ -7,7 +7,7 @@
 
 ## Hypotheses
 
-Working interpretation of the [study scope](../../../docs/provenance/EN-01-solar-capture.md). Additional capture may not yield a matching gain in net export.
+Working interpretation of the [study scope](../../../docs/sources/EN-01-solar-capture.md). Additional capture may not yield a matching gain in net export.
 
 ## Reasoning
 

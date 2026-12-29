@@ -4,7 +4,7 @@
 > **Project family:** [Engineering Research](https://github.com/alvarovillalbaa#engineering-research) · **Area:** Energy
 <!-- project-family:end -->
 
-For commands that read frozen paths, use the [archived replay procedure](docs/runbooks/frozen-replay.md). The [source register](SOURCES.md) locates the same inputs in the current layout.
+Use the [source register](SOURCES.md) for new work. The [replay guide](docs/runbooks/frozen-replay.md) identifies immutable inputs and explains how to recover the original publication.
 
 ## Field studies
 
@@ -499,7 +499,7 @@ PYTHONPATH=src python3.12 -m solar_capture --help
 PYTHONPATH=src python3.12 -m unittest discover -s tests/unit
 ```
 
-Read the [source spec](docs/provenance/EN-01-solar-capture.md),
+Read the [source spec](docs/sources/EN-01-solar-capture.md),
 [model and boundary](docs/references/model.md), [protocol](protocols/study.json),
 [report](reports/thesis.md) and [acceptance map](docs/references/acceptance.md).
 The original study's weather and component parameters are invented. The source spec
