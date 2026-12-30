@@ -2,13 +2,13 @@
 
 ## Study inputs
 
-The [original specification](docs/sources/EN-01-solar-capture.md) records the proposed scope. Use the [current research unit](docs/research/solar-capture/README.md) to distinguish proposed questions from measured outcomes.
+The [original specification](docs/provenance/EN-01-solar-capture.md) records the proposed scope. Use the [current research unit](docs/research/solar-capture/README.md) to distinguish proposed questions from measured outcomes.
 
-- [01-research-method.md](docs/sources/01-research-method.md)
-- [02-interface-contracts.md](docs/sources/02-interface-contracts.md)
-- [03-execution-plan.md](docs/sources/03-execution-plan.md)
-- [README.md](docs/sources/README.md)
-- [package-provenance.json](docs/sources/package-provenance.json)
+- [01-research-method.md](docs/provenance/01-research-method.md)
+- [02-interface-contracts.md](docs/provenance/02-interface-contracts.md)
+- [03-execution-plan.md](docs/provenance/03-execution-plan.md)
+- [README.md](docs/provenance/original-register.md)
+- [package-provenance.json](docs/provenance/package-provenance.json)
 
 ## Publication evidence
 
@@ -27,3 +27,5 @@ These entries locate review copies in the published JSON. Match the source field
 ## Frozen evidence
 
 The [replay guide](docs/runbooks/frozen-replay.md) maps the original inputs to their current locations. Historical paths and hashes in receipts refer to the [published snapshot](https://github.com/alvarovillalbaa/solar-capture/tree/e1813c4bd050a117ab8b184f4112b044b40a8952).
+
+The [v2 input map](successors/source-layout-v2/bindings.json) binds the current files to the published names. The [frozen inventory](successors/source-layout-v2/inputs.sha256) lists the expected bytes for each entry.

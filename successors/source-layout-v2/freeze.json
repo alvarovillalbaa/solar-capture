@@ -1,0 +1,15 @@
+{
+  "acceptance": "All inventory entries must match SHA-256, all registered digest references must survive, and only the listed symbolic links may be staged. Reject any discrepancy.",
+  "git_tree": "f14c4641529905cbb57a0b40a4bfb6e4da9a4126",
+  "hypothesis": "Every published entry and registered input digest can be recovered from the current revision.",
+  "question": "Can the published EN-01 files be reproduced exactly after the source layout change?",
+  "revision": "e1813c4bd050a117ab8b184f4112b044b40a8952",
+  "sha256": {
+    "bindings.json": "50cb2acc2c73322ece1d79951dbe9b5f132e411943bbcf3d7558067af491fcef",
+    "inputs.sha256": "75c1345e9cceed4770b769382ec2e7c50ad901c892a9a0a64def22348704e000",
+    "study.py": "262d47bcca5366adb48cf5b89cc8ec20837d16c80cbcece66c9b28deeaeb940d",
+    "test_controls.py": "4f29dd9fc4d99519ee3c64f50f1ab39ad45af88cfb8effbda71c7821d8d00821"
+  },
+  "study": "EN-01/source-layout-v2",
+  "version": "2.0.0"
+}

@@ -4,7 +4,7 @@
 > **Project family:** [Engineering Research](https://github.com/alvarovillalbaa#engineering-research) · **Area:** Energy
 <!-- project-family:end -->
 
-Use the [source register](SOURCES.md) for new work. The [replay guide](docs/runbooks/frozen-replay.md) identifies immutable inputs and explains how to recover the original publication.
+Use the [source register](SOURCES.md) for new work. Run `python3 -B successors/source-layout-v2/study.py replay` to check the [version 2 study](successors/source-layout-v2/README.md). Before running historical commands below, [stage the published layout](docs/runbooks/frozen-replay.md). Commands that need Git use the pinned revision in the guide.
 
 ## Field studies
 
@@ -499,7 +499,7 @@ PYTHONPATH=src python3.12 -m solar_capture --help
 PYTHONPATH=src python3.12 -m unittest discover -s tests/unit
 ```
 
-Read the [source spec](docs/sources/EN-01-solar-capture.md),
+Read the [source spec](docs/provenance/EN-01-solar-capture.md),
 [model and boundary](docs/references/model.md), [protocol](protocols/study.json),
 [report](reports/thesis.md) and [acceptance map](docs/references/acceptance.md).
 The original study's weather and component parameters are invented. The source spec

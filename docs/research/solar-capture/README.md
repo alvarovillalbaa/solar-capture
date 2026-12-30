@@ -7,7 +7,7 @@
 
 ## Hypotheses
 
-Working interpretation of the [study scope](../../../docs/sources/EN-01-solar-capture.md). Additional capture may not yield a matching gain in net export.
+Working interpretation of the [study scope](../../../docs/provenance/EN-01-solar-capture.md). Additional capture may not yield a matching gain in net export.
 
 ## Reasoning
 
@@ -20,3 +20,7 @@ Compare paired scenarios on the same weather support and report net output per a
 ## Evidence and status
 
 See the [study record](../../../README.md) and [supporting references](../../../REFERENCES.md) for existing results. Synthetic sensitivity results cannot establish site production. The next review should check the first question against the recorded assumptions before extending the comparison.
+
+## Reproducibility
+
+[Source layout v2](../../../successors/source-layout-v2/README.md) tests whether the publication can be recovered from this checkout. See the [replay procedure](../../runbooks/frozen-replay.md) before running historical commands.

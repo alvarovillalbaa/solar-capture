@@ -22,7 +22,7 @@ times broadband absorptance, separate from electrical response and nominal ratin
 DC uses the **legacy two-branch PVWatts point-value model documented by Sandia**,
 not a full/current PVWatts service: the irradiance multiplier is E/1000 above
 125 W/m² and .008 E²/1000 below, multiplied by nominal power and
-`1 + gamma*(cell_C-25)`. See the [source register](../sources/README.md).
+`1 + gamma*(cell_C-25)`. See the [source register](../provenance/original-register.md).
 Independent hand calculations check both branches and the exact boundary.
 
 The thermal extension is our uncalibrated steady-state balance:
